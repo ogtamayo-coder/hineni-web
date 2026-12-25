@@ -3,30 +3,28 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HINENI · Business Growth Systems para pymes de Latinoamérica</title>
-<meta name="description" content="Diseñamos e implementamos sistemas inteligentes de adquisición y conversión para pequeñas y medianas empresas en Latinoamérica.">
+<title>Hineni · Sistemas de adquisición y conversión de clientes para pymes</title>
+<meta name="description" content="Diseñamos e implementamos sistemas inteligentes de adquisición y conversión de clientes para pequeñas y medianas empresas en Latinoamérica.">
 <link rel="canonical" href="https://hineni.dev/">
 <meta name="theme-color" content="#0e0640">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_PE">
 <meta property="og:site_name" content="Hineni">
 <meta property="og:url" content="https://hineni.dev/">
-<meta property="og:title" content="Hineni · Tu negocio no necesita más publicidad. Necesita un sistema comercial.">
-<meta property="og:description" content="Sistemas inteligentes de adquisición y conversión para pymes de Latinoamérica: Revenue Operations con automatización e IA.">
+<meta property="og:title" content="Hineni · Estructuramos tu negocio comercialmente">
+<meta property="og:description" content="Diseñamos e implementamos sistemas inteligentes de adquisición y conversión de clientes para pequeñas y medianas empresas en Latinoamérica.">
 <meta name="twitter:card" content="summary">
-<link rel="preload" as="image" href="/assets/img/hero-nubes.webp" media="(min-width:921px)">
-<link rel="preload" as="image" href="/assets/img/hero-nubes-900.webp" media="(max-width:920px)">
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Hineni", "legalName": "Hineni Consulting S.A.C.", "url": "https://hineni.dev/", "email": "comercial@hineni.dev", "telephone": "+51 926 896 740", "taxID": "20616283961", "description": "Diseñamos e implementamos sistemas inteligentes de adquisición y conversión para pequeñas y medianas empresas en Latinoamérica.", "areaServed": "Latinoamérica", "sameAs": ["https://www.instagram.com/hineni.consulting/", "https://www.facebook.com/hineni.consulting.sac/", "https://www.tiktok.com/@hineni.consulting", "https://www.linkedin.com/company/hineniconsulting/"], "address": {"@type": "PostalAddress", "streetAddress": "Jr. Micaela Bastidas Mz. F3 Lt. 6, Urb. Santa Patricia", "addressLocality": "La Molina", "addressRegion": "Lima", "addressCountry": "PE"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Hineni", "legalName": "Hineni Consulting S.A.C.", "url": "https://hineni.dev/", "email": "comercial@hineni.dev", "telephone": "+51 926 896 740", "taxID": "20616283961", "description": "Diseñamos e implementamos sistemas inteligentes de adquisición y conversión para pequeñas y medianas empresas en Latinoamérica.", "areaServed": "Latinoamérica", "sameAs": ["https://www.instagram.com/hineni.consulting/", "https://www.facebook.com/hineni.consulting.sac/", "https://www.tiktok.com/@hineni.consulting", "https://www.linkedin.com/company/hineniconsulting/"], "address": {"@type": "PostalAddress", "addressLocality": "La Molina", "addressRegion": "Lima", "addressCountry": "PE"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --v:#1a00a8; --v2:#2d14c4; --vd:#0e0640; --p:#ff0099; --r:#ff3131; --r2:#ff5757;
+  --v:#1a00a8; --v2:#2d14c4; --vd:#0e0640; --p:#ff0099; --r:#ff3131; --r2:#ff3131;
   --ink:#0f0d1f; --muted:#5b5872; --line:#e7e4f2; --soft:#f6f5fb; --white:#fff;
-  --grad:linear-gradient(120deg,#ff3131 0%,#ff0099 45%,#1a00a8 100%);
-  --radius:20px; --max:1180px;
+  --grad:linear-gradient(var(--p),var(--p));
+  --radius:0px; --max:1180px;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -39,8 +37,8 @@ h1,h2,h3{letter-spacing:-.03em;line-height:1.08}
 h2{font-size:clamp(30px,4vw,46px);font-weight:800;margin:12px 0 16px}
 .lead{font-size:18px;color:var(--muted);max-width:680px}
 .center{text-align:center}.center .lead{margin:0 auto}
-section{padding:110px 0}
-.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;padding:15px 28px;border-radius:100px;transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer;border:0;font-family:inherit}
+section{padding:84px 0}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;padding:15px 28px;border-radius:0;transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer;border:0;font-family:inherit}
 .btn-primary{background:var(--r);color:#fff;box-shadow:0 10px 30px rgba(255,49,49,.35)}
 .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 38px rgba(255,49,49,.45)}
 .btn-ghost{border:1.5px solid rgba(255,255,255,.3);color:#fff;background:transparent}
@@ -80,15 +78,15 @@ footer .brandlogo{height:44px}
 @media(max-width:920px){.hero .wrap{grid-template-columns:1fr}.hero{padding:140px 0 90px}}
 
 /* funnel card */
-.funnel{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:28px;backdrop-filter:blur(10px);box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.funnel{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:0;padding:28px;backdrop-filter:blur(10px);box-shadow:0 30px 80px rgba(0,0,0,.35)}
 .funnel h4{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:4px}
 .funnel .t{font-size:20px;font-weight:800;margin-bottom:22px}
 .bar{margin-bottom:14px}
 .bar .lbl{display:flex;justify-content:space-between;font-size:13px;color:rgba(255,255,255,.8);margin-bottom:6px}
 .bar .lbl b{color:#fff}
-.bar .track{height:12px;background:rgba(255,255,255,.08);border-radius:100px;overflow:hidden}
-.bar .fill{height:100%;border-radius:100px;background:var(--grad);width:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
-.leak{margin-top:20px;padding:14px 16px;border-radius:14px;background:rgba(255,49,49,.14);border:1px solid rgba(255,87,87,.35);font-size:14px}
+.bar .track{height:12px;background:rgba(255,255,255,.08);border-radius:0;overflow:hidden}
+.bar .fill{height:100%;border-radius:0;background:var(--grad);width:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.leak{margin-top:20px;padding:14px 16px;border-radius:0;background:rgba(255,49,49,.14);border:1px solid rgba(255,87,87,.35);font-size:14px}
 .leak b{color:#ff8a8a}
 .funnel .note{font-size:11px;color:rgba(255,255,255,.45);margin-top:12px}
 
@@ -105,115 +103,17 @@ footer .brandlogo{height:44px}
 @media(max-width:600px){.grid3{grid-template-columns:1fr}}
 .sym{background:var(--soft);border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:transform .25s,box-shadow .25s}
 .sym:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(44,21,148,.08)}
-.sym .ic{width:42px;height:42px;border-radius:12px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:16px}
+.sym .ic{width:42px;height:42px;border-radius:0;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:16px}
 .sym p{font-size:16px;font-weight:600}
-.verdict{margin-top:56px;text-align:center;font-size:clamp(24px,3vw,34px);font-weight:800;letter-spacing:-.02em}
+.verdict{margin-top:40px;text-align:center;font-size:clamp(24px,3vw,34px);font-weight:800;letter-spacing:-.02em}
 .verdict em{font-style:normal;color:var(--r)}
 
-/* QUIZ */
-.quiz-sec{background:var(--soft)}
-.quiz{max-width:760px;margin:46px auto 0;background:#fff;border:1px solid var(--line);border-radius:26px;padding:38px;box-shadow:0 20px 60px rgba(44,21,148,.08)}
-.q{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}
-.q:last-of-type{border-bottom:0}
-.q span{font-weight:600;font-size:16px}
-.yn{display:flex;gap:8px;flex-shrink:0}
-.yn button{font-family:inherit;font-weight:700;font-size:13px;padding:9px 18px;border-radius:100px;border:1.5px solid var(--line);background:#fff;cursor:pointer;color:var(--muted);transition:all .2s}
-.yn button.on.si{background:var(--v);border-color:var(--v);color:#fff}
-.yn button.on.no{background:var(--r);border-color:var(--r);color:#fff}
-.result{margin-top:26px;padding:24px;border-radius:18px;background:var(--vd);color:#fff;display:none}
-.result.show{display:block;animation:up .4s}
-.result .score{font-size:42px;font-weight:800;line-height:1}
-.result p{color:rgba(255,255,255,.8);margin:10px 0 18px}
 @keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-
-/* SYSTEM */
-.system{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:16px;align-items:stretch;margin-top:54px}
-.arrow{display:flex;align-items:center;color:var(--r);font-size:28px;font-weight:800}
-@media(max-width:900px){.system{grid-template-columns:1fr}.arrow{justify-content:center;transform:rotate(90deg)}}
-.pillar{border-radius:var(--radius);padding:30px;border:1px solid var(--line);background:#fff;position:relative;overflow:hidden}
-.pillar::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--grad)}
-.pillar .n{font-size:13px;font-weight:800;color:var(--r);letter-spacing:.1em}
-.pillar h3{font-size:26px;font-weight:800;margin:8px 0 4px;color:var(--v)}
-.pillar .qq{font-weight:700;margin-bottom:12px}
-.pillar p{color:var(--muted);font-size:15px}
-.layer{margin-top:18px;border-radius:var(--radius);background:var(--grad);color:#fff;padding:22px 28px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.layer b{font-size:18px}
 
 /* METHOD */
 .method{background:var(--vd);color:#fff}
 .method .lead{color:rgba(255,255,255,.7)}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:54px;counter-reset:s}
-@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.steps{grid-template-columns:1fr}}
-.step{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);padding:28px}
-.step .when{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--r2)}
-.step h3{font-size:21px;font-weight:800;margin:10px 0}
-.step p{color:rgba(255,255,255,.72);font-size:15px}
-
-/* PACKS */
-.packs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:54px;align-items:stretch}
-@media(max-width:980px){.packs{grid-template-columns:1fr}}
-.pack{border:1px solid var(--line);border-radius:26px;padding:34px 30px;display:flex;flex-direction:column;background:#fff;position:relative}
-.pack.rec{background:var(--vd);color:#fff;border:0;box-shadow:0 30px 70px rgba(44,21,148,.35);transform:translateY(-10px)}
-@media(max-width:980px){.pack.rec{transform:none}}
-.pack .badge{position:absolute;top:-13px;left:30px;background:var(--r);color:#fff;font-size:11px;font-weight:800;letter-spacing:.12em;padding:6px 14px;border-radius:100px}
-.pack .lvl{font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--r)}
-.pack.rec .lvl{color:var(--r2)}
-.pack h3{font-size:26px;font-weight:800;margin:8px 0 6px}
-.pack .promise{font-size:15px;color:var(--muted);min-height:48px}
-.pack.rec .promise{color:rgba(255,255,255,.75)}
-.price{margin:22px 0;display:flex;align-items:flex-end;gap:6px}
-.price b{font-size:48px;font-weight:800;letter-spacing:-.03em;line-height:1}
-.price span{color:var(--muted);font-size:14px;margin-bottom:6px}
-.pack.rec .price span{color:rgba(255,255,255,.6)}
-.pack ul{list-style:none;display:flex;flex-direction:column;gap:14px;margin-bottom:28px;flex:1}
-.pack li{font-size:14.5px;display:flex;gap:10px}
-.pack li::before{content:"✓";color:var(--r);font-weight:800;flex-shrink:0}
-.pack li .tag{display:block;font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--v);opacity:.8}
-.pack.rec li .tag{color:var(--r2)}
-.pack .btn{justify-content:center}
-.pack.alt{border-style:dashed}
-.fine{text-align:center;font-size:13px;color:var(--muted);margin-top:26px}
-
-.cmp-toggle{display:flex;justify-content:center;margin-top:34px}
-.cmp{display:none;margin-top:30px;overflow-x:auto;border:1px solid var(--line);border-radius:22px}
-.cmp.show{display:block;animation:up .4s}
-.cmp table{width:100%;border-collapse:collapse;min-width:680px;font-size:14px}
-.cmp th,.cmp td{padding:13px 18px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
-.cmp th{background:var(--soft);font-size:15px}
-.cmp th.hl{background:var(--vd);color:#fff}
-.cmp td.hl{background:#faf8ff;font-weight:600}
-.cmp td:first-child{font-weight:600;width:34%}
-.cmp tr.cat td{background:#efecfa;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--v)}
-.ok{color:#16a34a;font-weight:800}.x{color:#b8b5c8}
-
-/* ADDONS */
-.addons{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
-@media(max-width:900px){.addons{grid-template-columns:1fr}}
-.addon{border:1px solid var(--line);border-radius:18px;padding:22px;background:#fff}
-.addon .p{font-weight:800;color:var(--v);margin-top:8px}
-.addon h4{font-size:16px;font-weight:700}
-.addon p{font-size:14px;color:var(--muted);margin-top:6px}
-
-/* FOUNDER */
-.founder{background:var(--soft)}
-.founder .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:center}
-@media(max-width:900px){.founder .wrap{grid-template-columns:1fr}}
-.cockpit{aspect-ratio:1/1;border-radius:30px;background:radial-gradient(circle at 30% 30%,rgba(255,87,87,.5),transparent 55%),var(--vd);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
-.cockpit .dial{width:68%;aspect-ratio:1;border-radius:50%;border:2px solid rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;position:relative}
-.cockpit .dial::before{content:"";position:absolute;inset:14%;border-radius:50%;border:1px dashed rgba(255,255,255,.25)}
-.cockpit .needle{position:absolute;width:42%;height:3px;background:var(--r);left:50%;top:50%;transform-origin:0 50%;transform:rotate(-35deg);border-radius:3px;box-shadow:0 0 14px var(--r)}
-.cockpit .hub{width:18px;height:18px;border-radius:50%;background:#fff;z-index:1}
-.cockpit .lbl{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:rgba(255,255,255,.7);font-size:12px;letter-spacing:.2em;font-weight:700}
-.quote{font-size:clamp(22px,2.6vw,30px);font-weight:700;line-height:1.35;letter-spacing:-.015em;margin:18px 0 22px}
-.quote em{font-style:normal;color:var(--r)}
-.sig b{display:block;font-size:17px}
-.sig span{color:var(--muted);font-size:14px}
-.creds{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
-@media(max-width:600px){.creds{grid-template-columns:1fr}}
-.cred{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
-.cred b{display:block;color:var(--v);font-size:15px}
-.cred span{font-size:13.5px;color:var(--muted)}
+.method .tag{font:700 clamp(19px,2vw,23px)/1.3 'Montserrat',sans-serif;margin-bottom:14px}
 
 /* FAQ */
 .faq{max-width:820px;margin:46px auto 0}
@@ -244,10 +144,10 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding
 /* ===== v3 · Refinamiento UX/UI y accesibilidad ===== */
 html{scroll-padding-top:88px}
 ::selection{background:rgba(255,0,153,.18)}
-.skip{position:absolute;left:16px;top:-60px;z-index:100;background:#fff;color:var(--v);font-weight:700;padding:10px 16px;border-radius:10px;transition:top .2s}
+.skip{position:absolute;left:16px;top:-60px;z-index:100;background:#fff;color:var(--v);font-weight:700;padding:10px 16px;border-radius:0;transition:top .2s}
 .skip:focus{top:12px}
-:focus-visible{outline:3px solid #ff5fae;outline-offset:3px;border-radius:8px}
-.btn:focus-visible{border-radius:100px}
+:focus-visible{outline:3px solid #ff5fae;outline-offset:3px;border-radius:0}
+.btn:focus-visible{border-radius:0}
 .btn{min-height:48px}
 .btn-line{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
 .btn-line:hover{border-color:var(--v);color:var(--v)}
@@ -256,9 +156,9 @@ html{scroll-padding-top:88px}
 /* nav */
 .nav ul a{position:relative;padding:6px 0}
 .nav ul a.active{color:#fff}
-.nav ul a.active::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;border-radius:2px;background:var(--grad)}
+.nav ul a.active::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;border-radius:0;background:var(--grad)}
 .nav ul .m-only{display:none}
-.burger{width:44px;height:44px;display:none;align-items:center;justify-content:center;border-radius:12px}
+.burger{width:44px;height:44px;display:none;align-items:center;justify-content:center;border-radius:0}
 .burger path{transition:transform .25s,opacity .2s;transform-origin:12px 12px}
 .nav.open .b1{transform:translateY(5px) rotate(45deg)}.nav.open .b2{opacity:0}.nav.open .b3{transform:translateY(-5px) rotate(-45deg)}
 @media(max-width:920px){
@@ -278,7 +178,7 @@ html{scroll-padding-top:88px}
 
 /* secciones en móvil */
 @media(max-width:700px){
- section{padding:76px 0}
+ section{padding:60px 0}
  .wrap{padding:0 20px}
  .hero{padding:124px 0 72px}
  .hero p.sub{font-size:17px}
@@ -297,28 +197,8 @@ html{scroll-padding-top:88px}
  .sym p{font-size:15px}
 }
 
-/* autodiagnóstico */
-.qprog{display:flex;align-items:center;gap:14px;margin-bottom:8px;font-size:13px;font-weight:600;color:var(--muted)}
-.qbar{flex:1;height:6px;border-radius:6px;background:var(--line);overflow:hidden}
-.qbar i{display:block;height:100%;width:0;background:var(--grad);transition:width .35s}
-.q:last-of-type{border-bottom:1px solid var(--line)}
-.q:has(+ .result),.q:nth-last-child(2){border-bottom:0}
-.yn button{min-width:64px;min-height:44px}
-.yn button:hover{border-color:var(--v);color:var(--v)}
-@media(max-width:600px){
- .quiz{padding:22px 18px;border-radius:20px}
- .q{flex-direction:column;align-items:stretch;gap:12px}
- .q span{font-size:15.5px}
- .yn{display:grid;grid-template-columns:1fr 1fr}
- .result .score{font-size:34px}
- .result .btn{width:100%;justify-content:center}
-}
-
 /* packs */
 .price b.custom{font-size:34px}
-.req{font-size:13px;color:var(--muted);background:var(--soft);border:1px dashed var(--line);border-radius:12px;padding:10px 12px;margin:-8px 0 22px}
-.cmp{-webkit-overflow-scrolling:touch}
-@media(max-width:700px){.cmp{border-radius:16px}.cmp th,.cmp td{padding:11px 12px}}
 
 /* faq con details */
 details.fq summary{list-style:none;font-family:inherit;font-size:17px;font-weight:700;padding:22px 44px 22px 0;cursor:pointer;position:relative;color:var(--ink)}
@@ -335,7 +215,7 @@ footer .legal{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-be
 .legal-links a:hover,.legal-links .linkbtn:hover{color:#fff;text-decoration:underline}
 
 /* aviso de cookies */
-.ck{position:fixed;left:22px;bottom:22px;z-index:70;max-width:470px;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 24px 70px rgba(14,6,64,.28);animation:up .4s}
+.ck{position:fixed;left:22px;bottom:22px;z-index:70;max-width:470px;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:0;padding:20px;box-shadow:0 24px 70px rgba(14,6,64,.28);animation:up .4s}
 .ck p{font-size:14px;color:var(--muted);line-height:1.55}
 .ck p b{color:var(--ink)}
 .ck p a{color:var(--v);font-weight:600;text-decoration:underline;text-underline-offset:3px}
@@ -347,13 +227,14 @@ footer .legal{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-be
 }
 
 /* diálogos */
-.dlg{border:0;padding:0;border-radius:22px;width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 40px);margin:auto;color:var(--ink);box-shadow:0 40px 120px rgba(0,0,0,.35);display:none;flex-direction:column;overflow:hidden}
+:root{color-scheme:only light}
+.dlg{color-scheme:only light;background:#fff;border:0;padding:0;border-radius:0;width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 40px);margin:auto;color:var(--ink);box-shadow:0 40px 120px rgba(0,0,0,.35);display:none;flex-direction:column;overflow:hidden}
 .dlg[open]{display:flex;animation:up .3s}
 .dlg-lg{width:min(780px,calc(100vw - 24px))}
 .dlg::backdrop{background:rgba(14,6,64,.55);backdrop-filter:blur(4px)}
 .dlg-h{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;border-bottom:1px solid var(--line)}
 .dlg-h h2{font-size:20px;margin:0;letter-spacing:-.01em}
-.x-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:22px;line-height:1;cursor:pointer;color:var(--muted);flex-shrink:0}
+.x-btn{width:40px;height:40px;border-radius:0;border:1px solid var(--line);background:#fff;font-size:22px;line-height:1;cursor:pointer;color:var(--muted);flex-shrink:0}
 .x-btn:hover{color:var(--ink);border-color:var(--ink)}
 .dlg-b{padding:20px 24px;overflow:auto}
 .dlg-f{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;padding:16px 24px;border-top:1px solid var(--line);background:var(--soft)}
@@ -373,11 +254,11 @@ footer .legal{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-be
 .legal-doc p,.legal-doc li{font-size:14.5px;color:#3d3a52;line-height:1.65}
 .legal-doc ul{padding-left:20px;display:grid;gap:6px;margin:6px 0}
 .legal-doc a,.legal-doc .linkbtn{color:var(--v);font-weight:600}
-.legal-doc .tbl{overflow-x:auto;margin:10px 0;border:1px solid var(--line);border-radius:14px}
+.legal-doc .tbl{overflow-x:auto;margin:10px 0;border:1px solid var(--line);border-radius:0}
 .legal-doc table{width:100%;border-collapse:collapse;font-size:13px;min-width:520px}
 .legal-doc th,.legal-doc td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 .legal-doc th{background:var(--soft)}
-.legal-doc code{font-size:12px;background:var(--soft);padding:1px 5px;border-radius:5px}
+.legal-doc code{font-size:12px;background:var(--soft);padding:1px 5px;border-radius:0}
 body.dlg-open{overflow:hidden}
 
 /* movimiento reducido */
@@ -388,21 +269,21 @@ body.dlg-open{overflow:hidden}
 
 
 /* ===== v4 · Visual de sistema en vivo, clientes y síntesis ===== */
-.live{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:26px;padding:22px;backdrop-filter:blur(12px);box-shadow:0 40px 100px rgba(0,0,0,.45);position:relative}
+.live{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:0;padding:22px;backdrop-filter:blur(12px);box-shadow:0 40px 100px rgba(0,0,0,.45);position:relative}
 .live-h{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.75);margin-bottom:16px}
 .live-f{margin:10px 2px 0;font-size:10.5px;color:rgba(255,255,255,.45);text-align:right}
-.live-h .ill{white-space:nowrap;margin-left:auto;font-size:10px;letter-spacing:.06em;text-transform:none;font-weight:600;color:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.2);border-radius:20px;padding:3px 9px}
+.live-h .ill{white-space:nowrap;margin-left:auto;font-size:10px;letter-spacing:.06em;text-transform:none;font-weight:600;color:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.2);border-radius:0;padding:3px 9px}
 .pulse{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:pls 1.8s infinite}
 @keyframes pls{70%{box-shadow:0 0 0 10px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
 .live .case{font-size:13px;color:rgba(255,255,255,.7);margin:0 2px 12px;max-width:none}
 .case b{color:#fff}
 .csteps{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:0 0 12px}
-.csteps span{font-size:11px;font-weight:700;letter-spacing:.04em;text-align:center;padding:7px 4px;border-radius:10px;background:rgba(255,255,255,.05);color:rgba(255,255,255,.45);border:1px solid transparent}
+.csteps span{font-size:11px;font-weight:700;letter-spacing:.04em;text-align:center;padding:7px 4px;border-radius:0;background:rgba(255,255,255,.05);color:rgba(255,255,255,.45);border:1px solid transparent}
 .csteps .s1{animation:t1 15s infinite}.csteps .s2{animation:t2 15s infinite}.csteps .s3{animation:t3 15s infinite}
 @keyframes t1{0%,31%{color:#fff;border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.1)}34%,100%{color:rgba(255,255,255,.45);border-color:transparent;background:rgba(255,255,255,.05)}}
 @keyframes t2{0%,32%{color:rgba(255,255,255,.45);border-color:transparent;background:rgba(255,255,255,.05)}35%,64%{color:#fff;border-color:rgba(255,0,153,.6);background:rgba(255,0,153,.14)}67%,100%{color:rgba(255,255,255,.45);border-color:transparent;background:rgba(255,255,255,.05)}}
 @keyframes t3{0%,65%{color:rgba(255,255,255,.45);border-color:transparent;background:rgba(255,255,255,.05)}68%,97%{color:#fff;border-color:rgba(34,197,94,.6);background:rgba(34,197,94,.14)}100%{color:rgba(255,255,255,.45)}}
-.dash{position:relative;height:250px;border-radius:18px;background:#0b0730;border:1px solid rgba(255,255,255,.08);overflow:hidden}
+.dash{position:relative;height:250px;border-radius:0;background:#0b0730;border:1px solid rgba(255,255,255,.08);overflow:hidden}
 .ph{position:absolute;inset:0;padding:22px 20px;display:flex;flex-direction:column;justify-content:center;opacity:0}
 .p1{animation:q1 15s infinite}.p2{animation:q2 15s infinite}.p3{animation:q3 15s infinite}
 @keyframes q1{0%,30%{opacity:1;transform:none}34%,97%{opacity:0;transform:translateY(-8px)}100%{opacity:1}}
@@ -428,15 +309,7 @@ body.dlg-open{overflow:hidden}
 @keyframes mq{to{transform:translateX(-100%)}}
 .mq li{white-space:nowrap;color:#3d3a52;opacity:.82;font-size:22px;line-height:1;transition:opacity .2s,color .2s}
 .mq li:hover{opacity:1;color:var(--v)}
-.cl-serif{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:400}
-.cl-sans{font-family:Montserrat,sans-serif;font-weight:800;letter-spacing:-.02em}
-.cl-caps{font-family:Montserrat,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.22em;font-size:17px!important}
-.cl-wide{font-family:Montserrat,sans-serif;font-weight:700;letter-spacing:.04em}
-@media(max-width:600px){.mq{gap:40px;padding-right:40px}.mq li{font-size:18px}.cl-caps{font-size:14px!important}}
-
-/* packs: "desde" */
-.price small{display:block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
-.pack.rec .price small{color:inherit;opacity:.8}
+@media(max-width:600px){.mq{gap:40px;padding-right:40px}.mq li{font-size:18px}}
 
 @media(prefers-reduced-motion:reduce){
  .chat .typing{display:none}
@@ -457,7 +330,7 @@ body.dlg-open{overflow:hidden}
 .fld.full{grid-column:1/-1}
 .fld span{font-size:13px;font-weight:700;color:var(--ink)}
 .fld small{font-size:11.5px;color:var(--muted)}
-.fld input{font:inherit;font-size:15px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);min-height:48px;transition:border-color .15s,box-shadow .15s}
+.fld input{font:inherit;font-size:15px;padding:12px 14px;border:1.5px solid var(--line);border-radius:0;background:#fff;color:var(--ink);min-height:48px;transition:border-color .15s,box-shadow .15s}
 .fld input:focus{outline:none;border-color:var(--v);box-shadow:0 0 0 4px rgba(26,0,168,.12)}
 .tried .fld input:invalid{border-color:#e11d48;background:#fff5f7}
 .chk{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--muted);line-height:1.5;cursor:pointer}
@@ -467,7 +340,7 @@ body.dlg-open{overflow:hidden}
 .ag-err{margin-top:12px;font-size:13.5px;font-weight:600;color:#e11d48}
 .ag-go{width:100%;justify-content:center;margin-top:18px}
 .ag-cal{height:660px;margin:-8px -10px}
-.ag-cal iframe{width:100%!important;height:100%!important;border-radius:14px}
+.ag-cal iframe{width:100%!important;height:100%!important;border-radius:0}
 .ag-done{text-align:center;padding:30px 10px}
 .ag-done .ok-ic{width:64px;height:64px;border-radius:50%;margin:0 auto 16px;display:grid;place-items:center;background:#dcfce7;color:#16a34a;font-size:30px;font-weight:800}
 .ag-done h3{font-size:20px;margin-bottom:8px}
@@ -482,25 +355,241 @@ body.dlg-open{overflow:hidden}
 .price .amt span{white-space:nowrap;margin:0;font-size:14px;font-weight:600}
 .price b.custom{font-size:clamp(32px,3vw,40px)}
 
-/* Hero con fotografía de fondo */
-header.hero{background:#0b0630 url(/assets/img/hero-nubes.webp) center 62%/cover no-repeat}
-header.hero::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
- background:linear-gradient(90deg,rgba(8,4,36,.92) 0%,rgba(8,4,36,.82) 45%,rgba(8,4,36,.55) 75%,rgba(8,4,36,.25) 100%),
- linear-gradient(180deg,rgba(8,4,36,.55) 0%,transparent 30%,transparent 70%,rgba(8,4,36,.85) 100%)}
-header.hero::after{display:none}
-header.hero .hero-mark{display:none}
-@media(max-width:920px){header.hero{background-image:url(/assets/img/hero-nubes-900.webp);background-position:75% 100%;background-size:auto 100%}
- header.hero::before{background:linear-gradient(180deg,rgba(8,4,36,.86) 0%,rgba(8,4,36,.62) 40%,rgba(8,4,36,.35) 75%,rgba(8,4,36,.75) 100%)}}
-
+/* Hero con video: fondo completo en escritorio, franja superior en pantallas chicas */
+header.hero{background:#070425}
+header.hero::after,header.hero .hero-mark{display:none}
+.hv{position:absolute;inset:0;z-index:0}
+.hv video{width:100%;height:100%;object-fit:cover;object-position:100% 50%;display:block}
+.hv::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,4,37,.9) 0%,rgba(7,4,37,.78) 40%,rgba(7,4,37,0) 68%),linear-gradient(180deg,rgba(7,4,37,.6) 0%,transparent 18%)}
+.hv-b{position:absolute;left:max(28px,calc(50% - 562px));bottom:26px;z-index:2;width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.45);background:rgba(7,4,37,.45);color:#fff;display:grid;place-items:center;cursor:pointer}
+.hv-b:hover{border-color:#fff}
+.hv-b .pl,.hv-b.off .pa{display:none}.hv-b.off .pl{display:inline}
 header.hero .wrap{grid-template-columns:1fr}
-header.hero h1{max-width:1160px;font-size:clamp(38px,3.9vw,56px);text-wrap:balance}
+header.hero .wrap>div{max-width:600px}
+header.hero h1{font-size:clamp(34px,3.7vw,52px);text-wrap:balance;margin-bottom:34px}
 header.hero h1 em{text-wrap:balance}
-header.hero p.sub{max-width:960px;font-size:20px;line-height:1.6;text-wrap:balance}
-header.hero{min-height:min(92vh,860px);display:flex;align-items:center}
+header.hero{min-height:min(100vh,860px,62vw);padding:120px 0 90px;display:flex;align-items:center}
 header.hero>.wrap{width:100%}
 header.hero h1 em{display:block}
-@media(max-width:920px){header.hero{min-height:auto}header.hero .wrap{grid-template-columns:1fr}header.hero p.sub{font-size:17px;line-height:1.55;text-wrap:auto}}
+@media(max-width:1100px){
+ header.hero{min-height:min(84vh,720px);padding:140px 0 64px;align-items:flex-end}
+ .hv video{object-position:62% 50%}
+ .hv::after{background:linear-gradient(180deg,rgba(7,4,37,.6) 0%,rgba(7,4,37,.1) 24%,rgba(7,4,37,.35) 42%,rgba(7,4,37,.88) 72%,#070425 100%)}
+ .hv-b{left:auto;right:20px;top:92px;bottom:auto}
+ header.hero .wrap>div{max-width:680px}
+}
+#problema .pick{margin-top:26px}
+#problema .pick p{color:inherit}
+#problema .pick-b{justify-content:center}
+#problema .pick-b button{background:#fff;color:var(--v);border-color:var(--v)}
+#problema .pick-b button:hover,#problema .pick-b button[aria-pressed=true]{background:var(--v);color:#fff}
+/* ===== v6 · Sectores, ciclo y servicios (dic 2026) ===== */
+[data-s]{display:none!important}
+body[data-sector=hotel] [data-s~=hotel],body[data-sector=educacion] [data-s~=educacion],body[data-sector=otro] [data-s~=otro]{display:revert!important}
+body[data-sector=hotel] .grid3[data-s~=hotel],body[data-sector=educacion] .grid3[data-s~=educacion],body[data-sector=otro] .grid3[data-s~=otro]{display:grid!important}
+.pick p{font-weight:700;font-size:16px;margin-bottom:12px}
+.pick-b{display:flex;flex-wrap:wrap;gap:10px}
+.pick-b button{font:700 15px/1.2 'Montserrat',sans-serif;min-height:52px;padding:14px 22px;border-radius:0;cursor:pointer;color:#fff;background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.4);transition:background .2s,border-color .2s}
+.pick-b button:hover{background:rgba(255,255,255,.2);border-color:#fff}
+.hero .ctas{margin-top:30px}
+@media(max-width:600px){.pick-b button{flex:1 1 100%}.seg{display:flex}.seg button{flex:1 1 100%}}
+
+
+.offer{border-radius:0;padding:38px 36px;border:1.5px solid var(--line);background:#fff;display:flex;flex-direction:column}
+.offer.first{background:var(--vd);border-color:var(--vd);color:#fff}
+.offer .ord{font-weight:700;font-size:14px;color:var(--r)}
+.offer.first .ord{color:#ff8a8a}
+.offer h3{font-size:30px;font-weight:800;margin:6px 0 10px}
+.offer>p{color:var(--muted)}
+.offer.first>p,.offer.first .price .amt span,.offer.first .price small{color:rgba(255,255,255,.76)}
+.offer ul{list-style:none;display:grid;gap:13px;margin-bottom:30px;flex:1;align-content:start}
+.offer li{display:flex;gap:11px;font-size:15.5px}
+.offer li::before{content:"✓";color:var(--r);font-weight:800;flex-shrink:0}
+.offer .btn{justify-content:center}
+.price small{font-size:14px;font-weight:600}
+.offer:not(.first) .price small{color:var(--muted)}
+.price .amt span{color:var(--muted)}
+.fine{text-align:center;font-size:13.5px;color:var(--muted);margin-top:24px}
+h2,.center .lead{text-wrap:balance}
+
+/* ===== v7 · Identidad: cuadrados, líneas a 45° y color plano, como el símbolo ===== */
+body:not(.x) h2{color:var(--v)}
+body:not(.x) .method h2,body:not(.x) .final h2{color:#fff}
+.btn-primary,.btn-primary:hover{box-shadow:none}
+.btn-primary:hover{background:#e51f1f}
+.btn:hover{transform:none}
+.btn:focus-visible,:focus-visible{border-radius:0}
+.hero h1 em{background:none;color:var(--r)}
+.nav.scrolled:not(.open){background:#fff;backdrop-filter:none;box-shadow:0 1px 0 var(--line)}
+.nav.scrolled:not(.open) .logo,.nav.scrolled:not(.open) .burger{color:var(--v)}
+.nav.scrolled:not(.open) ul a:not(.btn){color:var(--ink)}
+.nav.scrolled:not(.open) ul a:not(.btn):hover,.nav.scrolled:not(.open) ul a.active{color:var(--v)}
+.nav ul a.active::after{height:3px}
+.pick-b button{background:rgba(7,4,37,.5)}
+.pick-b button:hover{background:var(--v);border-color:var(--v)}
+.hv-b{border-radius:0}
+.bb{border-radius:0}.bb.last{background:var(--r);font-weight:700}
+
+/* el problema: piezas sueltas, conexiones que no llegan */
+.sym,.sym:hover{background:none;border:0;padding:0;box-shadow:none;transform:none}
+.grid3{gap:34px}
+.sym{position:relative;padding-top:52px}
+.sym::before{content:"";position:absolute;left:0;top:0;width:28px;height:28px;background:var(--p)}
+.sym::after{content:"";position:absolute;left:28px;top:12px;width:38%;height:5px;background:repeating-linear-gradient(90deg,var(--p) 0 12px,transparent 12px 22px);opacity:.55}
+.sym:last-child::after{display:none}
+.sym p{font-size:18px;line-height:1.45}
+@media(max-width:900px){.grid3{grid-template-columns:1fr}.sym,.sym:last-child{display:block;padding:0 0 0 48px;min-height:44px}.sym::after{left:12px;top:28px;width:5px;height:calc(100% - 20px);background:repeating-linear-gradient(180deg,var(--p) 0 9px,transparent 9px 17px)}.sym p{font-size:16.5px}}
+
+/* lo que hacemos: el símbolo como diagrama */
+.mark{display:grid;grid-template-columns:1fr 100px 1.25fr;grid-template-rows:200px 200px;margin-top:48px}
+.mk-n{display:grid;grid-template-columns:1fr 56px;gap:28px;align-items:center}
+.mk-n::after{content:"";width:56px;height:56px;background:var(--p)}
+.mark h3{font-size:26px;font-weight:800;color:var(--v)}
+.mark b{display:block;margin:4px 0 6px}
+.mark p{color:#3d3a52;font-size:16px}
+.mk-l{grid-column:2;grid-row:1/3;width:100px;height:400px;display:block;overflow:visible}
+.mk-d{grid-column:3;grid-row:1/3;position:relative;border:46px solid var(--r);border-left:0;border-radius:0 200px 200px 0;padding:0 70px 0 88px;display:flex;flex-direction:column;justify-content:center}
+.mk-d::before{content:"";position:absolute;left:0;top:50%;width:56px;height:56px;margin-top:-28px;background:var(--p)}
+.mk-d h3{font-size:32px}
+@media(max-width:900px){.mark{display:block;margin-top:34px}.mk-l{display:none}.mk-n{position:relative;display:block;padding:0 0 34px 56px}.mk-n::after{position:absolute;left:0;top:4px;width:32px;height:32px}.mk-n::before{content:"";position:absolute;left:13px;top:36px;bottom:-4px;width:6px;background:var(--p)}.mk-d{border-width:22px;border-left:0;border-radius:0 150px 150px 0;padding:34px 34px 34px 56px;min-height:300px}.mk-d::before{width:32px;height:32px;margin-top:-16px}.mk-d::after{content:"";position:absolute;left:13px;top:-22px;height:calc(50% + 22px);width:6px;background:var(--p)}.mk-d h3{font-size:27px}}
+
+/* método */
+
+/* servicios */
+.offer{border:2px solid var(--v)}.offer.first{background:var(--v)}
+.offer h3,.apart h3,.offer .price b{color:var(--v)}
+.offer.first h3,.offer.first .price b{color:#fff}
+.offer .ord,.offer.first .ord{color:var(--r)}.offer.first .ord{color:#ffa3d6}
+.offer li::before{content:"";width:9px;height:9px;margin-top:8px;background:var(--p)}
+
+/* cierre */
+.final{background:var(--v);text-align:left;position:relative;overflow:hidden}
+.final .wrap{position:relative;z-index:1}
+.final h2{max-width:640px}.final p{margin:0 0 32px;max-width:520px}
+.final .btn-primary,.final .btn-primary:hover{box-shadow:none;color:var(--v);background:#fff}
+.final .iso{position:absolute;right:max(-60px,calc(50% - 680px));top:50%;width:460px;height:auto;transform:translateY(-50%)}
+@media(max-width:900px){.final{padding-bottom:250px}.final .iso{width:270px;right:-40px;top:auto;bottom:-24px;transform:none}}
+
+/* estructura */
+.pick-b button[aria-pressed=true]{background:var(--v);border-color:var(--v)}
+.sym p{font-size:20px}
+.mark{grid-template-rows:170px 170px}.mk-l{height:340px}.mk-s{grid-column:1;grid-row:2}
+.meas{position:relative;max-width:760px;margin:40px auto 0;padding-left:44px;font-size:18px}
+.meas::before{content:"";position:absolute;left:0;top:3px;width:24px;height:24px;background:var(--r)}
+/* método y servicio en un solo tablero */
+.board{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:auto 1fr;gap:0 22px;margin-top:52px}
+.pr{grid-row:1;display:flex;flex-wrap:wrap;align-items:baseline;align-content:center;gap:2px 12px;padding:16px 20px;font-size:15px;font-weight:600;background:var(--v)}
+.pr{grid-column:1/-1;align-items:center;gap:4px 28px;padding:20px 26px;font-size:16px}.pr strong{font:800 24px/1.2 'Montserrat',sans-serif}.pr .am{margin-left:auto}
+.pr b{font:800 32px/1.2 'Montserrat',sans-serif}
+.st{display:contents}
+.tb{grid-row:2;position:relative;margin-top:30px;padding:40px 34px 18px 0;text-align:left;background:none;border:0;color:inherit;font:inherit;cursor:pointer}
+.board .tb::before{content:"";position:absolute;left:0;right:-22px;top:8px;height:6px;background:var(--p)}
+.board .st:last-child .tb::before{right:auto;width:22px}
+.tb::after{content:"";position:absolute;left:0;top:0;width:22px;height:22px;background:var(--p);transition:transform .2s}
+.tb .vb{display:block;font:800 27px/1.2 'Montserrat',sans-serif}
+.tb .wh{display:block;margin-top:3px;font-weight:700;font-size:15px;color:#ffa3d6}
+.board .tb[aria-expanded=true]::after{background:var(--r);transform:scale(1.5)}
+.board .tb .vb{color:#fff}
+.pn{grid-column:1/-1}.pn[hidden]{display:none}
+.board .pn{grid-row:3;display:grid;grid-template-columns:1.5fr 1fr;gap:20px 60px;margin-top:8px;padding:30px 32px;background:rgba(255,255,255,.07)}
+.board .pn[hidden]{display:none}
+.pn h3{font-size:22px;font-weight:800;line-height:1.3}
+.pn ul{list-style:none;margin-top:16px;display:grid;gap:11px}
+.pn li{position:relative;padding-left:20px;font-size:16px;line-height:1.5}
+.pn ul li::before{content:"";position:absolute;left:0;top:8px;width:8px;height:8px;background:var(--p)}
+.board .pn li{color:rgba(255,255,255,.88)}.board .pn li b{color:#fff}
+.pn .get{align-self:start;padding-left:26px;border-left:6px solid var(--r);font-size:17px;font-weight:600}
+.pn .get b{display:block;color:#ffa3d6;font-size:14px;margin-bottom:4px}
+/* en pantallas anchas cada etapa es un botón con caja */
+@media(min-width:901px){
+ .board .tb{display:flex;flex-direction:column;justify-content:flex-start;padding:54px 14px 18px 18px;--c:rgba(255,255,255,.13);background:linear-gradient(var(--c),var(--c)) 0 36px/100% calc(100% - 36px) no-repeat}
+ .board .tb .vb{font-size:24px;color:#fff}
+ .board .tb:hover{--c:rgba(255,255,255,.24)}
+ .board .tb[aria-expanded=true]{--c:#fff}
+ .board .tb[aria-expanded=true] .vb{color:var(--v)}.board .tb[aria-expanded=true] .wh{color:#c4007a}
+ .board .pn{margin-top:14px}
+}
+/* complementos */
+.adds{display:grid;grid-template-columns:repeat(3,1fr);gap:0 18px;margin-top:34px}
+.adds .tb{grid-row:1;margin:0;padding:22px 64px 22px 26px;border:2px solid var(--v);color:var(--v)}
+.adds .tb .vb{font-size:20px}.adds .tb .wh{color:#c4007a}
+.adds .tb::before,.adds .tb::after{content:"";position:absolute;left:auto;right:26px;top:50%;width:20px;height:4px;margin-top:-2px;background:var(--p);transition:transform .2s}
+.adds .tb::after{transform:rotate(90deg)}.adds .tb[aria-expanded=true]::after{transform:none}
+.adds .tb:hover{background:var(--soft)}
+.adds .tb[aria-expanded=true]{background:var(--v);color:#fff}.adds .tb[aria-expanded=true] .wh{color:#ffa3d6}
+.adds .pn{grid-row:2;padding:28px 26px;background:var(--soft);font-size:16.5px}
+.adds .pn ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:22px 30px;margin-top:22px}
+.adds .pn li{padding:0;color:#3d3a52}.adds .pn li b{display:block;color:var(--v);margin-bottom:3px}
+.go{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:40px}
+.method .go .btn-line{color:#fff;background:none;border:2px solid rgba(255,255,255,.6)}.method .go .btn-line:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+body[data-sector=hotel] .go .btn[data-s~=hotel],body[data-sector=educacion] .go .btn[data-s~=educacion],body[data-sector=otro] .go .btn[data-s~=otro]{display:inline-flex!important}
+.method .fine{color:rgba(255,255,255,.72)}
+@media(max-width:900px){.sym p{font-size:18px}.mk-d{margin-bottom:34px}.mk-d::after{height:calc(100% + 78px)!important}.mk-s{padding-bottom:0}.mk-s::before{display:none}
+ .meas{font-size:16.5px;margin-top:34px}
+ .board{display:block;margin-top:40px}.pr{padding:20px 22px}.pr .am{margin-left:0;margin-top:6px}
+ .st{display:block}
+ .board .st{position:relative;padding:0 0 22px 40px}
+ .board .st:not(:last-child)::before{content:"";position:absolute;left:8px;top:38px;bottom:-22px;width:6px;background:var(--p)}
+ .board .pr{margin-bottom:22px}
+ .board .tb{display:block;width:100%;margin:0;padding:6px 40px 6px 0}
+ .board .tb::before{left:auto!important;right:4px!important;top:27px;width:18px!important;height:4px;background:#ffa3d6}
+ .board .tb::after,.board .tb[aria-expanded=true]::after{left:-40px;top:12px;transform:none}
+ .board .tb[aria-expanded=false]{background:linear-gradient(#ffa3d6,#ffa3d6) right 11px top 20px/4px 18px no-repeat}
+ .board .pn{display:block;margin-top:12px;padding:20px}.pn .get{margin-top:20px;padding-left:16px}
+ .adds{display:block}.adds .tb{display:block;width:100%}.adds .st+.st .tb{margin-top:14px}
+ .adds .pn{padding:22px 20px}.adds .pn ol{grid-template-columns:1fr;gap:16px}
+ .go .btn{width:100%;justify-content:center}
+}
+@media(min-width:921px) and (max-width:1100px){.nav ul{gap:16px}.nav ul a{font-size:13px}.nav .wrap>.btn{padding:11px 13px;font-size:12.5px}}
+header.hero p.sub{font-size:19px;line-height:1.5;max-width:540px;margin:0 0 30px;color:rgba(255,255,255,.88)}
+header.hero h1{font-size:clamp(34px,3.9vw,56px);margin:0}
+header.hero h1 em{margin-top:.35em}
+header.hero .wrap>div{max-width:640px}
+@media(max-width:700px){header.hero p.sub{font-size:17px;margin-bottom:24px}}
+
+/* ===== v7 · Hilo entre secciones y resumen en el primer tercio (24 dic 2026) ===== */
+.mq li{font:700 18px/1 'Montserrat',sans-serif;letter-spacing:-.01em}
+@media(min-width:1101px){header.hero{min-height:clamp(560px,calc(100vh - 170px),760px)}.marquee{-webkit-mask-image:none;mask-image:none;justify-content:center}.mq{animation:none;gap:16px 40px;padding:0 24px;flex-shrink:1;flex-wrap:wrap;justify-content:center}.mq[aria-hidden]{display:none}}
+@media(max-width:1100px){header.hero{min-height:min(74vh,640px);padding-bottom:48px}}
+#problema,#sistema,#metodo,#precio,#complementos,#clientes,#faq{position:relative}
+/* v8 · un solo criterio: cada sección responde la siguiente pregunta del visitante */
+.qst{font:800 clamp(20px,2.2vw,25px)/1.25 'Montserrat',sans-serif!important;letter-spacing:-.01em;color:var(--r)!important;margin:0 0 6px!important}
+.method .qst{color:#ff6b6b!important}.final .qst{color:#fff!important}
+header.hero h1{max-width:640px;font-size:clamp(38px,4.7vw,66px)}header.hero h1 em{margin-top:0}
+header.hero p.sub{font-size:clamp(18px,1.6vw,21px);line-height:1.5;max-width:560px;margin:22px 0 0;color:#fff}
+#metodo{padding:72px 0 76px}#metodo h2{font-size:clamp(24px,2.7vw,34px)}#metodo .lead{margin-top:8px;font-size:17px}#metodo .board{margin-top:26px}
+#precio .pz{font-size:clamp(40px,5.4vw,68px);line-height:1.1}#precio .fine{margin-top:14px;text-align:center}
+@media(min-width:901px){#complementos .adds{grid-template-columns:1fr 1fr}}#complementos .adds .tb{min-height:98px}#complementos{background:var(--soft)}#complementos .adds .tb{background:#fff}#complementos .adds .tb[aria-expanded=true]{background:var(--v)}#complementos .adds .pn{background:#fff}
+.eco{margin-top:46px}.eco .verdict{margin-top:4px}
+.sub3{font-size:21px;font-weight:800;color:var(--ink);margin-top:44px}
+#clientes{padding:76px 0;overflow:visible;border:0}
+.cls{list-style:none;margin:26px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:18px 44px;font:700 20px/1.2 'Montserrat',sans-serif;color:#3d3a52}
+.verdict,.sub3{text-wrap:balance}
+@media(min-width:1101px){header.hero{min-height:clamp(600px,calc(100vh - 80px),780px)}.hv-b{left:auto;right:110px;bottom:30px}.cls{flex-wrap:nowrap;gap:34px;font-size:17px;white-space:nowrap}}
+@media(max-width:600px){.cls{flex-direction:column;gap:14px;font-size:18px}}
+#problema{padding-top:72px}#problema .grid3{margin-top:38px}
+.hilo{position:absolute;left:50%;bottom:-36px;width:6px;height:72px;margin-left:-3px;background:var(--p);z-index:2;pointer-events:none}
+.hilo::before,.hilo::after{content:"";position:absolute;left:-6px;width:18px;height:18px;background:var(--p)}
+.hilo::before{top:0}.hilo::after{bottom:0}
+@media(max-width:760px){#problema{padding-top:56px}}
+
+.board .tb .gl{display:block;color:rgba(255,255,255,.92);font:400 16px/1.45 'Open Sans',sans-serif;margin:5px 0 7px}
+.board .vuelta{color:#fff;font:700 15px/1.5 'Open Sans',sans-serif}
+@media(min-width:901px){
+ #metodo .board{position:relative;margin-top:64px}
+ .board .tb .wh{margin-top:auto}.board .tb[aria-expanded=true] .gl{color:#3d3a52}
+ .board .vuelta{position:absolute;left:8px;top:-22px;right:calc((100% - 66px)/4 - 14px);height:36px;border:6px solid var(--p);border-bottom:0;text-align:center}
+ .board .vuelta span{margin-top:-15px;padding:0 16px;background:var(--vd)}
+ .board .vuelta{display:flex;justify-content:center;align-items:flex-start}
+}
+@media(max-width:900px){
+ .board{display:flex!important;flex-direction:column}
+ .board .st:not(:last-child)::before,.board .st:last-child::before{content:"";position:absolute;left:8px;top:38px;bottom:-22px;width:6px;background:var(--p)}
+ .board .vuelta{order:9;position:relative;padding:4px 0 0 40px;font-size:16px}
+ .board .vuelta::before{content:"";position:absolute;left:0;top:5px;width:22px;height:22px;box-sizing:border-box;border:6px solid var(--p);background:var(--vd)}
+}
 </style>
+<link rel="stylesheet" href="/assets/plan.css">
 <script>
 /* ===== HINENI · Capa de medición con consentimiento (Consent Mode v2) ===== */
 window.HM={GA4:'G-FKVM2SL15F',PIXEL:'1030857789649938',CLARITY:'',LINKEDIN:''};
@@ -526,7 +615,7 @@ window.HM={GA4:'G-FKVM2SL15F',PIXEL:'1030857789649938',CLARITY:'',LINKEDIN:''};
 })(window.HM);
 </script>
 </head>
-<body>
+<body data-sector="otro">
 <a class="skip" href="#main">Saltar al contenido</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="hlogo"><g transform="matrix(1,0,0,1,-1161.917,-1161.095)"><g fill="currentColor" transform="matrix(1,0,0,1,31.917,1161.095)"><rect x="1130" y="0" width="1080" height="1080" style="fill:none;"/><g transform="matrix(0.951,0,0,0.951,83.349,26.061)"><g transform="matrix(1,0,0,1,-36.692,0.194)"><g transform="matrix(0.902,0,0,0.902,209.646,21.078)"><g><g transform="matrix(1.165,0,0,1.165,-1951.056,-2895.031)"><path d="M2945.4,2889.2L2945.4,2935.6L2888.2,2935.6L2888.2,2889.2L2853.6,2889.2L2853.6,3013.8L2888.2,3013.8L2888.2,2963.4L2945.4,2963.4L2945.4,3013.8L2980,3013.8L2980,2889.2L2945.4,2889.2Z"/></g><g transform="matrix(1.165,0,0,1.165,-1951.056,-2895.031)"><rect x="3000.483" y="2889.223" width="34.631" height="124.536"/></g><g transform="matrix(1.165,0,0,1.165,-1951.056,-2895.031)"><path d="M3149.9,2889.2L3149.9,2968.9L3094.1,2889.2L3055.6,2889.2L3055.6,3013.8L3087.8,3013.8L3087.8,2929L3147.2,3013.8L3182.3,3013.8L3182.3,2889.2L3149.9,2889.2Z"/></g><g transform="matrix(1.165,0,0,1.165,-1951.056,-2895.031)"><path d="M3202.8,3013.8L3316.1,3013.8L3316.1,2988.5L3237.4,2988.5L3237.4,2962.2L3305.5,2962.2L3305.5,2938.4L3237.4,2938.4L3237.4,2914.5L3314,2914.5L3314,2889.2L3202.8,2889.2L3202.8,3013.8Z"/></g><g transform="matrix(1.165,0,0,1.165,-1951.056,-2895.031)"><path d="M3425.8,2889.2L3425.8,2968.9L3370,2889.2L3331.4,2889.2L3331.4,3013.8L3363.7,3013.8L3363.7,2929L3423.1,3013.8L3458.2,3013.8L3458.2,2889.2L3425.8,2889.2Z"/></g><g transform="matrix(1.165,0,0,1.165,-1951.056,-2895.031)"><rect x="3478.666" y="2889.223" width="34.631" height="124.536"/></g></g><g><path d="M1376.7,669.7L1376.7,635.7L1391.3,635.7C1395.1,635.7 1398.1,636.4 1400.2,637.9C1402.3,639.5 1403.3,641.6 1403.3,644.4C1403.3,646.4 1402.8,648 1401.9,649.3C1400.9,650.6 1399.7,651.5 1398.2,652.1C1400.3,652.6 1402,653.6 1403.3,655C1404.5,656.4 1405.1,658.3 1405.1,660.6C1405.1,663.5 1404,665.7 1401.9,667.3C1399.8,668.9 1396.6,669.7 1392.3,669.7L1376.7,669.7ZM1380.3,651L1391.1,651C1393.8,651 1395.9,650.5 1397.4,649.4C1399,648.4 1399.7,646.8 1399.7,644.8C1399.7,642.8 1399,641.2 1397.4,640.2C1395.9,639.1 1393.8,638.6 1391.1,638.6L1380.3,638.6L1380.3,651ZM1380.3,666.7L1392.3,666.7C1395.3,666.7 1397.5,666.2 1399.1,665.2C1400.7,664.2 1401.5,662.5 1401.5,660.3C1401.5,658.1 1400.7,656.5 1399.1,655.5C1397.5,654.4 1395.3,653.9 1392.3,653.9L1380.3,653.9L1380.3,666.7Z"/><g transform="matrix(1.165,0,0,1.165,-1951.056,-2895.031)"><path d="M2902.1,3060C2899.3,3060 2897,3059.2 2895.3,3057.6C2893.6,3056.1 2892.8,3053.7 2892.8,3050.5L2892.8,3037.8L2895.8,3037.8L2895.8,3050.3C2895.8,3052.6 2896.3,3054.3 2897.5,3055.5C2898.7,3056.7 2900.3,3057.3 2902.4,3057.3C2904.7,3057.3 2906.5,3056.6 2907.8,3055.2C2909.2,3053.8 2909.8,3051.8 2909.8,3049.3L2909.8,3037.8L2912.8,3037.8L2912.8,3059.8L2909.9,3059.8L2909.9,3055.8C2909.2,3057.1 2908.1,3058.1 2906.8,3058.9C2905.4,3059.6 2903.8,3060 2902.1,3060Z"/></g><g transform="matrix(1.165,0,0,1.165,-1951.056,-2895.031)"><path d="M2932.8,3060C2931,3060 2929.3,3059.7 2927.7,3059.2C2926.1,3058.7 2924.8,3058 2923.9,3057.3L2925.2,3054.9C2926.1,3055.6 2927.2,3056.2 2928.6,3056.7C2930,3057.1 2931.5,3057.4 2933,3057.4C2935.1,3057.4 2936.6,3057.1 2937.5,3056.4C2938.4,3055.8 2938.9,3054.9 2938.9,3053.8C2938.9,3053 2938.6,3052.4 2938.1,3051.9C2937.6,3051.4 2936.9,3051.1 2936.1,3050.9C2935.2,3050.6 2934.3,3050.4 2933.3,3050.3C2932.3,3050.1 2931.3,3049.9 2930.3,3049.7C2929.3,3049.4 2928.3,3049.1 2927.5,3048.7C2926.6,3048.3 2926,3047.7 2925.4,3046.9C2924.9,3046.2 2924.7,3045.2 2924.7,3043.9C2924.7,3042.1 2925.4,3040.6 2926.9,3039.4C2928.4,3038.2 2930.6,3037.7 2933.3,3037.7C2934.8,3037.7 2936.2,3037.8 2937.6,3038.2C2939,3038.6 2940.2,3039.1 2941.1,3039.7L2939.8,3042.1C2938.8,3041.4 2937.8,3040.9 2936.7,3040.6C2935.6,3040.3 2934.5,3040.2 2933.3,3040.2C2931.4,3040.2 2929.9,3040.5 2929,3041.2C2928.1,3041.9 2927.6,3042.8 2927.6,3043.8C2927.6,3044.7 2927.8,3045.3 2928.4,3045.8C2928.9,3046.3 2929.6,3046.6 2930.4,3046.9C2931.3,3047.2 2932.2,3047.4 2933.2,3047.5C2934.2,3047.7 2935.2,3047.9 2936.2,3048.1C2937.3,3048.4 2938.2,3048.7 2939,3049.1C2939.9,3049.5 2940.6,3050.1 2941.1,3050.8C2941.6,3051.6 2941.9,3052.5 2941.9,3053.7C2941.9,3055.6 2941.1,3057.1 2939.5,3058.3C2937.9,3059.4 2935.7,3060 2932.8,3060Z"/></g><g transform="matrix(1.165,0,0,1.165,-1951.056,-2895.031)"><rect x="2953.163" y="3037.82" width="2.962" height="21.941"/></g><g transform="matrix(1.165,0,0,1.165,-1951.056,-2895.031)"><path d="M2954.7,3033C2954.1,3033 2953.5,3032.8 2953.1,3032.4C2952.7,3032 2952.5,3031.5 2952.5,3030.9C2952.5,3030.3 2952.7,3029.9 2953.1,3029.4C2953.5,3029 2954.1,3028.8 2954.7,3028.8C2955.3,3028.8 2955.8,3029 2956.2,3029.4C2956.6,3029.8 2956.8,3030.3 2956.8,3030.9C2956.8,3031.5 2956.6,3032 2956.2,3032.4C2955.8,3032.8 2955.3,3033 2954.7,3033Z"/></g><g transform="matrix(1.165,0,0,1.165,-1951.056,-2895.031)"><path d="M2970.2,3059.8L2970.2,3037.8L2973.1,3037.8L2973.1,3041.9C2973.8,3040.5 2974.9,3039.5 2976.4,3038.8C2977.8,3038 2979.5,3037.7 2981.4,3037.7C2984.1,3037.7 2986.2,3038.4 2987.9,3040C2989.6,3041.5 2990.4,3043.9 2990.4,3047L2990.4,3059.8L2987.5,3059.8L2987.5,3047.3C2987.5,3045 2986.9,3043.3 2985.7,3042.1C2984.6,3040.9 2982.9,3040.3 2980.9,3040.3C2978.5,3040.3 2976.7,3041 2975.3,3042.4C2973.9,3043.8 2973.2,3045.7 2973.2,3048.2L2973.2,3059.8L2970.2,3059.8Z"/></g><path d="M1559.9,669.9C1557.2,669.9 1554.9,669.4 1552.9,668.2C1550.9,667.1 1549.3,665.6 1548.2,663.6C1547,661.7 1546.5,659.4 1546.5,656.9C1546.5,654.4 1547,652.1 1548.1,650.2C1549.2,648.2 1550.7,646.7 1552.5,645.6C1554.4,644.5 1556.6,643.9 1559,643.9C1561.4,643.9 1563.5,644.5 1565.3,645.6C1567.2,646.6 1568.7,648.2 1569.7,650.1C1570.8,652.1 1571.4,654.3 1571.4,656.9C1571.4,657.1 1571.3,657.2 1571.3,657.4C1571.3,657.6 1571.3,657.8 1571.3,658L1549.9,658C1550,659.7 1550.5,661.3 1551.4,662.6C1552.3,664 1553.5,665 1555,665.7C1556.4,666.5 1558.1,666.9 1560,666.9C1561.5,666.9 1563,666.6 1564.3,666C1565.7,665.5 1566.8,664.6 1567.8,663.5L1569.7,665.7C1568.6,667.1 1567.2,668.1 1565.5,668.9C1563.8,669.6 1561.9,669.9 1559.9,669.9ZM1549.9,655.4L1568,655.4C1567.9,653.7 1567.4,652.2 1566.6,651C1565.8,649.7 1564.8,648.7 1563.4,648C1562.1,647.3 1560.6,646.9 1559,646.9C1557.3,646.9 1555.8,647.2 1554.5,648C1553.2,648.7 1552.1,649.7 1551.3,650.9C1550.5,652.2 1550,653.7 1549.9,655.4Z"/><g transform="matrix(1.165,0,0,1.165,-1951.056,-2895.031)"><path d="M3041.2,3060C3039.4,3060 3037.7,3059.7 3036.1,3059.2C3034.5,3058.7 3033.2,3058 3032.3,3057.3L3033.6,3054.9C3034.5,3055.6 3035.6,3056.2 3037,3056.7C3038.4,3057.1 3039.9,3057.4 3041.4,3057.4C3043.5,3057.4 3045,3057.1 3045.9,3056.4C3046.9,3055.8 3047.3,3054.9 3047.3,3053.8C3047.3,3053 3047.1,3052.4 3046.5,3051.9C3046,3051.4 3045.3,3051.1 3044.5,3050.9C3043.6,3050.6 3042.7,3050.4 3041.7,3050.3C3040.7,3050.1 3039.7,3049.9 3038.7,3049.7C3037.7,3049.4 3036.8,3049.1 3035.9,3048.7C3035.1,3048.3 3034.4,3047.7 3033.9,3046.9C3033.3,3046.2 3033.1,3045.2 3033.1,3043.9C3033.1,3042.1 3033.8,3040.6 3035.3,3039.4C3036.8,3038.2 3039,3037.7 3041.8,3037.7C3043.2,3037.7 3044.6,3037.8 3046,3038.2C3047.4,3038.6 3048.6,3039.1 3049.5,3039.7L3048.2,3042.1C3047.3,3041.4 3046.2,3040.9 3045.1,3040.6C3044,3040.3 3042.9,3040.2 3041.8,3040.2C3039.8,3040.2 3038.3,3040.5 3037.4,3041.2C3036.5,3041.9 3036,3042.8 3036,3043.8C3036,3044.7 3036.3,3045.3 3036.8,3045.8C3037.3,3046.3 3038,3046.6 3038.8,3046.9C3039.7,3047.2 3040.6,3047.4 3041.6,3047.5C3042.6,3047.7 3043.6,3047.9 3044.7,3048.1C3045.7,3048.4 3046.6,3048.7 3047.5,3049.1C3048.3,3049.5 3049,3050.1 3049.5,3050.8C3050,3051.6 3050.3,3052.5 3050.3,3053.7C3050.3,3055.6 3049.5,3057.1 3047.9,3058.3C3046.3,3059.4 3044.1,3060 3041.2,3060Z"/></g><g transform="matrix(1.165,0,0,1.165,-1951.056,-2895.031)"><path d="M3067.5,3060C3065.7,3060 3063.9,3059.7 3062.3,3059.2C3060.7,3058.7 3059.4,3058 3058.5,3057.3L3059.9,3054.9C3060.7,3055.6 3061.9,3056.2 3063.2,3056.7C3064.6,3057.1 3066.1,3057.4 3067.7,3057.4C3069.8,3057.4 3071.3,3057.1 3072.2,3056.4C3073.1,3055.8 3073.5,3054.9 3073.5,3053.8C3073.5,3053 3073.3,3052.4 3072.8,3051.9C3072.3,3051.4 3071.6,3051.1 3070.7,3050.9C3069.9,3050.6 3069,3050.4 3067.9,3050.3C3066.9,3050.1 3065.9,3049.9 3064.9,3049.7C3063.9,3049.4 3063,3049.1 3062.1,3048.7C3061.3,3048.3 3060.6,3047.7 3060.1,3046.9C3059.6,3046.2 3059.3,3045.2 3059.3,3043.9C3059.3,3042.1 3060.1,3040.6 3061.6,3039.4C3063.1,3038.2 3065.2,3037.7 3068,3037.7C3069.4,3037.7 3070.8,3037.8 3072.3,3038.2C3073.7,3038.6 3074.8,3039.1 3075.8,3039.7L3074.5,3042.1C3073.5,3041.4 3072.4,3040.9 3071.3,3040.6C3070.2,3040.3 3069.1,3040.2 3068,3040.2C3066,3040.2 3064.6,3040.5 3063.7,3041.2C3062.7,3041.9 3062.3,3042.8 3062.3,3043.8C3062.3,3044.7 3062.5,3045.3 3063,3045.8C3063.5,3046.3 3064.2,3046.6 3065.1,3046.9C3065.9,3047.2 3066.8,3047.4 3067.9,3047.5C3068.9,3047.7 3069.9,3047.9 3070.9,3048.1C3071.9,3048.4 3072.8,3048.7 3073.7,3049.1C3074.5,3049.5 3075.2,3050.1 3075.7,3050.8C3076.3,3051.6 3076.5,3052.5 3076.5,3053.7C3076.5,3055.6 3075.7,3057.1 3074.1,3058.3C3072.5,3059.4 3070.3,3060 3067.5,3060Z"/></g><g transform="matrix(1.165,0,0,1.165,-1951.056,-2895.031)"><path d="M3118,3060C3115.8,3060 3113.7,3059.6 3111.9,3058.9C3110,3058.2 3108.4,3057.1 3107,3055.8C3105.6,3054.5 3104.5,3052.9 3103.8,3051.1C3103,3049.3 3102.6,3047.3 3102.6,3045.2C3102.6,3043 3103,3041 3103.8,3039.2C3104.5,3037.4 3105.6,3035.9 3107,3034.5C3108.4,3033.2 3110,3032.2 3111.9,3031.4C3113.8,3030.7 3115.8,3030.3 3118.1,3030.3C3120.3,3030.3 3122.3,3030.7 3124.1,3031.4C3126,3032.1 3127.6,3033.1 3128.9,3034.5L3127,3036.5C3125.8,3035.3 3124.4,3034.4 3122.9,3033.9C3121.5,3033.3 3119.9,3033.1 3118.2,3033.1C3115.8,3033.1 3113.6,3033.6 3111.7,3034.6C3109.9,3035.7 3108.4,3037.1 3107.3,3038.9C3106.2,3040.8 3105.7,3042.9 3105.7,3045.2C3105.7,3047.5 3106.2,3049.5 3107.3,3051.4C3108.4,3053.2 3109.9,3054.6 3111.7,3055.7C3113.6,3056.7 3115.7,3057.3 3118.1,3057.3C3119.5,3057.3 3120.9,3057.1 3122.2,3056.7C3123.5,3056.4 3124.7,3055.8 3125.8,3055L3125.8,3045.2L3128.7,3045.2L3128.7,3056.3C3127.3,3057.6 3125.7,3058.5 3123.9,3059.1C3122,3059.7 3120,3060 3118,3060Z"/></g><g transform="matrix(1.165,0,0,1.165,-1951.056,-2895.031)"><path d="M3142.7,3059.8L3142.7,3037.8L3145.5,3037.8L3145.5,3042.1C3146.9,3039.1 3149.7,3037.7 3153.7,3037.7L3153.7,3040.5C3153.6,3040.5 3153.5,3040.5 3153.3,3040.5C3153.2,3040.5 3153.1,3040.5 3153,3040.5C3150.7,3040.5 3148.9,3041.2 3147.6,3042.6C3146.3,3044 3145.6,3046 3145.6,3048.6L3145.6,3059.8L3142.7,3059.8Z"/></g><path d="M1746.4,669.9C1743.9,669.9 1741.6,669.4 1739.7,668.2C1737.7,667.1 1736.2,665.6 1735,663.6C1733.9,661.7 1733.3,659.4 1733.3,656.9C1733.3,654.4 1733.9,652.1 1735,650.2C1736.2,648.2 1737.7,646.7 1739.7,645.6C1741.6,644.5 1743.9,643.9 1746.4,643.9C1748.8,643.9 1751.1,644.5 1753,645.6C1755,646.7 1756.5,648.2 1757.6,650.2C1758.8,652.1 1759.3,654.4 1759.3,656.9C1759.3,659.4 1758.8,661.7 1757.6,663.6C1756.5,665.6 1755,667.1 1753,668.2C1751.1,669.4 1748.8,669.9 1746.4,669.9ZM1746.4,666.9C1748.2,666.9 1749.8,666.4 1751.2,665.6C1752.6,664.8 1753.8,663.6 1754.6,662.1C1755.4,660.6 1755.8,658.9 1755.8,656.9C1755.8,654.9 1755.4,653.2 1754.6,651.7C1753.8,650.2 1752.6,649 1751.2,648.2C1749.8,647.4 1748.2,646.9 1746.4,646.9C1744.5,646.9 1742.9,647.4 1741.5,648.2C1740,649 1738.9,650.2 1738.1,651.7C1737.2,653.2 1736.8,654.9 1736.8,656.9C1736.8,658.9 1737.2,660.6 1738.1,662.1C1738.9,663.6 1740,664.8 1741.5,665.6C1742.9,666.4 1744.5,666.9 1746.4,666.9Z"/><g transform="matrix(1.165,0,0,1.165,-1951.056,-2895.031)"><path d="M3200.5,3059.8L3192.3,3037.8L3195.1,3037.8L3201.9,3056.4L3209,3037.8L3211.6,3037.8L3218.6,3056.4L3225.6,3037.8L3228.3,3037.8L3220,3059.8L3217.2,3059.8L3210.3,3041.8L3203.3,3059.8L3200.5,3059.8Z"/></g><g transform="matrix(1.165,0,0,1.165,-1951.056,-2895.031)"><path d="M3245.8,3060C3243.7,3060 3242.1,3059.4 3241,3058.3C3239.9,3057.2 3239.4,3055.6 3239.4,3053.6L3239.4,3040.3L3235.4,3040.3L3235.4,3037.8L3239.4,3037.8L3239.4,3033L3242.3,3033L3242.3,3037.8L3249,3037.8L3249,3040.3L3242.3,3040.3L3242.3,3053.4C3242.3,3056.1 3243.6,3057.4 3246.1,3057.4C3247.4,3057.4 3248.5,3057.1 3249.4,3056.3L3250.4,3058.4C3249.8,3059 3249.1,3059.3 3248.3,3059.6C3247.5,3059.8 3246.6,3060 3245.8,3060Z"/></g><g transform="matrix(1.165,0,0,1.165,-1951.056,-2895.031)"><path d="M3261.6,3059.8L3261.6,3028.8L3264.6,3028.8L3264.6,3041.7C3265.4,3040.4 3266.5,3039.4 3267.9,3038.7C3269.3,3038 3270.9,3037.7 3272.8,3037.7C3275.5,3037.7 3277.7,3038.4 3279.3,3040C3281,3041.5 3281.8,3043.9 3281.8,3047L3281.8,3059.8L3278.9,3059.8L3278.9,3047.3C3278.9,3045 3278.3,3043.3 3277.1,3042.1C3276,3040.9 3274.4,3040.3 3272.3,3040.3C3269.9,3040.3 3268.1,3041 3266.7,3042.4C3265.3,3043.8 3264.6,3045.7 3264.6,3048.2L3264.6,3059.8L3261.6,3059.8Z"/></g><g transform="matrix(1.165,0,0,1.165,-1951.056,-2895.031)"><path d="M3321.2,3060C3319,3060 3316.9,3059.7 3314.9,3058.9C3312.9,3058.2 3311.4,3057.3 3310.3,3056.2L3311.5,3053.8C3312.6,3054.9 3313.9,3055.7 3315.7,3056.4C3317.4,3057.1 3319.2,3057.4 3321.2,3057.4C3323.9,3057.4 3325.9,3056.9 3327.1,3055.9C3328.4,3054.9 3329,3053.7 3329,3052.2C3329,3051.1 3328.7,3050.2 3328,3049.5C3327.4,3048.8 3326.5,3048.3 3325.5,3047.9C3324.4,3047.4 3323.2,3047.1 3322,3046.8C3320.7,3046.5 3319.4,3046.2 3318.1,3045.8C3316.8,3045.5 3315.7,3045 3314.6,3044.4C3313.5,3043.8 3312.7,3043.1 3312,3042.1C3311.3,3041.1 3311,3039.9 3311,3038.3C3311,3036.9 3311.4,3035.6 3312.2,3034.4C3312.9,3033.1 3314.1,3032.2 3315.7,3031.4C3317.3,3030.7 3319.3,3030.3 3321.8,3030.3C3323.4,3030.3 3325.1,3030.5 3326.7,3031C3328.3,3031.5 3329.7,3032.1 3330.8,3032.9L3329.8,3035.4C3328.5,3034.5 3327.2,3033.9 3325.8,3033.5C3324.4,3033.1 3323.1,3032.9 3321.8,3032.9C3319.1,3032.9 3317.2,3033.5 3315.9,3034.5C3314.7,3035.5 3314.1,3036.8 3314.1,3038.2C3314.1,3039.4 3314.4,3040.3 3315,3041C3315.7,3041.7 3316.6,3042.2 3317.6,3042.6C3318.7,3043 3319.9,3043.4 3321.2,3043.7C3322.4,3044 3323.7,3044.3 3325,3044.7C3326.2,3045 3327.4,3045.5 3328.5,3046.1C3329.6,3046.6 3330.4,3047.4 3331.1,3048.3C3331.7,3049.3 3332,3050.5 3332,3052C3332,3053.5 3331.7,3054.8 3330.9,3056C3330.1,3057.2 3328.9,3058.2 3327.3,3058.9C3325.7,3059.6 3323.7,3060 3321.2,3060Z"/></g><g transform="matrix(1.165,0,0,1.165,-1951.056,-2895.031)"><path d="M3344.1,3068.1C3343.1,3068.1 3342.1,3067.9 3341.2,3067.6C3340.3,3067.2 3339.5,3066.7 3338.8,3066.1L3340.2,3063.8C3341.3,3065 3342.6,3065.5 3344.2,3065.5C3345.2,3065.5 3346,3065.2 3346.7,3064.7C3347.4,3064.2 3348.1,3063.2 3348.7,3061.8L3349.7,3059.7L3339.9,3037.8L3343,3037.8L3351.2,3056.5L3359.5,3037.8L3362.4,3037.8L3351.4,3062.4C3350.5,3064.6 3349.5,3066 3348.3,3066.9C3347.1,3067.7 3345.7,3068.1 3344.1,3068.1Z"/></g><g transform="matrix(1.165,0,0,1.165,-1951.056,-2895.031)"><path d="M3378.1,3060C3376.2,3060 3374.5,3059.7 3372.9,3059.2C3371.3,3058.7 3370,3058 3369.1,3057.3L3370.5,3054.9C3371.3,3055.6 3372.5,3056.2 3373.8,3056.7C3375.2,3057.1 3376.7,3057.4 3378.3,3057.4C3380.3,3057.4 3381.9,3057.1 3382.8,3056.4C3383.7,3055.8 3384.1,3054.9 3384.1,3053.8C3384.1,3053 3383.9,3052.4 3383.4,3051.9C3382.9,3051.4 3382.2,3051.1 3381.3,3050.9C3380.5,3050.6 3379.6,3050.4 3378.5,3050.3C3377.5,3050.1 3376.5,3049.9 3375.5,3049.7C3374.5,3049.4 3373.6,3049.1 3372.7,3048.7C3371.9,3048.3 3371.2,3047.7 3370.7,3046.9C3370.2,3046.2 3369.9,3045.2 3369.9,3043.9C3369.9,3042.1 3370.7,3040.6 3372.2,3039.4C3373.7,3038.2 3375.8,3037.7 3378.6,3037.7C3380,3037.7 3381.4,3037.8 3382.9,3038.2C3384.3,3038.6 3385.4,3039.1 3386.4,3039.7L3385.1,3042.1C3384.1,3041.4 3383,3040.9 3381.9,3040.6C3380.8,3040.3 3379.7,3040.2 3378.6,3040.2C3376.6,3040.2 3375.2,3040.5 3374.3,3041.2C3373.3,3041.9 3372.9,3042.8 3372.9,3043.8C3372.9,3044.7 3373.1,3045.3 3373.6,3045.8C3374.1,3046.3 3374.8,3046.6 3375.7,3046.9C3376.5,3047.2 3377.4,3047.4 3378.5,3047.5C3379.5,3047.7 3380.5,3047.9 3381.5,3048.1C3382.5,3048.4 3383.4,3048.7 3384.3,3049.1C3385.1,3049.5 3385.8,3050.1 3386.3,3050.8C3386.8,3051.6 3387.1,3052.5 3387.1,3053.7C3387.1,3055.6 3386.3,3057.1 3384.7,3058.3C3383.1,3059.4 3380.9,3060 3378.1,3060Z"/></g><g transform="matrix(1.165,0,0,1.165,-1951.056,-2895.031)"><path d="M3405.3,3060C3403.3,3060 3401.7,3059.4 3400.6,3058.3C3399.5,3057.2 3398.9,3055.6 3398.9,3053.6L3398.9,3040.3L3395,3040.3L3395,3037.8L3398.9,3037.8L3398.9,3033L3401.9,3033L3401.9,3037.8L3408.5,3037.8L3408.5,3040.3L3401.9,3040.3L3401.9,3053.4C3401.9,3056.1 3403.1,3057.4 3405.7,3057.4C3407,3057.4 3408.1,3057.1 3408.9,3056.3L3410,3058.4C3409.4,3059 3408.7,3059.3 3407.9,3059.6C3407,3059.8 3406.2,3060 3405.3,3060Z"/></g><path d="M2044.6,669.9C2042,669.9 2039.7,669.4 2037.6,668.2C2035.6,667.1 2034.1,665.6 2032.9,663.6C2031.8,661.7 2031.2,659.4 2031.2,656.9C2031.2,654.4 2031.8,652.1 2032.9,650.2C2033.9,648.2 2035.4,646.7 2037.3,645.6C2039.2,644.5 2041.3,643.9 2043.7,643.9C2046.1,643.9 2048.2,644.5 2050.1,645.6C2052,646.6 2053.4,648.2 2054.5,650.1C2055.6,652.1 2056.1,654.3 2056.1,656.9C2056.1,657.1 2056.1,657.2 2056.1,657.4C2056.1,657.6 2056.1,657.8 2056.1,658L2034.6,658C2034.8,659.7 2035.3,661.3 2036.2,662.6C2037.1,664 2038.2,665 2039.7,665.7C2041.2,666.5 2042.9,666.9 2044.7,666.9C2046.3,666.9 2047.7,666.6 2049.1,666C2050.4,665.5 2051.6,664.6 2052.6,663.5L2054.5,665.7C2053.3,667.1 2051.9,668.1 2050.2,668.9C2048.5,669.6 2046.7,669.9 2044.6,669.9ZM2034.7,655.4L2052.8,655.4C2052.7,653.7 2052.2,652.2 2051.4,651C2050.6,649.7 2049.5,648.7 2048.2,648C2046.9,647.3 2045.4,646.9 2043.7,646.9C2042.1,646.9 2040.6,647.2 2039.3,648C2038,648.7 2036.9,649.7 2036.1,650.9C2035.3,652.2 2034.8,653.7 2034.7,655.4Z"/><g transform="matrix(1.165,0,0,1.165,-1951.056,-2895.031)"><path d="M3451.4,3059.8L3451.4,3037.8L3454.3,3037.8L3454.3,3041.8C3455,3040.5 3456.1,3039.5 3457.5,3038.7C3458.9,3038 3460.5,3037.7 3462.3,3037.7C3464.1,3037.7 3465.7,3038 3467.1,3038.8C3468.5,3039.6 3469.5,3040.8 3470.1,3042.3C3470.9,3040.9 3472,3039.7 3473.6,3038.9C3475.1,3038.1 3476.8,3037.7 3478.8,3037.7C3481.5,3037.7 3483.6,3038.4 3485.2,3040C3486.8,3041.5 3487.6,3043.9 3487.6,3047L3487.6,3059.8L3484.7,3059.8L3484.7,3047.3C3484.7,3045 3484.1,3043.3 3483,3042.1C3481.9,3040.9 3480.4,3040.3 3478.4,3040.3C3476.1,3040.3 3474.3,3041 3473,3042.4C3471.7,3043.8 3471,3045.7 3471,3048.2L3471,3059.8L3468.1,3059.8L3468.1,3047.3C3468.1,3045 3467.5,3043.3 3466.4,3042.1C3465.3,3040.9 3463.7,3040.3 3461.7,3040.3C3459.5,3040.3 3457.7,3041 3456.4,3042.4C3455.1,3043.8 3454.4,3045.7 3454.4,3048.2L3454.4,3059.8L3451.4,3059.8Z"/></g><g transform="matrix(1.165,0,0,1.165,-1951.056,-2895.031)"><path d="M3507.4,3060C3505.6,3060 3503.9,3059.7 3502.3,3059.2C3500.7,3058.7 3499.4,3058 3498.5,3057.3L3499.8,3054.9C3500.7,3055.6 3501.8,3056.2 3503.2,3056.7C3504.6,3057.1 3506.1,3057.4 3507.6,3057.4C3509.7,3057.4 3511.2,3057.1 3512.1,3056.4C3513,3055.8 3513.5,3054.9 3513.5,3053.8C3513.5,3053 3513.2,3052.4 3512.7,3051.9C3512.2,3051.4 3511.5,3051.1 3510.7,3050.9C3509.8,3050.6 3508.9,3050.4 3507.9,3050.3C3506.9,3050.1 3505.9,3049.9 3504.9,3049.7C3503.9,3049.4 3502.9,3049.1 3502.1,3048.7C3501.2,3048.3 3500.6,3047.7 3500,3046.9C3499.5,3046.2 3499.3,3045.2 3499.3,3043.9C3499.3,3042.1 3500,3040.6 3501.5,3039.4C3503,3038.2 3505.2,3037.7 3508,3037.7C3509.4,3037.7 3510.8,3037.8 3512.2,3038.2C3513.6,3038.6 3514.8,3039.1 3515.7,3039.7L3514.4,3042.1C3513.4,3041.4 3512.4,3040.9 3511.3,3040.6C3510.2,3040.3 3509.1,3040.2 3508,3040.2C3506,3040.2 3504.5,3040.5 3503.6,3041.2C3502.7,3041.9 3502.2,3042.8 3502.2,3043.8C3502.2,3044.7 3502.5,3045.3 3503,3045.8C3503.5,3046.3 3504.2,3046.6 3505,3046.9C3505.9,3047.2 3506.8,3047.4 3507.8,3047.5C3508.8,3047.7 3509.8,3047.9 3510.8,3048.1C3511.9,3048.4 3512.8,3048.7 3513.6,3049.1C3514.5,3049.5 3515.2,3050.1 3515.7,3050.8C3516.2,3051.6 3516.5,3052.5 3516.5,3053.7C3516.5,3055.6 3515.7,3057.1 3514.1,3058.3C3512.5,3059.4 3510.3,3060 3507.4,3060Z"/></g></g></g></g><g transform="matrix(0.258,0,0,0.258,1164.219,372.843)"><g transform="matrix(1,0,0,1,0,0.045)"><path d="M435.8,286.5L538.1,286.5C589.7,286.5 635.7,297.2 676.2,318.6C716.7,340.1 748.2,370 770.6,408.3C793,446.6 804.2,490.3 804.2,539.5C804.2,588.7 792.7,632.4 769.8,670.7C747,709 715,738.9 674.1,760.4C633.1,781.8 586.3,792.5 533.8,792.5L435.8,792.5L435.8,673.8L542.5,673.8C570.5,673.8 595.4,668.1 617.2,656.8C639,645.4 656,629.5 668.2,609.2C680.4,588.8 686.5,565.6 686.5,539.5C686.5,513.4 680.6,490.2 668.6,469.8C656.7,449.5 639.9,433.6 618.3,422.3C596.8,410.9 572.2,405.2 544.8,405.2L435.8,405.2L435.8,286.5Z" style="fill:rgb(255,49,49);"/></g><g transform="matrix(0.738,0,0,0.738,-91.097,140.817)"><rect x="472.227" y="481.187" width="118.648" height="118.648" style="fill:rgb(255,49,49);"/></g><g><g transform="matrix(1,0,0,1,-36.47,0)"><rect x="472.227" y="481.187" width="118.648" height="118.648" style="fill:rgb(255,0,153);"/></g><g transform="matrix(1,0,0,1,-230.531,-194.747)"><rect x="472.227" y="481.187" width="118.648" height="118.648" style="fill:rgb(255,0,153);"/></g><g transform="matrix(1,0,0,1,-230.531,192.503)"><rect x="472.227" y="481.187" width="118.648" height="118.648" style="fill:rgb(255,0,153);"/></g><g transform="matrix(1,0,0,1,-38.59,-0.703)"><path d="M343.6,365.6C339.5,361.6 339.5,355 343.6,350.9C347.6,346.8 354.2,346.8 358.3,350.9L513.5,506.1C517.6,510.2 517.6,516.8 513.5,520.9C509.5,524.9 502.9,524.9 498.8,520.9L343.6,365.6Z" style="fill:rgb(255,0,153);"/></g><g transform="matrix(-0,-1,1,-0,-45.918,1072.763)"><path d="M343.6,365.6C339.5,361.6 339.5,355 343.6,350.9C347.6,346.8 354.2,346.8 358.3,350.9L513.5,506.1C517.6,510.2 517.6,516.8 513.5,520.9C509.5,524.9 502.9,524.9 498.8,520.9L343.6,365.6Z" style="fill:rgb(255,0,153);"/></g></g></g></g></g></g></g><g id="hicon"><g transform="matrix(1,0,0,1,-1161.917,-1161.095)"><g transform="matrix(1,0,0,1,31.917,1161.095)"><g transform="matrix(0.95147,0,0,0.95147,83.349,26.061)"><g transform="matrix(0.258,0,0,0.258,1164.219,372.843)"><g transform="matrix(1,0,0,1,0,0.045)"><path d="M435.8,286.5L538.1,286.5C589.7,286.5 635.7,297.2 676.2,318.6C716.7,340.1 748.2,370 770.6,408.3C793,446.6 804.2,490.3 804.2,539.5C804.2,588.7 792.7,632.4 769.8,670.7C747,709 715,738.9 674.1,760.4C633.1,781.8 586.3,792.5 533.8,792.5L435.8,792.5L435.8,673.8L542.5,673.8C570.5,673.8 595.4,668.1 617.2,656.8C639,645.4 656,629.5 668.2,609.2C680.4,588.8 686.5,565.6 686.5,539.5C686.5,513.4 680.6,490.2 668.6,469.8C656.7,449.5 639.9,433.6 618.3,422.3C596.8,410.9 572.2,405.2 544.8,405.2L435.8,405.2L435.8,286.5Z" style="fill:rgb(255,49,49);"/></g><g transform="matrix(0.738,0,0,0.738,-91.097,140.817)"><rect x="472.227" y="481.187" width="118.648" height="118.648" style="fill:rgb(255,49,49);"/></g><g><g transform="matrix(1,0,0,1,-36.47,0)"><rect x="472.227" y="481.187" width="118.648" height="118.648" style="fill:rgb(255,0,153);"/></g><g transform="matrix(1,0,0,1,-230.531,-194.747)"><rect x="472.227" y="481.187" width="118.648" height="118.648" style="fill:rgb(255,0,153);"/></g><g transform="matrix(1,0,0,1,-230.531,192.503)"><rect x="472.227" y="481.187" width="118.648" height="118.648" style="fill:rgb(255,0,153);"/></g><g transform="matrix(1,0,0,1,-38.59,-0.703)"><path d="M343.6,365.6C339.5,361.6 339.5,355 343.6,350.9C347.6,346.8 354.2,346.8 358.3,350.9L513.5,506.1C517.6,510.2 517.6,516.8 513.5,520.9C509.5,524.9 502.9,524.9 498.8,520.9L343.6,365.6Z" style="fill:rgb(255,0,153);"/></g><g transform="matrix(-0,-1,1,-0,-45.918,1072.763)"><path d="M343.6,365.6C339.5,361.6 339.5,355 343.6,350.9C347.6,346.8 354.2,346.8 358.3,350.9L513.5,506.1C517.6,510.2 517.6,516.8 513.5,520.9C509.5,524.9 502.9,524.9 498.8,520.9L343.6,365.6Z" style="fill:rgb(255,0,153);"/></g></g></g></g></g></g></g></defs></svg>
 
@@ -534,186 +623,178 @@ window.HM={GA4:'G-FKVM2SL15F',PIXEL:'1030857789649938',CLARITY:'',LINKEDIN:''};
   <div class="wrap">
     <a href="#top" class="logo"><svg class="brandlogo" viewBox="112 442 858 192" role="img" aria-label="HINENI Business Growth Systems"><use href="#hlogo"/></svg></a>
     <ul id="navlist">
-      <li><a href="#problema">El problema</a></li>
-      <li><a href="#sistema">El sistema</a></li>
-      <li><a href="#metodo">Cómo trabajamos</a></li>
-      <li><a href="#packs">Packs</a></li>
+      <li><a href="#sistema">Qué hacemos</a></li>
+      <li><a href="#metodo">Cómo lo hacemos</a></li>
+      <li><a href="#precio">Cuánto cuesta</a></li>
+      <li><a href="#clientes">Con quiénes trabajamos</a></li>
       <li><a href="/articulos/">Artículos</a></li>
-      <li class="m-only"><a class="btn btn-primary" href="https://calendly.com/diagnostico-hineni/diagnostico_comercial" data-agenda target="_blank" rel="noopener">Agenda tu diagnóstico</a></li>
+      <li class="m-only"><a class="btn btn-primary" href="?plan=1" data-plan>Descubre por dónde empezar</a></li>
     </ul>
-    <a class="btn btn-primary" href="https://calendly.com/diagnostico-hineni/diagnostico_comercial" data-agenda target="_blank" rel="noopener">Agenda tu diagnóstico</a>
+    <a class="btn btn-primary" href="?plan=1" data-plan>Descubre por dónde empezar</a>
     <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navlist"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="b1" d="M4 7h16"/><path class="b2" d="M4 12h16"/><path class="b3" d="M4 17h16"/></svg></button>
   </div>
 </nav>
 
 <main id="main">
 <header class="hero" id="top">
+  <div class="hv"><video id="hv" muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video></div>
+  <button type="button" class="hv-b" id="hvb" aria-label="Pausar video"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="pa" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="pl" d="M8 5l11 7-11 7z"/></svg></button>
   <div class="hero-mark" aria-hidden="true"><svg class="brandicon" viewBox="112 442 155 142" aria-hidden="true"><use href="#hicon"/></svg></div>
   <div class="wrap">
     <div>
-      <div class="eyebrow">Business Growth Systems</div>
-      <h1>Tu negocio no necesita más publicidad. <em>Necesita un sistema comercial.</em></h1>
-      <p class="sub">Definimos contigo un norte comercial medible y conectamos las piezas de tu negocio para que cada decisión se apoye en datos.</p>
+      <h1>Estructuramos tu negocio <em>comercialmente.</em></h1>
+      <p class="sub">Diseñamos e implementamos <b>sistemas inteligentes de adquisición y conversión de clientes</b> para pequeñas y medianas empresas en Latinoamérica.</p>
       <div class="ctas">
-        <a class="btn btn-primary" href="https://calendly.com/diagnostico-hineni/diagnostico_comercial" data-agenda target="_blank" rel="noopener">Agenda tu diagnóstico →</a>
-        <a class="btn btn-ghost" href="#test">¿Dónde pierdes ventas? Haz el test</a>
+        <a class="btn btn-primary" href="?plan=1" data-plan>Descubre por dónde empezar →</a>
       </div>
     </div>
 </div>
 </header>
 
-<section class="clients" aria-label="Empresas con las que trabajamos">
-  <div class="wrap"><p class="k">Empresas con las que trabajamos</p></div>
-  <div class="marquee"><ul class="mq"><li class="cl-serif">Antara Hotel</li><li class="cl-sans">Hotel Jalara</li><li class="cl-serif">Montesierpe Casa Hacienda</li><li class="cl-caps">Los Tambos Boutique</li><li class="cl-wide">Century Flight Academy</li></ul><ul class="mq" aria-hidden="true"><li class="cl-serif">Antara Hotel</li><li class="cl-sans">Hotel Jalara</li><li class="cl-serif">Montesierpe Casa Hacienda</li><li class="cl-caps">Los Tambos Boutique</li><li class="cl-wide">Century Flight Academy</li></ul></div>
-</section>
+
 
 <section id="problema">
   <div class="wrap center reveal">
-    <div class="eyebrow">El problema</div>
-    <h2>¿Te suena familiar?</h2>
-    <p class="lead">Tu negocio tiene actividad, pero no siempre tiene claro hacia dónde se dirige.</p>
+    <h2>Sin un sistema comercial, decides por intuición</h2>
   </div>
-  <div class="wrap">
-    <div class="grid3 reveal">
-      <div class="sym"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l3-3 3 2 5-6"/><path d="M15 8h3v3"/></svg></div><p>Inviertes en publicidad, pero no sabes cuántas de esas personas terminan comprando.</p></div>
-      <div class="sym"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg></div><p>Decides por intuición porque la información está repartida en herramientas que no se conectan.</p></div>
-      <div class="sym"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20a6 6 0 0 1 12 0M14.5 20a4.5 4.5 0 0 1 6.5-4"/></svg></div><p>Cuando las ventas bajan, la reacción es invertir más sin saber dónde está el problema.</p></div>
+  <div class="wrap reveal">
+    <div class="grid3" data-s="otro">
+      <div class="sym"><p>Inviertes en publicidad y no sabes cuántos clientes te trae.</p></div>
+      <div class="sym"><p>Cada persona de tu equipo atiende al cliente a su manera.</p></div>
+      <div class="sym"><p>Nadie vuelve a escribirle a quien preguntó y no compró.</p></div>
     </div>
-    <p class="verdict reveal">Lo que falta es un rumbo medible y <em>un sistema que lo sostenga.</em></p>
-  </div>
-</section>
-
-<section class="quiz-sec" id="test">
-  <div class="wrap center reveal">
-    <div class="eyebrow">Autodiagnóstico · 1 minuto</div>
-    <h2>¿Dónde está perdiendo ventas tu negocio?</h2>
-    <p class="lead">Cinco preguntas, respuesta inmediata. No te pedimos datos para ver tu resultado.</p>
-  </div>
-  <div class="wrap">
-    <div class="quiz reveal" id="quiz">
-      <div class="qprog" aria-live="polite"><span id="qcount">0 de 5 respondidas</span><div class="qbar"><i id="qfill"></i></div></div>
-      <div class="q"><span>¿Sabes cuántas ventas te trajo tu publicidad el mes pasado?</span><div class="yn" role="group"><button type="button" class="si" aria-pressed="false">Sí</button><button type="button" class="no" aria-pressed="false">No</button></div></div>
-      <div class="q"><span>¿Respondes cada consulta en menos de 15 minutos, incluso de noche y fines de semana?</span><div class="yn" role="group"><button type="button" class="si" aria-pressed="false">Sí</button><button type="button" class="no" aria-pressed="false">No</button></div></div>
-      <div class="q"><span>¿Cada consulta queda registrada con su estado y su responsable?</span><div class="yn" role="group"><button type="button" class="si" aria-pressed="false">Sí</button><button type="button" class="no" aria-pressed="false">No</button></div></div>
-      <div class="q"><span>¿Vuelves a contactar a quien consultó y no compró?</span><div class="yn" role="group"><button type="button" class="si" aria-pressed="false">Sí</button><button type="button" class="no" aria-pressed="false">No</button></div></div>
-      <div class="q"><span>¿Defines tus precios y campañas con datos de tu propio negocio?</span><div class="yn" role="group"><button type="button" class="si" aria-pressed="false">Sí</button><button type="button" class="no" aria-pressed="false">No</button></div></div>
-      <div class="result" id="result">
-        <div class="score" id="score"></div>
-        <p id="msg"></p>
-        <a class="btn btn-primary" id="resCta" target="_blank" rel="noopener" href="#">Quiero cerrar estas fugas →</a>
-      </div>
+    <div class="grid3" data-s="hotel">
+      <div class="sym"><p>Inviertes en publicidad y no sabes cuántos huéspedes te trae.</p></div>
+      <div class="sym"><p>Cada persona de tu equipo atiende al huésped a su manera.</p></div>
+      <div class="sym"><p>Nadie vuelve a escribirle a quien preguntó y no reservó.</p></div>
     </div>
+    <div class="grid3" data-s="educacion">
+      <div class="sym"><p>Inviertes en publicidad y no sabes cuántos alumnos te trae.</p></div>
+      <div class="sym"><p>Cada persona de tu equipo atiende al alumno a su manera.</p></div>
+      <div class="sym"><p>Nadie vuelve a escribirle a quien preguntó y no se matriculó.</p></div>
+    </div>
+    <div class="center eco"><p class="qst">¿Te pasa esto?</p>
+    <p class="verdict">Es porque tu información está repartida <em>y nada la une.</em></p></div>
   </div>
+  <i class="hilo" aria-hidden="true"></i>
 </section>
 
 <section id="sistema">
   <div class="wrap center reveal">
-    <div class="eyebrow">Lo que hacemos</div>
-    <h2>Un norte claro y un sistema que lo sostiene</h2>
-    <p class="lead">Definimos contigo una meta comercial medible y conectamos las piezas que ya tienes con las que faltan, para que cada decisión se apoye en datos.</p>
+    <p class="qst">¿Qué hacemos?</p>
+    <h2>Diseñamos e implementamos tu sistema comercial</h2>
+    <p class="lead">Une en un solo recorrido cómo llegan tus clientes, cómo te compran y qué pasa después. Vemos qué partes tienes y armamos las que te faltan.</p>
   </div>
   <div class="wrap">
-    <div class="system reveal">
-      <div class="pillar"><div class="n">01</div><h3>Adquisición</h3><div class="qq">¿De dónde vienen tus clientes?</div><p>Campañas en Meta, TikTok y Google evaluadas por las ventas que generan y no por el alcance.</p></div>
-      <div class="arrow">→</div>
-      <div class="pillar"><div class="n">02</div><h3>Conversión</h3><div class="qq">¿Dónde se pierden?</div><p>Un proceso comercial ordenado, en el que cada consulta queda registrada y tiene un seguimiento definido.</p></div>
-      <div class="arrow">→</div>
-      <div class="pillar"><div class="n">03</div><h3>Inteligencia</h3><div class="qq">¿Hacia dónde vas?</div><p>Indicadores conectados a tu meta, para corregir el rumbo con datos y con la frecuencia necesaria.</p></div>
+    <div class="mark reveal">
+      <div class="mk-n"><div><h3>Adquisición</h3><b>¿Cómo llegan tus clientes?</b><p>Recomendados, redes sociales, intermediarios, publicidad.</p></div></div>
+      <svg class="mk-l" viewBox="0 0 100 340" aria-hidden="true"><path d="M-6 79L106 176M-6 261L106 164" stroke="#ff0099" stroke-width="13"/></svg>
+      <div class="mk-d"><h3>Conversión</h3><b>¿Cómo se convierten en ventas?</b><p>Dónde atiendes, quién responde y qué pasos sigue tu equipo hasta cerrar.</p></div>
+      <div class="mk-n mk-s"><div><h3>Seguimiento</h3><b>¿Qué pasa después?</b><p>Quien no compró se recontacta. Quien compró vuelve o te recomienda.</p></div></div>
     </div>
-    <div class="layer reveal"><b>Tecnología al servicio del sistema</b><span>Automatizamos e incorporamos inteligencia artificial cuando el proceso ya está ordenado y medido.</span></div>
+    <p class="meas reveal"><b>¿Por qué es inteligente?</b> Porque aprende. Medimos cada parte, probamos una mejora y nos quedamos con lo que funciona. Eso es trabajar con <b>growth</b>.</p>
   </div>
+  <i class="hilo" aria-hidden="true"></i>
 </section>
 
 <section class="method" id="metodo">
-  <div class="wrap center reveal">
-    <div class="eyebrow">Cómo trabajamos</div>
-    <h2>Del diagnóstico al sistema funcionando</h2>
-  </div>
+  <span id="servicios"></span><span id="packs"></span>
   <div class="wrap">
-    <div class="steps reveal">
-      <div class="step"><div class="when">Semanas 1 y 2</div><h3>Diagnóstico</h3><p>Definimos el norte y medimos dónde se pierden tus ventas.</p></div>
-      <div class="step"><div class="when">Semanas 3 y 4</div><h3>Implementación</h3><p>Conectamos las piezas que existen e incorporamos las que faltan.</p></div>
-      <div class="step"><div class="when">Meses 2 y 3</div><h3>Operación</h3><p>Medimos, ajustamos y tomamos decisiones contigo cada mes.</p></div>
-      <div class="step"><div class="when">Desde el mes 4</div><h3>Escala</h3><p>Automatizamos lo repetitivo y preparamos tus datos para predecir.</p></div>
+    <div class="mh center reveal">
+      <p class="qst">¿Cómo lo hacemos?</p>
+      <h2>Con el Método Azimuth: growth en cuatro etapas</h2>
+      <p class="lead">Medimos, probamos y nos quedamos con lo que te acerca a tu norte comercial. Cada etapa usa lo que aprendió la anterior.</p>
+    </div>
+    <div class="board">
+      <p class="vuelta"><span>Y volvemos a orientar, con lo aprendido</span></p>
+      <div class="st">
+        <button type="button" class="tb" id="e1" style="grid-column:1" aria-expanded="true" aria-controls="p1" data-i="0"><span class="vb">Orientar</span><span class="gl">Medimos dónde estás y elegimos qué mejorar primero.</span><span class="wh">Semanas 1 a 4</span></button>
+        <div class="pn" id="p1" role="region" aria-labelledby="e1"><div><h3>Revisamos tu estructura y definimos la que necesitas</h3><ul><li>¿Tienes un método de adquisición, uno de conversión y uno de seguimiento?</li><li>¿Tienes indicadores para cada uno?</li><li>¿Esos indicadores conversan con los objetivos de tu negocio?</li></ul></div><p class="get"><b>Recibes</b>Un diagnóstico, una meta con sus indicadores, tu proceso comercial escrito y un plan de acción con las primeras mejoras por probar.</p></div>
+      </div>
+      <div class="st">
+        <button type="button" class="tb" id="e2" style="grid-column:2" aria-expanded="false" aria-controls="p2" data-i="1"><span class="vb">Acelerar</span><span class="gl">Probamos esas mejoras en pequeño y medimos el resultado.</span><span class="wh">Desde el mes 2</span></button>
+        <div class="pn" id="p2" role="region" aria-labelledby="e2"><div><h3>Armamos tu adquisición y tu conversión</h3><ul><li><b>Adquisición:</b> activamos tus canales, probamos ofertas y mensajes, y damos prioridad a los que traen <span data-s="otro">ventas</span><span data-s="hotel">reservas</span><span data-s="educacion">matrículas</span>.</li><li><b>Conversión:</b> definimos por dónde atiendes y cierras: WhatsApp Business, su API o un agente conversacional. Probamos qué respuestas cierran más.</li><li>Vemos qué herramientas ya tienes y si tu equipo las sabe usar.</li></ul></div><p class="get"><b>Recibes</b>Canales activos con informe semanal y una ruta de atención clara para tu equipo.</p></div>
+      </div>
+      <div class="st">
+        <button type="button" class="tb" id="e3" style="grid-column:3" aria-expanded="false" aria-controls="p3" data-i="2"><span class="vb">Sostener</span><span class="gl">Lo que funcionó se vuelve tu forma de trabajar.</span><span class="wh">Cuando la conversión funciona</span></button>
+        <div class="pn" id="p3" role="region" aria-labelledby="e3"><div><h3>Armamos tu seguimiento</h3><ul><li>Definimos cuándo y cómo se recontacta a quien no <span data-s="otro">compró</span><span data-s="hotel">reservó</span><span data-s="educacion">se matriculó</span>.</li><li>Damos motivos a quien ya compró para volver o recomendarte.</li><li>Lo que funcionó en las pruebas se escribe como proceso, para que no dependa de una sola persona.</li></ul></div><p class="get"><b>Recibes</b>Un reporte mensual frente a tu meta y una reunión para decidir el mes siguiente.</p></div>
+      </div>
+      <div class="st">
+        <button type="button" class="tb" id="e4" style="grid-column:4" aria-expanded="false" aria-controls="p4" data-i="3"><span class="vb">Proyectar</span><span class="gl">Con lo aprendido, anticipamos lo que viene.</span><span class="wh">Con seis meses de datos</span></button>
+        <div class="pn" id="p4" role="region" aria-labelledby="e4"><div><h3>Anticipamos lo que viene</h3><ul><li>Estimamos tu demanda y tus <span data-s="otro">ventas</span><span data-s="hotel">reservas</span><span data-s="educacion">matrículas</span> con tus propios datos y lo aprendido en cada prueba.</li><li><span data-s="otro">Ajustas metas y recursos antes, no después.</span><span data-s="hotel">Ajustas tarifas y ofertas antes de cada temporada.</span><span data-s="educacion">Ajustas cupos y metas antes de cada inicio de clases.</span></li></ul></div><p class="get"><b>Recibes</b>Una proyección para planificar los meses siguientes.</p></div>
+      </div>
     </div>
   </div>
+  <i class="hilo" aria-hidden="true"></i>
 </section>
 
-<section id="packs">
+
+<section id="precio">
   <div class="wrap center reveal">
-    <div class="eyebrow">Packs</div>
-    <h2>Elige según la madurez de tu negocio</h2>
-    <p class="lead">Cada pack corresponde a una etapa: primero se ordena y se mide, luego se automatiza y, con datos suficientes, se predice.</p>
+    <p class="qst">¿Cuánto cuesta?</p>
+    <h2 class="pz">US$ 500 al mes</h2>
+    <p class="lead">Es un solo servicio, la asesoría comercial. Incluye las cuatro etapas del método y el manejo de tu publicidad.</p>
+    <p class="fine">Precio sin IGV. La inversión en publicidad y las licencias las pagas directo a cada proveedor, nunca a Hineni.</p>
   </div>
-  <div class="wrap">
-    <div class="packs reveal">
-      <div class="pack">
-        <div class="lvl">PACK 01</div>
-        <h3>Implementación Inteligente</h3>
-        <p class="promise">Tu negocio tiene un norte medible, sabes de dónde vienen tus ventas y ninguna consulta se pierde por desorden.</p>
-        <div class="price"><small>Desde</small><div class="amt"><b>US$ 500</b><span>al mes + IGV</span></div></div>
-        <ul>
-          <li><div><span class="tag">Adquisición</span>Pauta en Meta (Facebook e Instagram), hasta 2 campañas, y 2 reels al mes</div></li>
-          <li><div><span class="tag">Conversión</span>Proceso de venta ordenado, CRM y kit de atención con mensajes de recontacto</div></li>
-          <li><div><span class="tag">Inteligencia</span>Diagnóstico de fugas, analítica digital y reporte mensual</div></li>
-        </ul>
-        <a class="btn btn-dark" href="https://wa.me/51926896740?text=Hola%20Hineni%2C%20me%20interesa%20el%20Pack%2001" target="_blank" rel="noopener">Quiero el Pack 01</a>
-      </div>
-      <div class="pack rec">
-        <div class="badge">RECOMENDADO</div>
-        <div class="lvl">PACK 02</div>
-        <h3>Automatización Inteligente</h3>
-        <p class="promise">Con el proceso ordenado, automatizamos la atención y el seguimiento, y decides con un tablero que muestra el origen de cada venta.</p>
-        <div class="price"><small>Desde</small><div class="amt"><b>US$ 800</b><span>al mes + IGV</span></div></div>
-        <ul>
-          <li><div><span class="tag">Adquisición</span>Pauta en Meta (Facebook e Instagram), TikTok y Google, remarketing y 4 reels al mes</div></li>
-          <li><div><span class="tag">Conversión</span>Atención y seguimiento automatizados las 24 horas, con recontacto a las 24 h, 72 h y 7 días, y reactivación de clientes</div></li>
-          <li><div><span class="tag">Inteligencia</span>Tablero en línea con atribución de cada venta, calendario comercial y precios</div></li>
-          <li><div><span class="tag">Acompañamiento</span>Capacitación de tu equipo y 2 reuniones de decisión al mes</div></li>
-        </ul>
-        <a class="btn btn-primary" href="https://wa.me/51926896740?text=Hola%20Hineni%2C%20me%20interesa%20el%20Pack%2002" target="_blank" rel="noopener">Quiero el Pack 02</a>
-      </div>
-      <div class="pack alt">
-        <div class="lvl">PACK 03</div>
-        <h3>Inteligencia Predictiva</h3>
-        <p class="promise">Tu sistema anticipa la demanda y decide contigo.</p>
-        <div class="price"><small>Inversión</small><div class="amt"><b class="custom">A medida</b></div></div>
-        <ul>
-          <li><div>Proyección de demanda</div></li>
-          <li><div>Precio dinámico</div></li>
-          <li><div>Probabilidad de cierre por consulta</div></li>
-        </ul>
-        <p class="req">Requiere al menos 6 meses de datos del sistema funcionando.</p>
-        <a class="btn btn-dark" href="https://wa.me/51926896740?text=Hola%20Hineni%2C%20quiero%20conversar%20sobre%20Inteligencia%20Predictiva" target="_blank" rel="noopener">Conversemos</a>
-      </div>
-    </div>
-    <p class="fine">Precios en dólares estadounidenses. Los precios no incluyen IGV. Contrato inicial de 3 meses y renovación anual. La inversión publicitaria y las licencias de herramientas se pagan directamente a cada proveedor, nunca a Hineni.</p>
-
-
-  </div>
+  <i class="hilo" aria-hidden="true"></i>
 </section>
 
+<section id="complementos">
+  <div class="wrap center reveal">
+    <p class="qst">¿Qué más puedes sumar?</p>
+    <h2>Complementos, solo si tu negocio los necesita</h2>
+  </div>
+  <div class="wrap"><div class="adds">
+      <div class="st">
+        <button type="button" class="tb" id="c1" style="grid-column:1" aria-expanded="false" aria-controls="q1"><span class="vb">Agente conversacional</span><span class="wh">Responde consultas a toda hora</span></button>
+        <div class="pn" id="q1" role="region" aria-labelledby="c1"><p>Para cuando recibes consultas a toda hora y tu equipo no alcanza a responder. <b>Se cotiza aparte, según lo que necesites.</b></p><ol>
+        <li><b>Definimos qué sabe y cómo vende</b>Precios, políticas y servicios; qué responde, qué no promete y cuándo pasa la conversación a una persona.</li>
+        <li><b>Lo ponemos en marcha</b>Cargamos la información, hacemos pruebas con preguntas reales y, cuando responde bien, empieza a atender.</li>
+        <li><b>Lo ajustamos</b>Monitoreamos alertas, leemos conversaciones, gestionamos incidencias con el proveedor y te proponemos mejoras.</li>
+      </ol></div>
+      </div>
+      <div class="st">
+        <button type="button" class="tb" id="c2" style="grid-column:2" aria-expanded="false" aria-controls="q2"><span class="vb">Pack de adquisición</span><span class="wh">Inversión publicitaria + SEO, GEO y AEO con IA + contenido digital</span></button>
+        <div class="pn" id="q2" role="region" aria-labelledby="c2"><p>Para cuando tu sistema ya puede atender a más clientes y necesitas que más personas te encuentren. <b>El manejo de la publicidad ya está en tu asesoría. El SEO, GEO y AEO y el contenido se cotizan aparte.</b></p><ol>
+        <li><b>Inversión publicitaria</b>Armamos y ajustamos tus campañas en Meta, TikTok y Google, y vemos cuáles te traen <span data-s="otro">clientes</span><span data-s="hotel">huéspedes</span><span data-s="educacion">alumnos</span>. La inversión la pagas directo a cada plataforma.</li>
+        <li><b>SEO, GEO y AEO con IA</b>Trabajamos tu web para que te encuentren en Google (SEO) y para que ChatGPT, Gemini y otros asistentes puedan citarte en sus respuestas (GEO y AEO).</li>
+        <li><b>Contenido digital</b>Reels, videos y carruseles que parten de tu plan comercial. Apruebas cada guion antes de grabar.</li>
+      </ol></div>
+      </div>
+  </div></div>
+  <i class="hilo" aria-hidden="true"></i>
+</section>
+
+<section id="clientes" class="clients">
+  <div class="wrap center"><h2 class="qst">¿Con quiénes trabajamos?</h2><ul class="cls"><li>Antara Hotel</li><li>Jalara Lunahuaná Hotel</li><li>Montesierpe Casa Hacienda</li><li>Los Tambos Boutique</li><li>Los Tambos Colonial</li></ul></div>
+  <i class="hilo" aria-hidden="true"></i>
+</section>
 
 <section id="faq">
   <div class="wrap center reveal">
-    <div class="eyebrow">Preguntas frecuentes</div>
-    <h2>Antes de conversar</h2>
+    <p class="qst">¿Qué más quieres saber?</p>
+    <h2>Preguntas frecuentes</h2>
   </div>
   <div class="wrap">
     <div class="faq">
-      <details class="fq"><summary>¿Hineni es una agencia de marketing?</summary><div class="a">No. Una agencia gestiona tu publicidad, que es solo una de las piezas. Hineni define contigo un norte comercial medible y diseña el sistema que conecta publicidad, atención, seguimiento y medición, de modo que las decisiones se tomen con datos.</div></details>
-      <details class="fq"><summary>¿La inversión en publicidad está incluida?</summary><div class="a">No. El honorario mensual de Hineni cubre la gestión. La inversión publicitaria se paga directamente a Meta, TikTok o Google según el presupuesto que definamos contigo, y nunca pasa por Hineni.</div></details>
-      <details class="fq"><summary>¿Cuánto dura el contrato?</summary><div class="a">El primer contrato es de tres meses, el tiempo necesario para implementar, medir y optimizar el sistema. A partir de ahí, la renovación es anual.</div></details>
-      <details class="fq"><summary>¿Trabajan solo en Perú?</summary><div class="a">Trabajamos con pequeñas y medianas empresas de toda Latinoamérica, de forma remota, con reuniones periódicas de seguimiento.</div></details>
+      <details class="fq"><summary>¿Hineni es una agencia de marketing?</summary><div class="a">No. Una agencia gestiona tu publicidad, que es solo una de las piezas. Hineni define contigo un norte comercial medible y ordena el sistema completo: cómo llegan tus clientes, cómo se atienden, cómo se les da seguimiento y qué se decide con esa información.</div></details>
+      <details class="fq"><summary>¿Qué es growth y qué gano con eso?</summary><div class="a">Growth es una forma de hacer crecer un negocio con pruebas pequeñas y medidas, en lugar de apuestas grandes. Es la base del Método Azimuth: medimos dónde estás, probamos una mejora, convertimos en proceso lo que funciona y usamos lo aprendido para decidir lo siguiente. Así inviertes más solo en lo que ya demostró que funciona. No es marketing: también probamos cómo atiendes, cómo cierras y cómo das seguimiento.</div></details>
+      <details class="fq"><summary>¿Qué recibo con el plan gratuito?</summary><div class="a">Un punto de partida hecho con tus respuestas: cómo está tu sistema comercial, por dónde empezar, qué indicadores (KPIs) mirar según tu sector y qué hacer en los próximos tres meses. No reemplaza al diagnóstico de la asesoría, donde revisamos tus datos reales.</div></details>
+      <details class="fq"><summary>¿Qué pasa en la sesión gratuita?</summary><div class="a">Conversamos 45 minutos sobre cómo vendes hoy y te decimos con franqueza si podemos ayudarte. El diagnóstico de tu estructura comercial se hace después, en la primera etapa de la asesoría.</div></details>
+      <details class="fq"><summary>¿El manejo de la publicidad está incluido?</summary><div class="a">Sí, en la asesoría mensual: armamos la pauta, la monitoreamos, la ajustamos y te informamos los cambios cada semana. La inversión publicitaria va aparte, la defines tú y la pagas directo a Meta, Google o TikTok.</div></details>
     </div>
   </div>
+  <i class="hilo" aria-hidden="true"></i>
 </section>
 
 <section class="final">
+  <svg class="iso" viewBox="112 442 155 142" aria-hidden="true"><use href="#hicon"/></svg>
   <div class="wrap">
-    <h2>Conoce dónde está realmente tu negocio</h2>
-    <p>En una sesión de 45 minutos, sin costo ni compromiso, revisamos tu situación comercial con datos y te mostramos dónde se pierden tus ventas.</p>
-    <a class="btn btn-primary" href="https://calendly.com/diagnostico-hineni/diagnostico_comercial" data-agenda target="_blank" rel="noopener">Agenda tu diagnóstico →</a>
+    <p class="qst">¿Por dónde empiezas?</p>
+    <h2>Por un plan comercial para tu negocio</h2>
+    <p>Responde 6 preguntas y te decimos qué corregir primero y qué hacer en los próximos tres meses. Es gratis.</p>
+    <a class="btn btn-primary" href="?plan=1" data-plan>Descubre por dónde empezar →</a>
+    <a class="alt" href="https://calendly.com/diagnostico-hineni/diagnostico_comercial" data-agenda="cierre" target="_blank" rel="noopener">Prefiero agendar una sesión de 45 minutos</a>
   </div>
 </section>
 
@@ -723,13 +804,13 @@ window.HM={GA4:'G-FKVM2SL15F',PIXEL:'1030857789649938',CLARITY:'',LINKEDIN:''};
   <div class="wrap">
     <div>
       <div class="logo" style="margin-bottom:14px"><svg class="brandlogo" viewBox="112 442 858 192" role="img" aria-label="HINENI Business Growth Systems"><use href="#hlogo"/></svg></div>
-      <p>Diseñamos e implementamos sistemas inteligentes de adquisición y conversión para pequeñas y medianas empresas en Latinoamérica.</p>
+      <p>Diseñamos e implementamos sistemas inteligentes de adquisición y conversión de clientes para pequeñas y medianas empresas en Latinoamérica.</p>
     </div>
     <div>
       <h5>Contacto</h5>
       <p><a href="https://wa.me/51926896740" target="_blank" rel="noopener">(+51) 926 896 740</a></p>
       <p><a href="mailto:comercial@hineni.dev">comercial@hineni.dev</a></p>
-      <p>Lima, Perú</p>
+      <p>La Molina, Lima, Perú</p>
     </div>
     <div>
       <h5>Síguenos</h5>
@@ -738,35 +819,15 @@ window.HM={GA4:'G-FKVM2SL15F',PIXEL:'1030857789649938',CLARITY:'',LINKEDIN:''};
       <p><a href="https://www.tiktok.com/@hineni.consulting" target="_blank" rel="noopener">TikTok</a></p>
       <p><a href="https://www.linkedin.com/company/hineniconsulting/" target="_blank" rel="noopener">LinkedIn</a></p>
     </div>
-    <div class="legal"><span>© 2026 Hineni Consulting S.A.C. · RUC 20616283961 · Jr. Micaela Bastidas Mz. F3 Lt. 6, Urb. Santa Patricia, La Molina, Lima</span>
+    <div class="legal"><span>© 2026 Hineni Consulting S.A.C. · RUC 20616283961</span>
       <nav class="legal-links" aria-label="Legal"><a href="/articulos/">Artículos</a><a href="#privacidad">Política de privacidad</a><a href="#cookies">Política de cookies</a><button type="button" class="linkbtn" data-ck="config">Configurar cookies</button></nav></div>
   </div>
 </footer>
 
-<dialog class="dlg dlg-ag" id="agendar" aria-labelledby="agt">
-  <div class="dlg-h"><div><span class="ag-step" id="agStep">Paso 1 de 2</span><h2 id="agt">Agenda tu diagnóstico</h2></div><button type="button" class="x-btn" data-close aria-label="Cerrar">×</button></div>
-  <div class="dlg-b">
-    <form id="agForm" novalidate>
-      <p class="muted">Sesión virtual de 45 minutos, sin costo. Déjanos los datos de tu negocio y elige el horario en el siguiente paso.</p>
-      <div class="ag-grid">
-        <label class="fld"><span>Nombre</span><input name="first" autocomplete="given-name" required maxlength="60"></label>
-        <label class="fld"><span>Apellido</span><input name="last" autocomplete="family-name" required maxlength="60"></label>
-        <label class="fld full"><span>Empresa o negocio</span><input name="company" autocomplete="organization" required maxlength="100"></label>
-        <label class="fld"><span>RUC</span><input name="ruc" inputmode="numeric" required maxlength="20" pattern="[0-9A-Za-z\-]{8,20}" placeholder="20123456789"><small>En otros países, tu identificación tributaria.</small></label>
-        <label class="fld"><span>WhatsApp</span><input name="phone" type="tel" autocomplete="tel" required maxlength="20" pattern="\+?[0-9 ]{8,18}" placeholder="+51 999 999 999"></label>
-        <label class="fld full"><span>Correo</span><input name="email" type="email" autocomplete="email" required maxlength="120" placeholder="nombre@empresa.com"></label>
-      </div>
-      <label class="chk"><input type="checkbox" name="ok" required><span>Acepto la <a href="#privacidad">política de privacidad</a> y que Hineni me contacte sobre mi solicitud.</span></label>
-      <p class="ag-err" id="agErr" role="alert" hidden></p>
-      <button type="submit" class="btn btn-primary ag-go">Elegir día y hora →</button>
-    </form>
-    <div id="agCal" class="ag-cal" hidden></div>
-    <div id="agDone" class="ag-done" hidden>
-      <div class="ok-ic">✓</div>
-      <h3>¡Listo! Tu diagnóstico quedó agendado.</h3>
-      <p class="muted">Te llegará la confirmación y el enlace de la reunión a tu correo.</p>
-    </div>
-  </div>
+<dialog class="dlg dlg-pl" id="plan" aria-labelledby="plt">
+  <div class="dlg-h"><div><span class="ag-step" id="plStep"></span><h2 id="plt">Tu plan comercial</h2></div><button type="button" class="x-btn" data-close aria-label="Cerrar">×</button></div>
+  <div class="pl-bar"><i id="plBar"></i></div>
+  <div class="dlg-b" id="plBox"></div>
 </dialog>
 
 <div class="ck" id="ck" role="region" aria-label="Aviso de cookies" hidden>
@@ -795,14 +856,13 @@ window.HM={GA4:'G-FKVM2SL15F',PIXEL:'1030857789649938',CLARITY:'',LINKEDIN:''};
 
     <h3>2. Qué datos tratamos</h3>
     <ul>
-      <li><b>Datos que tú nos das</b> al agendar un diagnóstico o escribirnos por WhatsApp o correo: nombre, apellido, empresa, RUC, teléfono, correo y la información que compartas sobre tu negocio. El formulario de agenda los envía a Calendly para registrar tu cita.</li>
+      <li><b>Datos que tú nos das</b> al agendar una sesión, crear tu plan comercial o escribirnos por WhatsApp o correo: nombre, empresa, teléfono, correo y la información que compartas sobre tu negocio. Las respuestas del plan comercial se procesan en tu propio navegador y no las guardamos: solo las recibimos si decides enviárnoslas por WhatsApp. Para agendar completas tus datos directamente en Calendly, que registra tu cita.</li>
       <li><b>Datos de navegación</b>, solo si aceptas las cookies correspondientes: páginas y secciones visitadas, botones utilizados, tipo de dispositivo y navegador, ubicación aproximada y la campaña por la que llegaste.</li>
-      <li><b>Autodiagnóstico:</b> se calcula en tu navegador y no te pedimos datos personales para ver el resultado. Si aceptas la analítica, solo registramos el resultado general (por ejemplo, «3 fugas detectadas»), sin vincularlo a tu identidad.</li>
     </ul>
 
     <h3>3. Para qué los usamos</h3>
     <ul>
-      <li>Responder tus consultas, agendar el diagnóstico y preparar propuestas comerciales que nos solicites.</li>
+      <li>Responder tus consultas, agendar la sesión y preparar propuestas comerciales que nos solicites.</li>
       <li>Medir el uso de la web para mejorarla (si aceptas la analítica).</li>
       <li>Medir el resultado de nuestros anuncios y mostrar publicidad de Hineni a quienes visitaron la web (si aceptas el marketing).</li>
     </ul>
@@ -812,7 +872,7 @@ window.HM={GA4:'G-FKVM2SL15F',PIXEL:'1030857789649938',CLARITY:'',LINKEDIN:''};
     <p>Tu consentimiento, que otorgas al contactarnos o al aceptar las cookies, y la atención de las solicitudes previas a una contratación que tú inicias. Puedes retirar tu consentimiento en cualquier momento; el retiro no afecta el tratamiento realizado antes.</p>
 
     <h3>5. Con quién los compartimos</h3>
-    <p>Con proveedores tecnológicos que nos prestan servicios y que pueden almacenar datos fuera del Perú (transferencia internacional): Google (Google Analytics, Google Workspace y Google Fonts), Meta Platforms (Meta Pixel y WhatsApp), Calendly (agenda de reuniones, Estados Unidos) y Porkbun (alojamiento de la web, Estados Unidos). Cada proveedor aplica sus propias políticas de privacidad y medidas de seguridad. No compartimos tus datos con otros terceros, salvo obligación legal.</p>
+    <p>Con proveedores tecnológicos que nos prestan servicios y que pueden almacenar datos fuera del Perú (transferencia internacional): Google (Google Analytics, Google Workspace y Google Fonts), Meta Platforms (Meta Pixel y WhatsApp), Calendly (agenda de reuniones, Estados Unidos) y GitHub (alojamiento de la web, Estados Unidos). Cada proveedor aplica sus propias políticas de privacidad y medidas de seguridad. No compartimos tus datos con otros terceros, salvo obligación legal.</p>
 
     <h3>6. Cuánto tiempo los conservamos</h3>
     <p>Los datos de contacto, mientras dure la relación comercial y hasta dos años después del último contacto, salvo que la ley exija un plazo mayor o que solicites antes su eliminación. Los datos de navegación, durante el plazo indicado en la sección de cookies o el configurado en cada herramienta.</p>
@@ -865,32 +925,41 @@ var links={};$$('.nav ul a[href^="#"]').forEach(function(a){links[a.getAttribute
 var spy=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&links[e.target.id]){$$('.nav ul a').forEach(function(x){x.classList.remove('active');x.removeAttribute('aria-current')});links[e.target.id].classList.add('active');links[e.target.id].setAttribute('aria-current','true')}})},{rootMargin:'-45% 0px -50% 0px'});
 Object.keys(links).forEach(function(id){var el=document.getElementById(id);if(el)spy.observe(el)});
 
+/* VIDEO DE PORTADA: versión según pantalla; respeta movimiento reducido y ahorro de datos */
+var hv=$('#hv'),hvb=$('#hvb'),mqV=matchMedia('(max-width:700px)');
+var still=reduce||(navigator.connection&&navigator.connection.saveData);
+var loadV=function(){var f='assets/video/portada'+(mqV.matches?'-movil':'');hv.poster='/'+f+'.webp';hv.src='/'+f+'.mp4';if(!still)play()};
+var play=function(){var p=hv.play();if(p)p.catch(function(){hvState()})};
+var hvState=function(){hvb.classList.toggle('off',hv.paused);hvb.setAttribute('aria-label',hv.paused?'Reproducir video':'Pausar video')};
+hv.addEventListener('play',hvState);hv.addEventListener('pause',hvState);
+hvb.addEventListener('click',function(){still=!hv.paused;if(hv.paused)play();else hv.pause()});
+if(mqV.addEventListener)mqV.addEventListener('change',loadV);loadV();hvState();
+new IntersectionObserver(function(es){if(es[0].isIntersecting){if(!still)play()}else hv.pause()}).observe(hv);
+
 /* REVEAL + BARRAS */
 setTimeout(function(){$$('.fill').forEach(function(f){f.style.width=f.dataset.w+'%'})},reduce?0:400);
 if(reduce||!('IntersectionObserver' in window)){$$('.reveal').forEach(function(el){el.classList.add('in')})}
 else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});$$('.reveal').forEach(function(el){io.observe(el)})}
 
-/* COMPARATIVO */
-var cmpBtn=$('#cmpBtn'),cmp=$('#cmp');
-if(cmpBtn)cmpBtn.addEventListener('click',function(){var s=cmp.classList.toggle('show');cmpBtn.setAttribute('aria-expanded',s);cmpBtn.textContent=s?'Ocultar comparativo ↑':'Ver comparativo completo ↓'});
+var wide=matchMedia('(min-width:901px)');
+/* botones que abren su panel: en cada grupo hay uno abierto como máximo */
+$$('.board,.adds').forEach(function(g){var bs=$$('.tb',g),tabs=g.classList.contains('board');
+  var show=function(o){bs.forEach(function(b){var on=b===o;b.setAttribute('aria-expanded',on);$('#'+b.getAttribute('aria-controls')).hidden=!on})};
+  show(tabs&&wide.matches?bs[0]:null);
+  if(tabs&&wide.addEventListener)wide.addEventListener('change',function(){if(wide.matches&&!bs.some(function(b){return b.getAttribute('aria-expanded')==='true'}))show(bs[0])});
+  bs.forEach(function(b){b.addEventListener('click',function(){var open=b.getAttribute('aria-expanded')==='true';
+    if(open&&tabs&&wide.matches)return;
+    var y=b.getBoundingClientRect().top;show(open?null:b);scrollBy({top:b.getBoundingClientRect().top-y,behavior:'instant'});
+    if(!open&&window.gtag)gtag('event','offer_open',{item:b.querySelector('.vb').textContent})})})});
 
-/* AUTODIAGNÓSTICO */
-var qs=$$('.q'),answers=qs.map(function(){return null});
-var fugas=['Atribución: no sabes qué publicidad vende','Velocidad de respuesta','Registro y proceso de venta','Recontacto a quien no compró','Decisiones de precio y campaña con datos'];
-qs.forEach(function(q,i){$$('button',q).forEach(function(b){b.addEventListener('click',function(){
-  $$('button',q).forEach(function(x){x.classList.remove('on');x.setAttribute('aria-pressed','false')});b.classList.add('on');b.setAttribute('aria-pressed','true');
-  answers[i]=b.classList.contains('si');
-  var n=answers.filter(function(a){return a!==null}).length;$('#qcount').textContent=n+' de '+qs.length+' respondidas';$('#qfill').style.width=(n/qs.length*100)+'%';
-  if(n===qs.length){
-    var leaks=answers.map(function(a,j){return a?null:fugas[j]}).filter(Boolean);
-    var r=$('#result');var first=!r.classList.contains('show');r.classList.add('show');
-    $('#score').textContent=leaks.length===0?'Sistema sólido':leaks.length+(leaks.length===1?' fuga detectada':' fugas detectadas');
-    $('#msg').textContent=leaks.length===0?'Tu negocio ya tiene las bases. El siguiente paso es automatizar y predecir: conversemos sobre el Pack 02 o el Pack 03.':'Donde pierdes ventas hoy: '+leaks.join(' · ')+'. Ninguna de estas fugas se resuelve con más publicidad.';
-    $('#resCta').href='https://wa.me/51926896740?text='+encodeURIComponent('Hola Hineni, hice el autodiagnóstico en su web y detecté estas fugas: '+(leaks.join(', ')||'ninguna')+'. Quiero agendar un diagnóstico.');
-    $('#resCta').removeAttribute('data-hm-ref');
-    if(first)r.scrollIntoView({behavior:reduce?'auto':'smooth',block:'nearest'});
-  }
-})})});
+/* SECTOR: hotel, educacion u otro. También se puede enlazar con ?sector=hotel */
+var setSector=function(s){document.body.dataset.sector=s;$$('.pick-b button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===s)})};
+$$('[data-set]').forEach(function(b){b.addEventListener('click',function(){
+  var y=b.getBoundingClientRect().top;setSector(b.dataset.set);
+  if(window.gtag)gtag('event','sector_select',{sector:b.dataset.set});
+  scrollBy({top:b.getBoundingClientRect().top-y,behavior:'instant'});
+})});
+var sp0=new URLSearchParams(location.search).get('sector');if(/^(hotel|educacion|otro)$/.test(sp0||''))setSector(sp0);
 
 /* DIÁLOGOS */
 var openDlg=function(d){if(!d.open){d.showModal();document.body.classList.add('dlg-open')}};
@@ -930,7 +999,7 @@ if(!window.HMstate)showBanner(true);
   var a=e.target.closest('a');if(!a)return;var h=a.href||'';
   if(h.indexOf('wa.me/')>-1){
    var txt='';try{txt=new URL(h).searchParams.get('text')||''}catch(x){}
-   var loc=where(a),pk=/Pack 01/.test(txt)?'pack_01':/Pack 02/.test(txt)?'pack_02':/Predictiva/.test(txt)?'pack_03':(loc==='test'?'autodiagnostico':'general');
+   var loc=where(a),pk=/ordenar cómo vende/.test(txt)?'asesoria_general':/hotelería y experiencia/.test(txt)?'asesoria_hotel':/sector educación/.test(txt)?'asesoria_educacion':'general';
    var r=ref();if(r&&txt&&!a.dataset.hmRef){var u=new URL(h);u.searchParams.set('text',txt+' (vía: '+r+')');a.href=u.href;a.dataset.hmRef=1;}
    ga('generate_lead',{method:'whatsapp',cta_location:loc,interest:pk});
    fb('track','Contact',{content_name:pk,content_category:loc});li();
@@ -940,45 +1009,27 @@ if(!window.HMstate)showBanner(true);
    ga('social_click',{network:(h.match(/instagram|facebook|tiktok|linkedin/)||[''])[0]});
   }
  },true);
- var cb=document.getElementById('cmpBtn');if(cb)cb.addEventListener('click',function(){if(document.getElementById('cmp').classList.contains('show')){ga('view_comparison');fb('track','ViewContent',{content_name:'comparativo_packs'})}});
  document.querySelectorAll('details.fq').forEach(function(d){d.addEventListener('toggle',function(){if(d.open)ga('faq_open',{question:d.querySelector('summary').textContent.trim().slice(0,90)})})});
- var res=document.getElementById('result'),done=false;
- if(res)new MutationObserver(function(){if(!done&&res.classList.contains('show')){done=true;var sc=(document.getElementById('score')||{}).textContent||'';ga('quiz_complete',{result:sc});fb('trackCustom','Autodiagnostico',{result:sc})}}).observe(res,{attributes:true,attributeFilter:['class']});
- var seen={};var io2=new IntersectionObserver(function(es){es.forEach(function(x){var id=x.target.id;if(x.isIntersecting&&!seen[id]){seen[id]=1;ga('section_view',{section:id});if(id==='packs')fb('track','ViewContent',{content_name:'packs'})}})},{threshold:.35});
- ['problema','test','sistema','metodo','packs','faq'].forEach(function(id){var el=document.getElementById(id);if(el)io2.observe(el)});
+ var seen={};var io2=new IntersectionObserver(function(es){es.forEach(function(x){var id=x.target.id;if(x.isIntersecting&&!seen[id]){seen[id]=1;ga('section_view',{section:id});if(id==='metodo')fb('track','ViewContent',{content_name:'servicios'})}})},{threshold:.35});
+ ['problema','sistema','metodo','precio','complementos','clientes','faq'].forEach(function(id){var el=document.getElementById(id);if(el)io2.observe(el)});
 })();
 </script>
 <script>
-/* ===== HINENI · Agenda (formulario + Calendly) ===== */
+/* ===== HINENI · Agenda: la cita se completa en Calendly; aquí solo se mide el clic ===== */
 (function(){
- var CAL='https://calendly.com/diagnostico-hineni/diagnostico_comercial';
- var dlg=document.getElementById('agendar'),form=document.getElementById('agForm'),calBox=document.getElementById('agCal'),done=document.getElementById('agDone'),step=document.getElementById('agStep'),err=document.getElementById('agErr');
+ var CAL='https://calendly.com/diagnostico-hineni/diagnostico_comercial',q=new URLSearchParams(location.search);
  var ga=function(n,p){if(window.gtag)gtag('event',n,p||{})},fb=function(){if(window.fbq)fbq.apply(null,arguments)};
- var reset=function(){form.hidden=false;calBox.hidden=true;calBox.innerHTML='';done.hidden=true;step.textContent='Paso 1 de 2';err.hidden=true};
- var open=function(src){reset();dlg.showModal();document.body.classList.add('dlg-open');ga('agenda_open',{cta_location:src||'otro'});setTimeout(function(){form.querySelector('input').focus()},50)};
- document.addEventListener('click',function(e){var a=e.target.closest('[data-agenda]');if(!a||!dlg.showModal)return;e.preventDefault();var s=a.closest('section,header,nav,footer');open(s?(s.id||s.className||s.tagName.toLowerCase()):'otro')},true);
- var loadCal=function(cb){if(window.Calendly)return cb();var l=document.createElement('link');l.rel='stylesheet';l.href='https://assets.calendly.com/assets/external/widget.css';document.head.appendChild(l);var x=document.createElement('script');x.src='https://assets.calendly.com/assets/external/widget.js';x.async=1;x.onload=cb;x.onerror=function(){window.open(CAL,'_blank')};document.head.appendChild(x)};
- form.addEventListener('submit',function(e){
-  e.preventDefault();
-  if(!form.checkValidity()){var bad=form.querySelector(':invalid');err.textContent=bad&&bad.name==='ok'?'Para continuar, acepta la política de privacidad.':'Revisa los campos marcados: todos son obligatorios.';err.hidden=false;form.classList.add('tried');bad&&bad.focus();return}
-  var d=Object.fromEntries(new FormData(form));
-  var q=new URLSearchParams(location.search);
-  form.hidden=true;calBox.hidden=false;step.textContent='Paso 2 de 2 · Elige día y hora';
-  ga('agenda_form_submit');
-  loadCal(function(){
-   var o={hide_gdpr_banner:'1',primary_color:'1a00a8',first_name:d.first,last_name:d.last,email:d.email,a4:d.company,a5:d.ruc,a6:d.phone,utm_source:q.get('utm_source')||'web',utm_medium:q.get('utm_medium')||'hineni.dev'};
-   ['utm_campaign','utm_content','utm_term'].forEach(function(k){if(q.get(k))o[k]=q.get(k)});
-   var qs=Object.keys(o).map(function(k){return k+'='+encodeURIComponent(String(o[k]).trim())}).join('&');
-   Calendly.initInlineWidget({url:CAL+'?'+qs,parentElement:calBox});
-  });
- });
- (function(){var sp=new URLSearchParams(location.search);if(location.hash==='#agendar'||sp.has('agendar')){var src=sp.get('utm_source')||'articulo';sp.delete('agendar');var qs=sp.toString();setTimeout(function(){open(src);history.replaceState(null,'',location.pathname+(qs?'?'+qs:''))},300)}})();window.addEventListener('hashchange',function(){if(location.hash==='#agendar'){open('enlace');history.replaceState(null,'',location.pathname+location.search)}});
- window.addEventListener('message',function(e){
-  if(!e.origin||e.origin.indexOf('calendly.com')<0||!e.data||!e.data.event)return;
-  if(e.data.event==='calendly.date_and_time_selected')ga('agenda_slot_selected');
-  if(e.data.event==='calendly.event_scheduled'){ga('generate_lead',{method:'calendly',cta_location:'agenda'});fb('track','Schedule');fb('track','Lead');setTimeout(function(){calBox.hidden=true;done.hidden=false;step.textContent='Confirmado'},2500)}
- });
+ var url=function(loc){var o={utm_source:q.get('utm_source')||'web',utm_medium:q.get('utm_medium')||'hineni.dev',utm_content:loc};['utm_campaign','utm_term'].forEach(function(k){if(q.get(k))o[k]=q.get(k)});return CAL+'?'+new URLSearchParams(o)};
+ var clic=function(loc){ga('generate_lead',{method:'calendly_click',cta_location:loc});fb('track','Contact',{content_name:'calendly',content_category:loc})};
+ var prep=function(a){a.href=url(a.dataset.agenda||'web')};
+ document.querySelectorAll('[data-agenda]').forEach(prep);
+ document.addEventListener('click',function(e){var a=e.target.closest('[data-agenda]');if(!a)return;prep(a);clic(a.dataset.agenda||'web')},true);
+ /* enlaces de redes y artículos: hineni.dev/?agendar=1 o /#agendar llevan directo a Calendly */
+ var ir=function(loc){clic(loc);setTimeout(function(){location.replace(url(loc))},600)};
+ if(location.hash==='#agendar'||q.has('agendar'))ir(q.has('agendar')?'enlace':'articulo');
+ addEventListener('hashchange',function(){if(location.hash==='#agendar')ir('enlace')});
 })();
 </script>
+<script src="/assets/plan.js"></script>
 </body>
 </html>

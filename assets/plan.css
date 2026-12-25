@@ -1,0 +1,44 @@
+.dlg-pl{width:min(720px,calc(100vw - 24px))}
+.pl-bar{height:6px;background:var(--line);flex-shrink:0}.pl-bar i{display:block;height:100%;width:0;background:var(--p);transition:width .3s}
+.dlg-pl .dlg-b{padding:30px 32px 32px;min-height:400px}
+.pl-q h3{font-size:clamp(22px,3.4vw,28px);line-height:1.2;letter-spacing:-.02em;color:var(--v);margin:0 0 22px;outline:none}
+.pl-o{display:grid;gap:10px}
+.pl-o button{font:600 16px/1.35 'Open Sans',sans-serif;text-align:left;min-height:54px;padding:13px 18px;background:#fff;color:var(--ink);border:1.5px solid #cfc9e6;border-radius:0;cursor:pointer}
+.pl-o button:hover{border-color:var(--v)}
+.pl-o button[aria-pressed=true]{background:var(--v);border-color:var(--v);color:#fff}
+.pl-q textarea{background:#fff;width:100%;font:inherit;font-size:17px;padding:14px 16px;border:1.5px solid #cfc9e6;border-radius:0;min-height:110px;resize:vertical;color:var(--ink)}
+.pl-q textarea:focus{outline:none;border-color:var(--v);box-shadow:0 0 0 4px rgba(26,0,168,.12)}
+.pl-n{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:24px}
+.pl-back{background:none;border:0;font:600 15px 'Open Sans',sans-serif;color:var(--muted);cursor:pointer;min-height:48px;padding:0 4px}
+.pl-back:hover{color:var(--v)}
+.pl-r>.k{font-size:14px;font-weight:700;color:var(--muted);margin:0 0 6px}
+.pl-r h3{font-size:clamp(24px,3.8vw,32px);line-height:1.15;letter-spacing:-.02em;color:var(--v);margin:0 0 14px;outline:none;overflow-wrap:anywhere}
+.pl-r h4{font:700 18px/1.3 'Montserrat',sans-serif;margin:30px 0 12px}
+.pl-r p{margin:0 0 10px}
+.pl-t{border-top:1px solid var(--line)}
+.pl-t div{display:grid;grid-template-columns:130px 88px 1fr;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);align-items:start;font-size:15px;line-height:1.45}
+.pl-t b{font-family:'Montserrat',sans-serif}
+.pl-t em{font-style:normal;font-weight:700;font-size:13px;line-height:1.7;padding:0 8px;text-align:center;border:1.5px solid var(--v);color:var(--v)}
+.pl-t em.f{background:#c8102e;border-color:#c8102e;color:#fff}.pl-t em.t{background:var(--v);color:#fff}
+.pl-m{border-left:6px solid var(--p);padding:2px 0 2px 20px;margin-bottom:22px}
+.pl-m strong{display:block;font-family:'Montserrat',sans-serif;font-size:16px;margin-bottom:6px}
+.pl-m ul{margin:0;padding-left:19px}.pl-m li{margin-bottom:6px;font-size:15.5px;line-height:1.5}
+.pl-c{background:var(--vd);color:#fff;padding:24px;margin-top:28px}
+.pl-c p{margin-bottom:16px;overflow-wrap:anywhere}
+.pl-c .btn{box-shadow:none}
+.pl-x{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.final .alt{display:block;margin-top:18px;color:#fff;text-decoration:underline;font-weight:600}
+@media(max-width:600px){.dlg-pl{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh}.dlg-pl .dlg-b{padding:24px 20px;flex:1}.pl-t div{grid-template-columns:1fr auto}.pl-t span{grid-column:1/-1}.pl-c .btn,.pl-x .btn{width:100%;justify-content:center}}
+.pl-i{font-size:16.5px;line-height:1.5;color:#3d3a52;margin:0 0 20px}
+
+.pl-m .pl-g{margin:10px 0 0;font-size:15.5px;line-height:1.5;font-weight:600;color:var(--v)}
+.pl-k{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pl-k li{background:#f4f2fb;border-left:5px solid var(--v);padding:14px 16px}
+.pl-k li.on{background:#fff0f8;border-left-color:var(--p)}
+.pl-k b{display:block;font:700 16px/1.3 'Montserrat',sans-serif}.pl-k em{display:block;font:700 13px/1.5 'Open Sans',sans-serif;color:#5b5770}.pl-k .on em{color:#b8006e}.pl-k li:last-child:nth-child(odd){grid-column:1/-1}
+.pl-k span{display:block;font-size:15px;line-height:1.45;margin:4px 0}.pl-k small{display:block;font-size:14px;line-height:1.45;color:#5b5770}
+.pl-av{font-size:15px;margin:12px 0 0!important}.pl-av:empty{display:none}.pl-av a{color:var(--v);text-decoration:underline;font-weight:600}
+@media(max-width:600px){.pl-k{grid-template-columns:1fr}}
+
+.pl-c{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.pl-c>p{flex:1 1 100%;margin:0 0 4px}
+.pl-c .pl-ag{color:#fff;border:2px solid rgba(255,255,255,.7)}.pl-c .pl-ag:hover{border-color:#fff}
