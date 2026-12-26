@@ -669,6 +669,15 @@ header.hero p.sub{font-size:clamp(18px,1.6vw,21px);line-height:1.5;max-width:560
  .rec-m{max-width:330px!important}.plan{padding:28px 22px 26px}
  footer .wrap{grid-template-columns:1fr 1fr!important;gap:28px 20px!important}footer .wrap>div:first-child,footer .wrap>.legal{grid-column:1/-1}
 }
+
+/* ===== v12 · Trazo fino: tramos sueltos, recorrido redibujado y conectores (25 dic 2026) ===== */
+.frag svg{display:block;width:100%;max-width:330px;height:auto;margin-bottom:22px}.frag p{font-size:20px;font-weight:600;line-height:1.45;max-width:330px}
+.grid3{gap:34px 48px}.rec-t{grid-template-columns:42.7% 34.7% 1fr}.intel{grid-template-columns:42.7% 1fr}
+.rec .rt text{fill:#fff;font-size:20px;letter-spacing:-.01em}.rec .rl text{font-size:17px}.rec .rh text{font-size:24px}.rec{margin-top:56px}
+.hilo{width:2px;margin-left:-1px;height:64px;bottom:-32px}.hilo::before,.hilo::after{left:-4px;width:10px;height:10px;border-radius:50%}
+@media(max-width:900px){.frag svg{max-width:210px;margin-bottom:12px}.frag p{font-size:18px;max-width:none}#problema .grid3{gap:30px}
+ .rec .rl text{font-size:14.5px}.rec .rh text{font-size:18px}.rec .rs text{font-size:13.5px}.rec .rt text{font-size:16px}.rec{margin-top:36px}.rec-t,.intel{grid-template-columns:1fr}}
+@media(max-width:600px){.rec-m{max-width:400px!important}}
 </style>
 <link rel="stylesheet" href="/assets/plan.css?v=11">
 <script>
@@ -740,19 +749,19 @@ window.HM={GA4:'G-FKVM2SL15F',PIXEL:'1030857789649938',CLARITY:'',LINKEDIN:''};
   </div>
   <div class="wrap reveal">
     <div class="grid3" data-s="otro">
-      <div class="sym"><p>Inviertes en publicidad y no sabes cuántos clientes te trae.</p></div>
-      <div class="sym"><p>Cada persona de tu equipo atiende al cliente a su manera.</p></div>
-      <div class="sym"><p>Nadie vuelve a escribirle a quien preguntó y no compró.</p></div>
+      <div class="frag"><svg viewBox="0 0 330 60" aria-hidden="true"><path d="M9 47C120 47 132 13 236 13" fill="none" stroke="#ff0099" stroke-width="18" stroke-linecap="round"/></svg><p>Inviertes en publicidad y no sabes cuántos clientes te trae.</p></div>
+      <div class="frag"><svg viewBox="0 0 330 60" aria-hidden="true"><path d="M9 13C78 13 92 47 160 47H312" fill="none" stroke="#ff52b9" stroke-width="18" stroke-linecap="round"/></svg><p>Cada persona de tu equipo atiende al cliente a su manera.</p></div>
+      <div class="frag"><svg viewBox="0 0 330 60" aria-hidden="true"><path d="M9 30H150" fill="none" stroke="#ff94d3" stroke-width="18" stroke-linecap="round"/></svg><p>Nadie vuelve a escribirle a quien preguntó y no compró.</p></div>
     </div>
     <div class="grid3" data-s="hotel">
-      <div class="sym"><p>Inviertes en publicidad y no sabes cuántos huéspedes te trae.</p></div>
-      <div class="sym"><p>Cada persona de tu equipo atiende al huésped a su manera.</p></div>
-      <div class="sym"><p>Nadie vuelve a escribirle a quien preguntó y no reservó.</p></div>
+      <div class="frag"><svg viewBox="0 0 330 60" aria-hidden="true"><path d="M9 47C120 47 132 13 236 13" fill="none" stroke="#ff0099" stroke-width="18" stroke-linecap="round"/></svg><p>Inviertes en publicidad y no sabes cuántos huéspedes te trae.</p></div>
+      <div class="frag"><svg viewBox="0 0 330 60" aria-hidden="true"><path d="M9 13C78 13 92 47 160 47H312" fill="none" stroke="#ff52b9" stroke-width="18" stroke-linecap="round"/></svg><p>Cada persona de tu equipo atiende al huésped a su manera.</p></div>
+      <div class="frag"><svg viewBox="0 0 330 60" aria-hidden="true"><path d="M9 30H150" fill="none" stroke="#ff94d3" stroke-width="18" stroke-linecap="round"/></svg><p>Nadie vuelve a escribirle a quien preguntó y no reservó.</p></div>
     </div>
     <div class="grid3" data-s="educacion">
-      <div class="sym"><p>Inviertes en publicidad y no sabes cuántos alumnos te trae.</p></div>
-      <div class="sym"><p>Cada persona de tu equipo atiende al alumno a su manera.</p></div>
-      <div class="sym"><p>Nadie vuelve a escribirle a quien preguntó y no se matriculó.</p></div>
+      <div class="frag"><svg viewBox="0 0 330 60" aria-hidden="true"><path d="M9 47C120 47 132 13 236 13" fill="none" stroke="#ff0099" stroke-width="18" stroke-linecap="round"/></svg><p>Inviertes en publicidad y no sabes cuántos alumnos te trae.</p></div>
+      <div class="frag"><svg viewBox="0 0 330 60" aria-hidden="true"><path d="M9 13C78 13 92 47 160 47H312" fill="none" stroke="#ff52b9" stroke-width="18" stroke-linecap="round"/></svg><p>Cada persona de tu equipo atiende al alumno a su manera.</p></div>
+      <div class="frag"><svg viewBox="0 0 330 60" aria-hidden="true"><path d="M9 30H150" fill="none" stroke="#ff94d3" stroke-width="18" stroke-linecap="round"/></svg><p>Nadie vuelve a escribirle a quien preguntó y no se matriculó.</p></div>
     </div>
     <div class="center eco"><p class="qst">¿Te pasa esto?</p>
     <p class="verdict">Es porque tu información está repartida <em>y nada la une.</em></p></div>
@@ -768,18 +777,17 @@ window.HM={GA4:'G-FKVM2SL15F',PIXEL:'1030857789649938',CLARITY:'',LINKEDIN:''};
   </div>
   <div class="wrap rec-w">
     <figure class="rec reveal">
-      <svg class="rec-d" viewBox="0 0 1124 404" role="img" aria-label="Las consultas llegan por Instagram, WhatsApp, recomendados y tu web. Tu equipo responde, propone y cierra. Unas personas compran y vuelven o te recomiendan. Otras todavía no, se recontactan y vuelven a la conversación.">
-<g><path fill="#ff0099" d="M170 22Q170 10 182 10C320.0 10 320.0 59 470 59V149C320.0 149 320.0 100 182 100Q170 100 170 88Z"/><path fill="#ff52b9" d="M170 128Q170 116 182 116C320.0 116 320.0 149 470 149V219C320.0 219 320.0 186 182 186Q170 186 170 174Z"/><path fill="#ff94d3" d="M170 214Q170 202 182 202C320.0 202 320.0 219 470 219V265C320.0 265 320.0 248 182 248Q170 248 170 236Z"/><path fill="#ffc4e6" d="M170 276Q170 264 182 264C320.0 264 320.0 265 470 265V299C320.0 299 320.0 298 182 298Q170 298 170 286Z"/><path fill="#ff3131" d="M650 59C760.0 59 760.0 24 858 24Q870 24 870 36V72Q870 84 858 84C760.0 84 760.0 119 650 119Z"/><path fill="#d3cbf6" d="M650 119C760.0 119 760.0 142 858 142Q870 142 870 154V310Q870 322 858 322C760.0 322 760.0 299 650 299Z"/></g>
-<path d="M820 340V358Q820 386 792 386H588Q560 386 560 358V322" fill="none" stroke="#ff0099" stroke-width="10" stroke-linecap="round"/><path d="M544 334L560 316L576 334" fill="none" stroke="#ff0099" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="470" y="49" width="180" height="260" rx="26" fill="#1a00a8"/>
-<g class="rt" fill="#fff"><text x="560" y="105">Responde</text><text x="560" y="187">Propone</text><text x="560" y="269">Cierra</text></g><path d="M500 138H620M500 220H620" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
-<g class="rl"><text x="0" y="61.0">Instagram</text><text x="0" y="157.0">WhatsApp</text><text x="0" y="231.0">Recomendados</text><text x="0" y="287.0">Tu web</text></g>
-<g class="rh"><text x="894" y="50">Compra</text><text x="894" y="228">Todavía no</text></g>
-<g class="rs"><text x="894" y="75">Vuelve o te recomienda</text><text x="894" y="254">Se le vuelve a escribir</text></g>
-<text class="rs" x="592" y="366">Vuelve a la conversación</text></svg>
-      <svg class="rec-m" viewBox="0 0 343 574" aria-hidden="true"><defs><clipPath id="rcm"><path d="M138 0H343V262H138ZM164 262H343V574H164Z"/><rect x="124" y="3.5" width="40" height="45" rx="8"/><rect x="124" y="60.5" width="40" height="35" rx="8"/><rect x="124" y="108.5" width="40" height="23" rx="8"/><rect x="124" y="144.5" width="40" height="17" rx="8"/><rect x="150" y="423" width="40" height="30" rx="9"/><rect x="150" y="479" width="40" height="90" rx="12"/></clipPath></defs><g fill="none"><g clip-path="url(#rcm)"><path d="M124 26H227.5Q287.5 26 287.5 86.0V262" stroke="#ff0099" stroke-width="45"/><path d="M124 78H187.5Q247.5 78 247.5 138.0V262" stroke="#ff52b9" stroke-width="35"/><path d="M124 120H158.5Q218.5 120 218.5 180.0V262" stroke="#ff94d3" stroke-width="23"/><path d="M124 153H138.5Q198.5 153 198.5 213.0V262" stroke="#ffc4e6" stroke-width="17"/><path d="M205 380V404A34 34 0 0 1 171 438H150" stroke="#ff3131" stroke-width="30"/><path d="M265 380V452A72 72 0 0 1 193 524H150" stroke="#d3cbf6" stroke-width="90"/></g><path d="M286 494H314A18 18 0 0 0 332 476V340A18 18 0 0 0 322 323" stroke="#ff0099" stroke-width="7" stroke-linecap="round"/><path d="M330 311L319 322L330 333" stroke="#ff0099" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
-<rect x="180" y="246" width="136" height="150" rx="20" fill="#1a00a8"/><g class="rt" fill="#fff"><text x="248" y="280">Responde</text><text x="248" y="328">Propone</text><text x="248" y="376">Cierra</text></g><path d="M202 298H294M202 346H294" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
-<g class="rl"><text x="0" y="31">Instagram</text><text x="0" y="83">WhatsApp</text><text x="0" y="125">Recomendados</text><text x="0" y="158">Tu web</text></g><g class="rh"><text x="0" y="434">Compra</text><text x="0" y="516">Todavía no</text></g><g class="rs"><text x="0" y="453">Vuelve o recomienda</text><text x="0" y="536">Se le vuelve a</text><text x="0" y="553">escribir</text></g></svg>
+      <svg class="rec-d" viewBox="0 0 1124 344" role="img" aria-label="Las consultas llegan por Instagram, WhatsApp, recomendados y tu web. Tu equipo responde, propone y cierra. Unas personas compran y vuelven o te recomiendan. Otras todavía no, se recontactan y vuelven a la conversación."><defs><clipPath id="rcd"><rect x="204" y="-20" width="632" height="380"/><rect x="168" y="18" width="60" height="63" rx="9"/><rect x="168" y="103" width="60" height="49" rx="9"/><rect x="168" y="174" width="60" height="32" rx="9"/><rect x="168" y="228" width="60" height="24" rx="9"/><rect x="810" y="20" width="60" height="42" rx="9"/><rect x="810" y="118" width="60" height="126" rx="9"/></clipPath></defs>
+<g fill="none" clip-path="url(#rcd)"><path d="M168 49.5H222C352 49.5 340 85.5 470 85.5H500" stroke="#ff0099" stroke-width="63"/><path d="M168 127.5H222C352 127.5 340 149.5 470 149.5H500" stroke="#ff52b9" stroke-width="49"/><path d="M168 190H222C352 190 340 198 470 198H500" stroke="#ff94d3" stroke-width="32"/><path d="M168 240H222C352 240 340 234 470 234H500" stroke="#ffc4e6" stroke-width="24"/><path d="M630 83H660C740 83 738 41 818 41H872" stroke="#ff3131" stroke-width="42"/><path d="M630 175H660C740 175 738 181 818 181H872" stroke="#d3cbf6" stroke-width="126"/></g>
+<rect x="480" y="20" width="170" height="260" rx="24" fill="#1a00a8"/>
+<g class="rt"><text x="565" y="71">Responde</text><text x="565" y="156">Propone</text><text x="565" y="241">Cierra</text></g><path d="M512 107.500H618M512 192.500H618" stroke="#fff" stroke-opacity=".3"/>
+<path d="M812 258V312Q812 332 792 332H585Q565 332 565 312V294M557 301L565 293L573 301" fill="none" stroke="#ff0099" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="rl"><text x="0" y="55.5">Instagram</text><text x="0" y="133.5">WhatsApp</text><text x="0" y="196">Recomendados</text><text x="0" y="246">Tu web</text></g><g class="rh"><text x="894" y="40">Compra</text><text x="894" y="180">Todavía no</text></g>
+<g class="rs"><text x="894" y="63">Vuelve o te recomienda</text><text x="894" y="203">Se le vuelve a escribir</text><text x="694" y="318" text-anchor="middle">Vuelve a la conversación</text></g></svg>
+      <svg class="rec-m" viewBox="0 0 343 468" aria-hidden="true"><defs><clipPath id="rcm"><path d="M158 0H343V260H158ZM182 260H343V468H182Z"/><rect x="126" y="6" width="40" height="30" rx="7"/><rect x="126" y="51" width="40" height="23" rx="7"/><rect x="126" y="89" width="40" height="15" rx="7"/><rect x="126" y="119" width="40" height="11" rx="5.5"/><rect x="150" y="356" width="40" height="20" rx="7"/><rect x="150" y="400" width="40" height="62" rx="8"/></clipPath></defs><g fill="none" clip-path="url(#rcm)"><path d="M126 21H174.500A108 108 0 0 1 282.5 129V215" stroke="#ff0099" stroke-width="30"/><path d="M126 62.5H174.500A76.5 76.5 0 0 1 251 139V215" stroke="#ff52b9" stroke-width="23"/><path d="M126 96.5H174.500A52.5 52.5 0 0 1 227 149V215" stroke="#ff94d3" stroke-width="15"/><path d="M126 124.5H174.500A34.5 34.5 0 0 1 209 159V215" stroke="#ffc4e6" stroke-width="11"/><path d="M216.500 300V340A26 26 0 0 1 190.500 366H150" stroke="#ff3131" stroke-width="20"/><path d="M262.500 300V359A72 72 0 0 1 190.500 431H150" stroke="#d3cbf6" stroke-width="62"/></g>
+<rect x="188" y="192" width="124" height="132" rx="18" fill="#1a00a8"/><g class="rt"><text x="250" y="220">Responde</text><text x="250" y="264">Propone</text><text x="250" y="308">Cierra</text></g><path d="M212 236H288M212 280H288" stroke="#fff" stroke-opacity=".3"/>
+<path d="M304 352H322Q334 352 334 340V270Q334 258 322 258M328 251.500L321 258L328 264.500" fill="none" stroke="#ff0099" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="rl"><text x="0" y="26">Instagram</text><text x="0" y="67.5">WhatsApp</text><text x="0" y="101.5">Recomendados</text><text x="0" y="129.5">Tu web</text></g><g class="rh"><text x="0" y="364">Compra</text><text x="0" y="424">Todavía no</text></g><g class="rs"><text x="0" y="382">Vuelve o recomienda</text><text x="0" y="442">Se le vuelve a</text><text x="0" y="458">escribir</text></g></svg>
       <figcaption>Ejemplo. El grosor muestra cuántas personas pasan por cada punto.</figcaption>
     </figure>
     <div class="rec-t reveal">
