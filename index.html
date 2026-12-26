@@ -146,8 +146,7 @@ html{scroll-padding-top:88px}
 ::selection{background:rgba(255,0,153,.18)}
 .skip{position:absolute;left:16px;top:-60px;z-index:100;background:#fff;color:var(--v);font-weight:700;padding:10px 16px;border-radius:0;transition:top .2s}
 .skip:focus{top:12px}
-:focus-visible{outline:3px solid #ff5fae;outline-offset:3px;border-radius:0}
-.btn:focus-visible{border-radius:0}
+:focus-visible{outline:3px solid #ff5fae;outline-offset:3px}
 .btn{min-height:48px}
 .btn-line{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
 .btn-line:hover{border-color:var(--v);color:var(--v)}
@@ -418,7 +417,6 @@ body:not(.x) .method h2,body:not(.x) .final h2{color:#fff}
 .btn-primary,.btn-primary:hover{box-shadow:none}
 .btn-primary:hover{background:#e51f1f}
 .btn:hover{transform:none}
-.btn:focus-visible,:focus-visible{border-radius:0}
 .hero h1 em{background:none;color:var(--r)}
 .nav.scrolled:not(.open){background:#fff;backdrop-filter:none;box-shadow:0 1px 0 var(--line)}
 .nav.scrolled:not(.open) .logo,.nav.scrolled:not(.open) .burger{color:var(--v)}
@@ -597,8 +595,30 @@ header.hero p.sub{font-size:clamp(18px,1.6vw,21px);line-height:1.5;max-width:560
  .board .vuelta{order:9;position:relative;padding:4px 0 0 40px;font-size:16px}
  .board .vuelta::before{content:"";position:absolute;left:0;top:5px;width:22px;height:22px;box-sizing:border-box;border:6px solid var(--p);background:var(--vd)}
 }
+
+/* ===== v9 · Esquinas redondeadas en recuadros, botones e iconos (25 dic 2026). El logotipo no se toca. ===== */
+:root{--rc:18px;--rb:12px}
+.btn,.x-btn,.burger,.skip,.hv-b,.fld input,.ck-b button,.ck button,.pick-b button{border-radius:var(--rb)}
+.plan,.adds .tb,.adds .pn,.board .pn,.ck,.legal-doc .tbl{border-radius:var(--rc)}
+.adds .pn{margin-top:12px}
+.legal-doc code{border-radius:5px}
+.dlg{border-radius:22px;overflow:hidden}
+.sym::before{border-radius:8px}.meas::before{border-radius:7px}
+.mk-n::after,.mk-d::before{border-radius:14px}
+.tb::after{border-radius:6px}.hilo::before,.hilo::after{border-radius:5px}
+.plan li::before,.pn ul li::before{border-radius:3px}
+.adds .tb::before,.adds .tb::after{border-radius:2px}
+.plan .rec{top:20px;right:20px;border:0;border-radius:999px;padding:6px 14px}
+.pn .get{position:relative;border-left:0}.pn .get::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;border-radius:3px;background:var(--r)}
+@media(min-width:901px){
+ .board .tb{background:none;isolation:isolate}
+ .board .tb .vb::before{content:"";position:absolute;inset:36px 0 0;z-index:-1;border-radius:var(--rc);background:var(--c);transition:background .2s}
+ .board .vuelta{border-radius:14px 14px 0 0}
+}
+@media(max-width:900px){.mk-n::after{border-radius:9px}.board .vuelta::before{border-radius:6px}}
+@media(max-width:600px){.dlg-pl{border-radius:0}}
 </style>
-<link rel="stylesheet" href="/assets/plan.css">
+<link rel="stylesheet" href="/assets/plan.css?v=9">
 <script>
 /* ===== HINENI · Capa de medición con consentimiento (Consent Mode v2) ===== */
 window.HM={GA4:'G-FKVM2SL15F',PIXEL:'1030857789649938',CLARITY:'',LINKEDIN:''};
@@ -1070,6 +1090,6 @@ if(!window.HMstate)showBanner(true);
  addEventListener('hashchange',function(){if(location.hash==='#agendar')ir('enlace')});
 })();
 </script>
-<script src="/assets/plan.js"></script>
+<script src="/assets/plan.js?v=9"></script>
 </body>
 </html>

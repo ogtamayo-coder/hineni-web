@@ -156,18 +156,18 @@ var pdf=function(p){
  y=80;tx('Plan comercial de '+A.negocio,'B',11,'#5b5770',L,Wd);y+=2;tx('Empieza por '+p.titulo[p.orden[0]],'M',20,'#1a00a8',L,Wd);y+=4;tx(p.lectura+' '+p.porque,'O',11.5,'#17122e',L,Wd);
  h4('Cómo está tu sistema comercial hoy',130);
  ['A','C','S','M'].forEach(function(k){var h=Math.max(18,alto(p.razon[k],'O',10.5,Wd-180))+11;sitio(h);var y0=y;P.setDrawColor('#d9d5ea');P.setLineWidth(.8);P.line(L,y0,R,y0);
-  fo('B',11);col('#17122e');P.text(NOM[k],L,y0+18);var e=p.estado[k];P.setLineWidth(1);P.setDrawColor(e?'#1a00a8':'#c8102e');P.setFillColor(e===2?'#1a00a8':e?'#ffffff':'#c8102e');P.rect(L+94,y0+7,66,16,'FD');fo('B',9);col(e===1?'#1a00a8':'#ffffff');P.text(EST[e],L+127,y0+18.2,{align:'center'});
+  fo('B',11);col('#17122e');P.text(NOM[k],L,y0+18);var e=p.estado[k];P.setLineWidth(1);P.setDrawColor(e?'#1a00a8':'#c8102e');P.setFillColor(e===2?'#1a00a8':e?'#ffffff':'#c8102e');P.roundedRect(L+94,y0+7,66,16,8,8,'FD');fo('B',9);col(e===1?'#1a00a8':'#ffffff');P.text(EST[e],L+127,y0+18.2,{align:'center'});
   y=y0+7;tx(p.razon[k],'O',10.5,'#17122e',L+180,Wd-180);y=y0+h});
  h4(p.kpis.t,130);tx(KI[p.kpi]+' '+p.kpis.n,'O',10.5,'#17122e',L,Wd);y+=8;
  for(var j=0;j<p.kpis.l.length;j+=2){var par=p.kpis.l.slice(j,j+2),cw=par.length>1?(Wd-14)/2:Wd;
   var hs=Math.max.apply(0,par.map(function(k){return 21+alto(k[1],'B',11,cw-24)+alto(k[2],'O',10,cw-24)+alto(k[3],'O',9,cw-24)}));if(y+hs>796){P.addPage();y=44}var yy=y;
-  par.forEach(function(k,c){var on=!(j+c),X=L+c*(cw+14);P.setFillColor(on?'#fff0f8':'#f4f2fb');P.rect(X,yy,cw,hs,'F');P.setFillColor(on?'#ff0099':'#1a00a8');P.rect(X,yy,4,hs,'F');y=yy+5;
+  par.forEach(function(k,c){var on=!(j+c),X=L+c*(cw+14);P.setFillColor(on?'#fff0f8':'#f4f2fb');P.roundedRect(X,yy,cw,hs,8,8,'F');P.setFillColor(on?'#ff0099':'#1a00a8');P.roundedRect(X+5,yy+8,3,hs-16,1.5,1.5,'F');y=yy+5;
    tx(GR[k[0]]+(on?' · Empieza por este':''),'B',8.5,on?'#b8006e':'#5b5770',X+14,cw-24);tx(k[1],'B',11,'#17122e',X+14,cw-24);tx(k[2],'O',10,'#17122e',X+14,cw-24);tx(k[3],'O',9,'#5b5770',X+14,cw-24)});y=yy+hs+7}
  h4('Qué hacer en los próximos tres meses',150);
  p.orden.slice(0,3).forEach(function(k,j){var g='Cómo saber si funcionó: '+p.prueba[k],h=alto('M','M',12,300)+alto(g,'B',10,Wd-18)+8;p.acciones[k].forEach(function(s){h+=alto(s,'O',10.5,Wd-32)+3});sitio(h);var y0=y;
-  tx('Mes '+(j+1)+'. '+NOM[k],'M',12,'#17122e',L+18,Wd-18);y+=3;p.acciones[k].forEach(function(s){P.setFillColor('#ff0099');P.rect(L+18,y+5,5,5,'F');tx(s,'O',10.5,'#17122e',L+32,Wd-32);y+=3});y+=3;tx(g,'B',10,'#1a00a8',L+18,Wd-18);
-  P.setFillColor('#ff0099');P.rect(L,y0,5,y-y0,'F');y+=9});
- sitio(58);P.setFillColor('#0e0640');P.rect(L,y,Wd,58,'F');var yc=y;y=yc+9;tx('Revisa este plan con nosotros en una sesión gratuita de 45 minutos.','B',11.5,'#ffffff',L+18,Wd-36);y+=2;
+  tx('Mes '+(j+1)+'. '+NOM[k],'M',12,'#17122e',L+18,Wd-18);y+=3;p.acciones[k].forEach(function(s){P.setFillColor('#ff0099');P.roundedRect(L+18,y+5,5,5,1.5,1.5,'F');tx(s,'O',10.5,'#17122e',L+32,Wd-32);y+=3});y+=3;tx(g,'B',10,'#1a00a8',L+18,Wd-18);
+  P.setFillColor('#ff0099');P.roundedRect(L,y0,5,y-y0,2.5,2.5,'F');y+=9});
+ sitio(58);P.setFillColor('#0e0640');P.roundedRect(L,y,Wd,58,10,10,'F');var yc=y;y=yc+9;tx('Revisa este plan con nosotros en una sesión gratuita de 45 minutos.','B',11.5,'#ffffff',L+18,Wd-36);y+=2;
  fo('B',11);col('#ff7a7a');P.textWithLink('Agenda tu sesión aquí',L+18,y+13,{url:'https://calendly.com/diagnostico-hineni/diagnostico_comercial?utm_source=plan_pdf&utm_medium=pdf&utm_content=plan'});
  var n=P.getNumberOfPages();for(var i=1;i<=n;i++){P.setPage(i);fo('O',9);col('#5b5770');P.text('Hineni · hineni.dev · (+51) 926 896 740',L,818);P.text(i+' de '+n,R,818,{align:'right'})}
  return P.output('blob')};

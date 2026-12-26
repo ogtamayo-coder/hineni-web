@@ -8,7 +8,7 @@ a{color:var(--v)}
 img{max-width:100%;display:block}
 .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
 .narrow{max-width:740px;margin:0 auto;padding:0 24px}
-:focus-visible{outline:3px solid #ff5fae;outline-offset:3px;border-radius:0}
+:focus-visible{outline:3px solid #ff5fae;outline-offset:3px}
 .skip{position:absolute;left:16px;top:-60px;z-index:100;background:#fff;color:var(--v);font-weight:700;padding:10px 16px;border-radius:0}
 .skip:focus{top:12px}
 
@@ -122,3 +122,9 @@ footer .legal{width:100%;font-size:12.5px;color:rgba(255,255,255,.5);border-top:
 .cmp td:first-child{color:var(--muted);width:44%}
 .cmp td:last-child{font-weight:600}
 @media(max-width:560px){.cmp{font-size:14.5px}.cmp th,.cmp td{padding:10px 12px}}
+
+/* esquinas redondeadas */
+.btn,.tb a.cta,.ck-b button,.skip{border-radius:12px}
+.art-card,.kpi,.check,.cta-box,.ck,.cmp{border-radius:18px}
+.callout{border-left:0;border-radius:18px}
+.cta-box::after{display:none}

@@ -42,3 +42,10 @@
 
 .pl-c{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.pl-c>p{flex:1 1 100%;margin:0 0 4px}
 .pl-c .pl-ag{color:#fff;border:2px solid rgba(255,255,255,.7)}.pl-c .pl-ag:hover{border-color:#fff}
+
+/* esquinas redondeadas */
+.pl-o button,.pl-q textarea,.pl-q input{border-radius:12px}.pl-bar i{border-radius:0 3px 3px 0}
+.pl-t em{border-radius:999px}.pl-c{border-radius:18px}
+.pl-k li{border-radius:14px;border:1.5px solid #dcd6f0}.pl-k li.on{border-color:#ffb3dc}
+.pl-m{position:relative;border-left:0}.pl-m::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;border-radius:3px;background:var(--p)}
+@media(max-width:600px){.dlg-pl{border-radius:0}}
