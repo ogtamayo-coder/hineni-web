@@ -617,6 +617,39 @@ header.hero p.sub{font-size:clamp(18px,1.6vw,21px);line-height:1.5;max-width:560
 }
 @media(max-width:900px){.mk-n::after{border-radius:9px}.board .vuelta::before{border-radius:6px}}
 @media(max-width:600px){.dlg-pl{border-radius:0}}
+
+/* ===== v10 · Recorrido de las consultas e instrumento de rumbo (25 dic 2026) ===== */
+.rec{margin:52px 0 0}.rec svg{display:block;width:100%;height:auto;overflow:visible}.rec-m{display:none!important}
+.rec text{font-family:'Open Sans',sans-serif;fill:var(--ink)}.rec .rl text{font-size:18px;font-weight:600}.rec .rs,.rec .rs text{font-size:16px;fill:#4a4763}
+.rec .rh text{font:800 26px 'Montserrat',sans-serif;letter-spacing:-.02em}.rec .rt text{font:700 21px 'Montserrat',sans-serif;fill:#fff;text-anchor:middle}
+.rec figcaption{margin-top:14px;font-size:14px;color:var(--muted)}
+.rec-t{display:grid;grid-template-columns:41.8% 35.6% 1fr;margin-top:38px}.rec-t>div{max-width:330px;padding-right:20px}
+.rec-t h3{font-size:25px;font-weight:800;color:var(--v)}.rec-t b{display:block;margin:6px 0 4px}.rec-t p{font-size:16px;line-height:1.55;color:#3d3a52}
+.intel{display:grid;grid-template-columns:41.8% 1fr;align-items:baseline;margin-top:54px;padding-top:34px;border-top:2px solid var(--v)}
+.intel h3{font-size:25px;font-weight:800;color:var(--v)}.intel p{max-width:620px;font-size:20px;line-height:1.55}
+#metodo .rumbo{display:grid;grid-template-columns:540px 1fr;gap:0 48px;align-items:center;margin-top:34px}
+.dial{position:relative;width:540px;height:460px}.dial svg{position:absolute;left:40px;top:0;width:460px;height:460px}
+.dial .tk{stroke:rgba(255,255,255,.34);stroke-width:2;stroke-linecap:round;fill:none}
+.dial .ba{fill:none;stroke:rgba(255,255,255,.2);stroke-width:12}
+.dial .av{fill:none;stroke:var(--p);stroke-width:12;stroke-linecap:round;stroke-dasharray:0 360;transition:stroke-dasharray .6s cubic-bezier(.3,.7,.2,1)}
+.dial .ag{transform-origin:230px 230px;transition:transform .6s cubic-bezier(.3,.7,.2,1)}.dial .ag path{fill:var(--r)}
+.rb{position:absolute;transform:translate(-50%,-50%);min-height:48px;padding:10px 18px;border:0;border-radius:999px;background:var(--vd);color:#fff;font:800 22px/1.2 'Montserrat',sans-serif;letter-spacing:-.01em;cursor:pointer;transition:background .2s,color .2s}
+.rb1{left:50%;top:13%}.rb2{left:478px;top:50%}.rb3{left:50%;top:87%}.rb4{left:62px;top:50%}
+.rb:hover{background:#2b1c72}.rb[aria-selected=true]{background:#fff;color:var(--v)}
+.dial .ce{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:180px;text-align:center;color:#fff;margin:0;pointer-events:none}
+.ce span{display:block;font-size:15px;color:rgba(255,255,255,.78)}.ce b{display:block;margin-top:4px;font:800 22px/1.2 'Montserrat',sans-serif;letter-spacing:-.01em;text-wrap:balance}
+.rps{display:grid}.rp{grid-area:1/1;visibility:hidden;opacity:0;transition:opacity .25s}.rp.on{visibility:visible;opacity:1}
+.rp h3{font-size:clamp(26px,2.6vw,34px);font-weight:800;line-height:1.18;color:#fff;text-wrap:balance}
+.rp .rq{margin:22px 0 0;font-weight:700;font-size:17px;color:#ffa3d6}
+.rp ul{list-style:none;margin:8px 0 0}.rp li{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.18);font-size:16.5px;line-height:1.5;color:rgba(255,255,255,.9)}.rp li b{color:#fff}
+.rp .rg{margin:26px 0 0;padding:20px 24px;border-radius:18px;background:#fff;color:var(--ink);font-size:16.5px;line-height:1.5}.rg b{display:block;margin-bottom:2px;color:var(--v);font-family:'Montserrat',sans-serif;font-weight:800}
+.rv{width:540px;margin:-14px 0 0;text-align:center;font-size:15.5px;color:rgba(255,255,255,.82)}
+@media(max-width:1080px){#metodo .rumbo{grid-template-columns:1fr;justify-items:center;gap:0}.rps{order:3;display:block;margin-top:34px;width:100%;max-width:640px}.rp:not(.on){display:none}.rv{order:2}}
+@media(max-width:900px){.rec-d{display:none!important}.rec-m{display:block!important;max-width:400px;margin:0 auto}.rec{margin-top:36px}
+ .rec .rl text{font-size:14.5px}.rec .rs,.rec .rs text{font-size:13.5px}.rec .rh text{font-size:19px}.rec .rt text{font-size:17px}.rec figcaption{text-align:center}
+ .rec-t{grid-template-columns:1fr;gap:26px;margin-top:36px}.rec-t>div{max-width:none;padding:0}.intel{grid-template-columns:1fr;gap:10px;margin-top:38px;padding-top:28px}.intel p{font-size:17.5px}}
+@media(max-width:560px){.dial{width:min(100%,360px);height:auto;aspect-ratio:1}.dial svg{left:0;width:100%;height:100%}.dial .ag{display:none}.dial .ce{width:36%}.rumbo{width:100%}.rb{font-size:16px;padding:8px 11px;min-height:44px}.rb2{left:85%}.rb4{left:15%}.ce b{font-size:17px}.ce span{font-size:13.5px}.rv{width:100%;max-width:300px}.rp h3{font-size:25px}}
+@media(prefers-reduced-motion:reduce){.dial .av,.dial .ag,.rp{transition:none}}
 </style>
 <link rel="stylesheet" href="/assets/plan.css?v=9">
 <script>
@@ -715,13 +748,27 @@ window.HM={GA4:'G-FKVM2SL15F',PIXEL:'1030857789649938',CLARITY:'',LINKEDIN:''};
     <p class="lead">Une en un solo recorrido cómo llegan tus clientes, cómo te compran y qué pasa después. Vemos qué partes tienes y armamos las que te faltan, en nuestra plataforma o en el CRM que ya usas.</p>
   </div>
   <div class="wrap">
-    <div class="mark reveal">
-      <div class="mk-n"><div><h3>Adquisición</h3><b>¿Cómo llegan tus clientes?</b><p>Recomendados, redes sociales, intermediarios, publicidad.</p></div></div>
-      <svg class="mk-l" viewBox="0 0 100 340" aria-hidden="true"><path d="M-6 79L106 176M-6 261L106 164" stroke="#ff0099" stroke-width="13"/></svg>
-      <div class="mk-d"><h3>Conversión</h3><b>¿Cómo se convierten en ventas?</b><p>Dónde atiendes, quién responde y qué pasos sigue tu equipo hasta cerrar.</p></div>
-      <div class="mk-n mk-s"><div><h3>Seguimiento</h3><b>¿Qué pasa después?</b><p>Quien no compró se recontacta. Quien compró vuelve o te recomienda.</p></div></div>
+    <figure class="rec reveal">
+      <svg class="rec-d" viewBox="0 0 1124 404" role="img" aria-label="Las consultas llegan por Instagram, WhatsApp, recomendados y tu web. Tu equipo responde, propone y cierra. Unas personas compran y vuelven o te recomiendan. Otras todavía no, se recontactan y vuelven a la conversación.">
+<g><path fill="#ff0099" d="M170 22Q170 10 182 10C320.0 10 320.0 59 470 59V149C320.0 149 320.0 100 182 100Q170 100 170 88Z"/><path fill="#ff52b9" d="M170 128Q170 116 182 116C320.0 116 320.0 149 470 149V219C320.0 219 320.0 186 182 186Q170 186 170 174Z"/><path fill="#ff94d3" d="M170 214Q170 202 182 202C320.0 202 320.0 219 470 219V265C320.0 265 320.0 248 182 248Q170 248 170 236Z"/><path fill="#ffc4e6" d="M170 276Q170 264 182 264C320.0 264 320.0 265 470 265V299C320.0 299 320.0 298 182 298Q170 298 170 286Z"/><path fill="#ff3131" d="M650 59C760.0 59 760.0 24 858 24Q870 24 870 36V72Q870 84 858 84C760.0 84 760.0 119 650 119Z"/><path fill="#d3cbf6" d="M650 119C760.0 119 760.0 142 858 142Q870 142 870 154V310Q870 322 858 322C760.0 322 760.0 299 650 299Z"/></g>
+<path d="M820 340V358Q820 386 792 386H588Q560 386 560 358V322" fill="none" stroke="#ff0099" stroke-width="10" stroke-linecap="round"/><path d="M544 334L560 316L576 334" fill="none" stroke="#ff0099" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="470" y="49" width="180" height="260" rx="26" fill="#1a00a8"/>
+<g class="rt" fill="#fff"><text x="560" y="105">Responde</text><text x="560" y="187">Propone</text><text x="560" y="269">Cierra</text></g><path d="M500 138H620M500 220H620" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+<g class="rl"><text x="0" y="61.0">Instagram</text><text x="0" y="157.0">WhatsApp</text><text x="0" y="231.0">Recomendados</text><text x="0" y="287.0">Tu web</text></g>
+<g class="rh"><text x="894" y="50">Compra</text><text x="894" y="228">Todavía no</text></g>
+<g class="rs"><text x="894" y="75">Vuelve o te recomienda</text><text x="894" y="254">Se le vuelve a escribir</text></g>
+<text class="rs" x="592" y="366">Vuelve a la conversación</text></svg>
+      <svg class="rec-m" viewBox="0 0 343 574" aria-hidden="true"><defs><clipPath id="rcm"><path d="M138 0H343V262H138ZM164 262H343V574H164Z"/><rect x="124" y="3.5" width="40" height="45" rx="8"/><rect x="124" y="60.5" width="40" height="35" rx="8"/><rect x="124" y="108.5" width="40" height="23" rx="8"/><rect x="124" y="144.5" width="40" height="17" rx="8"/><rect x="150" y="423" width="40" height="30" rx="9"/><rect x="150" y="479" width="40" height="90" rx="12"/></clipPath></defs><g fill="none"><g clip-path="url(#rcm)"><path d="M124 26H227.5Q287.5 26 287.5 86.0V262" stroke="#ff0099" stroke-width="45"/><path d="M124 78H187.5Q247.5 78 247.5 138.0V262" stroke="#ff52b9" stroke-width="35"/><path d="M124 120H158.5Q218.5 120 218.5 180.0V262" stroke="#ff94d3" stroke-width="23"/><path d="M124 153H138.5Q198.5 153 198.5 213.0V262" stroke="#ffc4e6" stroke-width="17"/><path d="M205 380V404A34 34 0 0 1 171 438H150" stroke="#ff3131" stroke-width="30"/><path d="M265 380V452A72 72 0 0 1 193 524H150" stroke="#d3cbf6" stroke-width="90"/></g><path d="M286 494H314A18 18 0 0 0 332 476V340A18 18 0 0 0 322 323" stroke="#ff0099" stroke-width="7" stroke-linecap="round"/><path d="M330 311L319 322L330 333" stroke="#ff0099" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="180" y="246" width="136" height="150" rx="20" fill="#1a00a8"/><g class="rt" fill="#fff"><text x="248" y="280">Responde</text><text x="248" y="328">Propone</text><text x="248" y="376">Cierra</text></g><path d="M202 298H294M202 346H294" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<g class="rl"><text x="0" y="31">Instagram</text><text x="0" y="83">WhatsApp</text><text x="0" y="125">Recomendados</text><text x="0" y="158">Tu web</text></g><g class="rh"><text x="0" y="434">Compra</text><text x="0" y="516">Todavía no</text></g><g class="rs"><text x="0" y="453">Vuelve o recomienda</text><text x="0" y="536">Se le vuelve a</text><text x="0" y="553">escribir</text></g></svg>
+      <figcaption>Ejemplo. El grosor muestra cuántas personas pasan por cada punto.</figcaption>
+    </figure>
+    <div class="rec-t reveal">
+      <div><h3>Adquisición</h3><b>¿Cómo llegan tus clientes?</b><p>Recomendados, redes sociales, intermediarios, publicidad.</p></div>
+      <div><h3>Conversión</h3><b>¿Cómo se convierten en ventas?</b><p>Dónde atiendes, quién responde y qué pasos sigue tu equipo hasta cerrar.</p></div>
+      <div><h3>Seguimiento</h3><b>¿Qué pasa después?</b><p>Quien no compró se recontacta. Quien compró vuelve o te recomienda.</p></div>
     </div>
-    <p class="meas reveal"><b>¿Por qué es inteligente?</b> Porque aprende. Medimos cada parte, probamos una mejora y nos quedamos con lo que funciona. Eso es trabajar con <b>growth</b>.</p>
+    <div class="intel reveal"><h3>¿Por qué es inteligente?</h3><p>Porque aprende. Medimos cada parte, probamos una mejora y nos quedamos con lo que funciona. Eso es trabajar con <b>growth</b>.</p></div>
   </div>
   <i class="hilo" aria-hidden="true"></i>
 </section>
@@ -734,24 +781,19 @@ window.HM={GA4:'G-FKVM2SL15F',PIXEL:'1030857789649938',CLARITY:'',LINKEDIN:''};
       <h2>Con el Método Azimuth: growth en cuatro etapas</h2>
       <p class="lead">Medimos, probamos y nos quedamos con lo que te acerca a tu norte comercial. Cada etapa usa lo que aprendió la anterior.</p>
     </div>
-    <div class="board">
-      <p class="vuelta"><span>Y volvemos a orientar, con lo aprendido</span></p>
-      <div class="st">
-        <button type="button" class="tb" id="e1" style="grid-column:1" aria-expanded="true" aria-controls="p1" data-i="0"><span class="vb">Orientar</span><span class="gl">Medimos dónde estás y elegimos qué mejorar primero.</span><span class="wh">Semanas 1 a 4</span></button>
-        <div class="pn" id="p1" role="region" aria-labelledby="e1"><div><h3>Revisamos tu estructura y definimos la que necesitas</h3><ul><li>¿Tienes un método de adquisición, uno de conversión y uno de seguimiento?</li><li>¿Tienes indicadores para cada uno?</li><li>¿Esos indicadores conversan con los objetivos de tu negocio?</li></ul></div><p class="get"><b>Recibes</b>Un diagnóstico, una meta con sus indicadores, tu proceso comercial escrito y un plan de acción con las primeras mejoras por probar.</p></div>
+    <div class="rumbo" id="rumbo">
+      <div class="dial">
+        <svg viewBox="0 0 460 460" aria-hidden="true"><path class="tk" d="M230.0 86.0L230.0 104.0M245.1 86.8L244.0 96.7M259.9 89.1L257.9 98.9M274.5 93.0L271.4 102.6M288.6 98.4L284.5 107.6M302.0 105.3L293.0 120.9M314.6 113.5L308.8 121.6M326.4 123.0L319.7 130.4M337.0 133.6L329.6 140.3M346.5 145.4L338.4 151.2M354.7 158.0L339.1 167.0M361.6 171.4L352.4 175.5M367.0 185.5L357.4 188.6M370.9 200.1L361.1 202.1M373.2 214.9L363.3 216.0M374.0 230.0L356.0 230.0M373.2 245.1L363.3 244.0M370.9 259.9L361.1 257.9M367.0 274.5L357.4 271.4M361.6 288.6L352.4 284.5M354.7 302.0L339.1 293.0M346.5 314.6L338.4 308.8M337.0 326.4L329.6 319.7M326.4 337.0L319.7 329.6M314.6 346.5L308.8 338.4M302.0 354.7L293.0 339.1M288.6 361.6L284.5 352.4M274.5 367.0L271.4 357.4M259.9 370.9L257.9 361.1M245.1 373.2L244.0 363.3M230.0 374.0L230.0 356.0M214.9 373.2L216.0 363.3M200.1 370.9L202.1 361.1M185.5 367.0L188.6 357.4M171.4 361.6L175.5 352.4M158.0 354.7L167.0 339.1M145.4 346.5L151.2 338.4M133.6 337.0L140.3 329.6M123.0 326.4L130.4 319.7M113.5 314.6L121.6 308.8M105.3 302.0L120.9 293.0M98.4 288.6L107.6 284.5M93.0 274.5L102.6 271.4M89.1 259.9L98.9 257.9M86.8 245.1L96.7 244.0M86.0 230.0L104.0 230.0M86.8 214.9L96.7 216.0M89.1 200.1L98.9 202.1M93.0 185.5L102.6 188.6M98.4 171.4L107.6 175.5M105.3 158.0L120.9 167.0M113.5 145.4L121.6 151.2M123.0 133.6L130.4 140.3M133.6 123.0L140.3 130.4M145.4 113.5L151.2 121.6M158.0 105.3L167.0 120.9M171.4 98.4L175.5 107.6M185.5 93.0L188.6 102.6M200.1 89.1L202.1 98.9M214.9 86.8L216.0 96.7"/><circle class="ba" cx="230" cy="230" r="170"/><circle class="av" cx="230" cy="230" r="170" pathLength="360" transform="rotate(-90 230 230)"/><g class="ag"><path d="M230 101L246 128Q230 120 214 128Z"/></g></svg>
+        <div role="tablist" aria-label="Etapas del Método Azimuth"><button type="button" role="tab" class="rb rb1" id="e1" aria-controls="p1" aria-selected="true">Orientar</button><button type="button" role="tab" class="rb rb2" id="e2" aria-controls="p2" aria-selected="false" tabindex=-1>Acelerar</button><button type="button" role="tab" class="rb rb3" id="e3" aria-controls="p3" aria-selected="false" tabindex=-1>Sostener</button><button type="button" role="tab" class="rb rb4" id="e4" aria-controls="p4" aria-selected="false" tabindex=-1>Proyectar</button></div>
+        <p class="ce"><span id="rmN">Etapa 1 de 4</span><b id="rmW">Semanas 1 a 4</b></p>
       </div>
-      <div class="st">
-        <button type="button" class="tb" id="e2" style="grid-column:2" aria-expanded="false" aria-controls="p2" data-i="1"><span class="vb">Acelerar</span><span class="gl">Probamos esas mejoras en pequeño y medimos el resultado.</span><span class="wh">Desde el mes 2</span></button>
-        <div class="pn" id="p2" role="region" aria-labelledby="e2"><div><h3>Armamos tu adquisición y tu conversión</h3><ul><li><b>Adquisición:</b> elegimos contigo tus canales, definimos qué ofertas y mensajes probar, y damos prioridad a los que traen <span data-s="otro">ventas</span><span data-s="hotel">reservas</span><span data-s="educacion">matrículas</span>.</li><li><b>Conversión:</b> definimos por dónde atiendes y cierras: WhatsApp Business, su API o un agente conversacional. Probamos qué respuestas cierran más.</li><li>Vemos qué herramientas ya tienes y si tu equipo las sabe usar.</li></ul></div><p class="get"><b>Recibes</b>Canales activos con informe semanal y una ruta de atención clara para tu equipo.</p></div>
+      <div class="rps">
+        <div class="rp on" id="p1" role="tabpanel" aria-labelledby="e1" data-w="Semanas 1 a 4"><h3>Medimos dónde estás y elegimos qué mejorar primero.</h3><p class="rq">Revisamos tu estructura y definimos la que necesitas</p><ul><li>¿Tienes un método de adquisición, uno de conversión y uno de seguimiento?</li><li>¿Tienes indicadores para cada uno?</li><li>¿Esos indicadores conversan con los objetivos de tu negocio?</li></ul><p class="rg"><b>Recibes</b>Un diagnóstico, una meta con sus indicadores, tu proceso comercial escrito y un plan de acción con las primeras mejoras por probar.</p></div>
+        <div class="rp" id="p2" role="tabpanel" aria-labelledby="e2" data-w="Desde el mes 2"><h3>Probamos esas mejoras en pequeño y medimos el resultado.</h3><p class="rq">Armamos tu adquisición y tu conversión</p><ul><li><b>Adquisición:</b> elegimos contigo tus canales, definimos qué ofertas y mensajes probar, y damos prioridad a los que traen <span data-s="otro">ventas</span><span data-s="hotel">reservas</span><span data-s="educacion">matrículas</span>.</li><li><b>Conversión:</b> definimos por dónde atiendes y cierras: WhatsApp Business, su API o un agente conversacional. Probamos qué respuestas cierran más.</li><li>Vemos qué herramientas ya tienes y si tu equipo las sabe usar.</li></ul><p class="rg"><b>Recibes</b>Canales activos con informe semanal y una ruta de atención clara para tu equipo.</p></div>
+        <div class="rp" id="p3" role="tabpanel" aria-labelledby="e3" data-w="Cuando la conversión funciona"><h3>Lo que funcionó se vuelve tu forma de trabajar.</h3><p class="rq">Armamos tu seguimiento</p><ul><li>Definimos cuándo y cómo se recontacta a quien no <span data-s="otro">compró</span><span data-s="hotel">reservó</span><span data-s="educacion">se matriculó</span>.</li><li>Damos motivos a quien ya compró para volver o recomendarte.</li><li>Lo que funcionó en las pruebas se escribe como proceso, para que no dependa de una sola persona.</li></ul><p class="rg"><b>Recibes</b>Un reporte mensual frente a tu meta y una reunión para decidir el mes siguiente.</p></div>
+        <div class="rp" id="p4" role="tabpanel" aria-labelledby="e4" data-w="Con seis meses de datos"><h3>Con lo aprendido, anticipamos lo que viene.</h3><p class="rq">Usamos tus datos para planificar</p><ul><li>Estimamos tu demanda y tus <span data-s="otro">ventas</span><span data-s="hotel">reservas</span><span data-s="educacion">matrículas</span> con tus propios datos y lo aprendido en cada prueba.</li><li><span data-s="otro">Ajustas metas y recursos antes, no después.</span><span data-s="hotel">Ajustas tarifas y ofertas antes de cada temporada.</span><span data-s="educacion">Ajustas cupos y metas antes de cada inicio de clases.</span></li></ul><p class="rg"><b>Recibes</b>Una proyección para planificar los meses siguientes.</p></div>
       </div>
-      <div class="st">
-        <button type="button" class="tb" id="e3" style="grid-column:3" aria-expanded="false" aria-controls="p3" data-i="2"><span class="vb">Sostener</span><span class="gl">Lo que funcionó se vuelve tu forma de trabajar.</span><span class="wh">Cuando la conversión funciona</span></button>
-        <div class="pn" id="p3" role="region" aria-labelledby="e3"><div><h3>Armamos tu seguimiento</h3><ul><li>Definimos cuándo y cómo se recontacta a quien no <span data-s="otro">compró</span><span data-s="hotel">reservó</span><span data-s="educacion">se matriculó</span>.</li><li>Damos motivos a quien ya compró para volver o recomendarte.</li><li>Lo que funcionó en las pruebas se escribe como proceso, para que no dependa de una sola persona.</li></ul></div><p class="get"><b>Recibes</b>Un reporte mensual frente a tu meta y una reunión para decidir el mes siguiente.</p></div>
-      </div>
-      <div class="st">
-        <button type="button" class="tb" id="e4" style="grid-column:4" aria-expanded="false" aria-controls="p4" data-i="3"><span class="vb">Proyectar</span><span class="gl">Con lo aprendido, anticipamos lo que viene.</span><span class="wh">Con seis meses de datos</span></button>
-        <div class="pn" id="p4" role="region" aria-labelledby="e4"><div><h3>Anticipamos lo que viene</h3><ul><li>Estimamos tu demanda y tus <span data-s="otro">ventas</span><span data-s="hotel">reservas</span><span data-s="educacion">matrículas</span> con tus propios datos y lo aprendido en cada prueba.</li><li><span data-s="otro">Ajustas metas y recursos antes, no después.</span><span data-s="hotel">Ajustas tarifas y ofertas antes de cada temporada.</span><span data-s="educacion">Ajustas cupos y metas antes de cada inicio de clases.</span></li></ul></div><p class="get"><b>Recibes</b>Una proyección para planificar los meses siguientes.</p></div>
-      </div>
+      <p class="rv">Después de Proyectar volvemos a Orientar, con lo aprendido.</p>
     </div>
   </div>
   <i class="hilo" aria-hidden="true"></i>
@@ -1003,6 +1045,11 @@ else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.is
 
 var wide=matchMedia('(min-width:901px)');
 /* botones que abren su panel: en cada grupo hay uno abierto como máximo */
+/* Método Azimuth: instrumento de rumbo */
+(function(){var g=$('#rumbo');if(!g)return;var bs=$$('.rb',g),ps=$$('.rp',g),av=$('.av',g),ag=$('.ag',g);
+  var go=function(k,f){bs.forEach(function(b,i){var on=i===k;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;ps[i].classList.toggle('on',on)});
+    av.style.strokeDasharray=(k*90)+' 360';ag.style.transform='rotate('+(k*90)+'deg)';$('#rmN').textContent='Etapa '+(k+1)+' de 4';$('#rmW').textContent=ps[k].getAttribute('data-w');if(f)bs[k].focus()};
+  bs.forEach(function(b,i){b.addEventListener('click',function(){go(i)});b.addEventListener('keydown',function(e){var d={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(d){e.preventDefault();go((i+d+4)%4,true)}})})})();
 $$('.board,.adds').forEach(function(g){var bs=$$('.tb',g),tabs=g.classList.contains('board');
   var show=function(o){bs.forEach(function(b){var on=b===o;b.setAttribute('aria-expanded',on);$('#'+b.getAttribute('aria-controls')).hidden=!on})};
   show(tabs&&wide.matches?bs[0]:null);
