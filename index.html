@@ -679,7 +679,10 @@ header.hero p.sub{font-size:clamp(18px,1.6vw,21px);line-height:1.5;max-width:560
 .adds .tb{border-width:1px}.rb{display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start}
 .adds .tb[aria-expanded=true] .wh{color:#ffb8de}
 @media(max-width:900px){.frag{align-items:center}}@media(max-width:700px){.rb{align-items:center}}
-@media(min-width:901px){.frag .ico,.tri .ico,.ets .ico{margin-left:-5px}}
+@media(min-width:901px){.ets .ico{margin-left:-5px}
+ .frag,.tri li{text-align:center}.frag .ico,.tri .ico{display:block;margin-left:auto;margin-right:auto}
+ .frag p,.tri p{margin-left:auto;margin-right:auto;text-wrap:balance}
+ .tri li:not(:last-child)::after{left:calc(50% + 56px);right:calc(-50% - 8px)}}
 </style>
 <link rel="stylesheet" href="/assets/plan.css?v=11">
 <script>
