@@ -133,7 +133,6 @@ footer .brandlogo{height:44px}
 .final{background:var(--grad);color:#fff;text-align:center;padding:100px 0}
 .final h2{color:#fff}
 .final p{color:rgba(255,255,255,.85);font-size:18px;max-width:620px;margin:0 auto 32px}
-.final .btn-primary{background:#fff;color:var(--v);box-shadow:0 14px 40px rgba(0,0,0,.2)}
 
 footer{background:#0b0626;color:rgba(255,255,255,.6);padding:56px 0 40px;font-size:14px}
 footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
@@ -466,12 +465,13 @@ body:not(.x) .method h2,body:not(.x) .final h2{color:#fff}
 .offer li::before{content:"";width:9px;height:9px;margin-top:8px;background:var(--p)}
 
 /* cierre */
-.final{background:var(--v);text-align:left;position:relative;overflow:hidden}
+.final{background:#070425;text-align:left;position:relative;overflow:hidden}
 .final .wrap{position:relative;z-index:1}
 .final h2{max-width:640px}.final p{margin:0 0 32px;max-width:520px}
-.final .btn-primary,.final .btn-primary:hover{box-shadow:none;color:var(--v);background:#fff}
-.final .iso{position:absolute;right:max(-60px,calc(50% - 680px));top:50%;width:460px;height:auto;transform:translateY(-50%)}
-@media(max-width:900px){.final{padding-bottom:250px}.final .iso{width:270px;right:-40px;top:auto;bottom:-24px;transform:none}}
+@media(min-width:1101px){.final{min-height:640px;padding:110px 0;display:flex;align-items:center}}
+@media(max-width:1100px){.final{min-height:min(84vh,680px);padding:180px 0 64px;display:flex;align-items:flex-end}.final .hv-b{top:24px}
+ .final .hv{bottom:auto;height:62%}.final .hv::after{background:linear-gradient(180deg,rgba(7,4,37,.25) 0%,rgba(7,4,37,.1) 30%,rgba(7,4,37,.82) 60%,#070425 100%)}}
+.final>.wrap{width:100%}
 
 /* estructura */
 .pick-b button[aria-pressed=true]{background:var(--v);border-color:var(--v)}
@@ -557,7 +557,7 @@ header.hero .wrap>div{max-width:640px}
 #problema,#sistema,#metodo,#precio,#complementos,#clientes,#faq{position:relative}
 /* v8 · un solo criterio: cada sección responde la siguiente pregunta del visitante */
 .qst{font:800 clamp(20px,2.2vw,25px)/1.25 'Montserrat',sans-serif!important;letter-spacing:-.01em;color:var(--r)!important;margin:0 0 6px!important}
-.method .qst{color:#ff6b6b!important}.final .qst{color:#fff!important}
+.method .qst{color:#ff6b6b!important}.final .qst{color:#ff6b6b!important}
 header.hero h1{max-width:640px;font-size:clamp(38px,4.7vw,66px)}header.hero h1 em{margin-top:0}
 header.hero p.sub{font-size:clamp(18px,1.6vw,21px);line-height:1.5;max-width:560px;margin:22px 0 0;color:#fff}
 #metodo{padding:72px 0 76px}#metodo h2{font-size:clamp(24px,2.7vw,34px)}#metodo .lead{margin-top:8px;font-size:17px}#metodo .board{margin-top:26px}
@@ -734,8 +734,8 @@ window.HM={GA4:'G-FKVM2SL15F',PIXEL:'1030857789649938',CLARITY:'',LINKEDIN:''};
 
 <main id="main">
 <header class="hero" id="top">
-  <div class="hv"><video id="hv" muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video></div>
-  <button type="button" class="hv-b" id="hvb" aria-label="Pausar video"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="pa" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="pl" d="M8 5l11 7-11 7z"/></svg></button>
+  <div class="hv"><video muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video></div>
+  <button type="button" class="hv-b" aria-label="Pausar video"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="pa" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="pl" d="M8 5l11 7-11 7z"/></svg></button>
   <div class="hero-mark" aria-hidden="true"><svg class="brandicon" viewBox="112 442 155 142" aria-hidden="true"><use href="#hicon"/></svg></div>
   <div class="wrap">
     <div>
@@ -911,7 +911,8 @@ window.HM={GA4:'G-FKVM2SL15F',PIXEL:'1030857789649938',CLARITY:'',LINKEDIN:''};
 </section>
 
 <section class="final">
-  <svg class="iso" viewBox="112 442 155 142" aria-hidden="true"><use href="#hicon"/></svg>
+  <div class="hv"><video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
+  <button type="button" class="hv-b" aria-label="Pausar video"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="pa" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="pl" d="M8 5l11 7-11 7z"/></svg></button>
   <div class="wrap">
     <p class="qst">¿Por dónde empiezas?</p>
     <h2>Por un plan comercial para tu negocio</h2>
@@ -1048,16 +1049,18 @@ var links={};$$('.nav ul a[href^="#"]').forEach(function(a){links[a.getAttribute
 var spy=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&links[e.target.id]){$$('.nav ul a').forEach(function(x){x.classList.remove('active');x.removeAttribute('aria-current')});links[e.target.id].classList.add('active');links[e.target.id].setAttribute('aria-current','true')}})},{rootMargin:'-45% 0px -50% 0px'});
 Object.keys(links).forEach(function(id){var el=document.getElementById(id);if(el)spy.observe(el)});
 
-/* VIDEO DE PORTADA: versión según pantalla; respeta movimiento reducido y ahorro de datos */
-var hv=$('#hv'),hvb=$('#hvb'),mqV=matchMedia('(max-width:700px)');
-var still=reduce||(navigator.connection&&navigator.connection.saveData);
-var loadV=function(){var f='assets/video/portada'+(mqV.matches?'-movil':'');hv.poster='/'+f+'.webp';hv.src='/'+f+'.mp4';if(!still)play()};
-var play=function(){var p=hv.play();if(p)p.catch(function(){hvState()})};
-var hvState=function(){hvb.classList.toggle('off',hv.paused);hvb.setAttribute('aria-label',hv.paused?'Reproducir video':'Pausar video')};
-hv.addEventListener('play',hvState);hv.addEventListener('pause',hvState);
-hvb.addEventListener('click',function(){still=!hv.paused;if(hv.paused)play();else hv.pause()});
-if(mqV.addEventListener)mqV.addEventListener('change',loadV);loadV();hvState();
-new IntersectionObserver(function(es){if(es[0].isIntersecting){if(!still)play()}else hv.pause()}).observe(hv);
+/* VIDEO DEL CIELO (portada y cierre): versión según pantalla; respeta movimiento reducido y ahorro de datos.
+   El del cierre se carga solo cuando el visitante se acerca. Pausar uno detiene ambos. */
+var mqV=matchMedia('(max-width:700px)'),still=reduce||!!(navigator.connection&&navigator.connection.saveData);
+$$('.hv').forEach(function(c){var v=$('video',c),b=c.nextElementSibling,cerca=false,listo=false;
+  var estado=function(){b.classList.toggle('off',v.paused);b.setAttribute('aria-label',v.paused?'Reproducir video':'Pausar video')};
+  var play=function(){var p=v.play();if(p)p.catch(estado)};
+  var cargar=function(){var f='assets/video/portada'+(mqV.matches?'-movil':'');v.poster='/'+f+'.webp';v.src='/'+f+'.mp4';listo=true};
+  v.addEventListener('play',estado);v.addEventListener('pause',estado);
+  b.addEventListener('click',function(){still=!v.paused;if(v.paused)play();else v.pause()});
+  if(mqV.addEventListener)mqV.addEventListener('change',function(){if(listo){cargar();if(cerca&&!still)play()}});
+  estado();
+  new IntersectionObserver(function(es){cerca=es[es.length-1].isIntersecting;if(cerca){if(!listo)cargar();if(!still)play()}else v.pause()},{rootMargin:'300px 0px'}).observe(c)});
 
 /* REVEAL + BARRAS */
 setTimeout(function(){$$('.fill').forEach(function(f){f.style.width=f.dataset.w+'%'})},reduce?0:400);
