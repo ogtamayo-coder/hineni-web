@@ -650,8 +650,27 @@ header.hero p.sub{font-size:clamp(18px,1.6vw,21px);line-height:1.5;max-width:560
  .rec-t{grid-template-columns:1fr;gap:26px;margin-top:36px}.rec-t>div{max-width:none;padding:0}.intel{grid-template-columns:1fr;gap:10px;margin-top:38px;padding-top:28px}.intel p{font-size:17.5px}}
 @media(max-width:560px){.dial{width:min(100%,360px);height:auto;aspect-ratio:1}.dial svg{left:0;width:100%;height:100%}.dial .ag{display:none}.dial .ce{width:36%}.rumbo{width:100%}.rb{font-size:16px;padding:8px 11px;min-height:44px}.rb2{left:85%}.rb4{left:15%}.ce b{font-size:17px}.ce span{font-size:13.5px}.rv{width:100%;max-width:300px}.rp h3{font-size:25px}}
 @media(prefers-reduced-motion:reduce){.dial .av,.dial .ag,.rp{transition:none}}
+
+/* ===== v11 · Ajustes para teléfono, tableta y computadora (25 dic 2026) ===== */
+.plan .rec{margin:0}
+.fine{font-size:14px}.legal,.legal a,.legal .linkbtn{font-size:14px!important}
+.final .alt{display:inline-flex;align-items:center;min-height:44px;margin-top:10px}.final .btn+.alt{display:flex;width:max-content;max-width:100%}
+@media(min-width:601px) and (max-width:1100px){.cls{display:grid;grid-template-columns:repeat(2,auto);justify-content:center;gap:18px 64px;white-space:normal}}
+@media(min-width:680px) and (max-width:900px){
+ #sistema .rec-w{display:grid;grid-template-columns:minmax(0,380px) 1fr;gap:0 48px;align-items:center;margin-top:36px}#sistema .rec,#sistema .rec-t{margin-top:0}#sistema .intel{grid-column:1/-1}
+}
+@media(max-width:900px){
+ footer a,footer .linkbtn{display:inline-flex;align-items:center;min-height:44px}footer p{margin:0!important}footer .wrap>div:nth-child(2) p{display:flex;align-items:center;min-height:44px}
+ .legal-links{gap:0 22px!important}
+}
+@media(max-width:600px){
+ section{padding-top:60px;padding-bottom:64px}#problema{padding-top:52px}#clientes{padding:60px 0 64px}
+ .wa{width:52px;height:52px;right:16px;bottom:16px}
+ .rec-m{max-width:330px!important}.plan{padding:28px 22px 26px}
+ footer .wrap{grid-template-columns:1fr 1fr!important;gap:28px 20px!important}footer .wrap>div:first-child,footer .wrap>.legal{grid-column:1/-1}
+}
 </style>
-<link rel="stylesheet" href="/assets/plan.css?v=9">
+<link rel="stylesheet" href="/assets/plan.css?v=11">
 <script>
 /* ===== HINENI · Capa de medición con consentimiento (Consent Mode v2) ===== */
 window.HM={GA4:'G-FKVM2SL15F',PIXEL:'1030857789649938',CLARITY:'',LINKEDIN:''};
@@ -747,7 +766,7 @@ window.HM={GA4:'G-FKVM2SL15F',PIXEL:'1030857789649938',CLARITY:'',LINKEDIN:''};
     <h2>Diseñamos e implementamos tu sistema comercial</h2>
     <p class="lead">Une en un solo recorrido cómo llegan tus clientes, cómo te compran y qué pasa después. Vemos qué partes tienes y armamos las que te faltan, en nuestra plataforma o en el CRM que ya usas.</p>
   </div>
-  <div class="wrap">
+  <div class="wrap rec-w">
     <figure class="rec reveal">
       <svg class="rec-d" viewBox="0 0 1124 404" role="img" aria-label="Las consultas llegan por Instagram, WhatsApp, recomendados y tu web. Tu equipo responde, propone y cierra. Unas personas compran y vuelven o te recomiendan. Otras todavía no, se recontactan y vuelven a la conversación.">
 <g><path fill="#ff0099" d="M170 22Q170 10 182 10C320.0 10 320.0 59 470 59V149C320.0 149 320.0 100 182 100Q170 100 170 88Z"/><path fill="#ff52b9" d="M170 128Q170 116 182 116C320.0 116 320.0 149 470 149V219C320.0 219 320.0 186 182 186Q170 186 170 174Z"/><path fill="#ff94d3" d="M170 214Q170 202 182 202C320.0 202 320.0 219 470 219V265C320.0 265 320.0 248 182 248Q170 248 170 236Z"/><path fill="#ffc4e6" d="M170 276Q170 264 182 264C320.0 264 320.0 265 470 265V299C320.0 299 320.0 298 182 298Q170 298 170 286Z"/><path fill="#ff3131" d="M650 59C760.0 59 760.0 24 858 24Q870 24 870 36V72Q870 84 858 84C760.0 84 760.0 119 650 119Z"/><path fill="#d3cbf6" d="M650 119C760.0 119 760.0 142 858 142Q870 142 870 154V310Q870 322 858 322C760.0 322 760.0 299 650 299Z"/></g>
@@ -1137,6 +1156,6 @@ if(!window.HMstate)showBanner(true);
  addEventListener('hashchange',function(){if(location.hash==='#agendar')ir('enlace')});
 })();
 </script>
-<script src="/assets/plan.js?v=9"></script>
+<script src="/assets/plan.js?v=11"></script>
 </body>
 </html>

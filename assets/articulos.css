@@ -128,3 +128,7 @@ footer .legal{width:100%;font-size:12.5px;color:rgba(255,255,255,.5);border-top:
 .art-card,.kpi,.check,.cta-box,.ck,.cmp{border-radius:18px}
 .callout{border-left:0;border-radius:18px}
 .cta-box::after{display:none}
+
+/* teléfono y tableta */
+footer .legal,footer nav a,footer nav button{font-size:14px}
+@media(max-width:900px){footer a,footer nav button{display:inline-flex;align-items:center;min-height:44px}footer nav{gap:0 22px}.crumbs a{display:inline-block;padding:8px 0}}
