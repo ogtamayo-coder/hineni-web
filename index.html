@@ -487,6 +487,8 @@ body[data-sector] .plan .pi .lic[data-s]{margin-top:12px}body[data-sector=hotel]
 body[data-sector=hotel] .st.ag{display:none}
 @media(min-width:901px){body[data-sector=hotel] #complementos .adds{grid-template-columns:1fr;max-width:940px;margin-inline:auto}body[data-sector=hotel] #complementos .adds .tb{grid-column:1!important}}
 @media(max-width:600px){.seg{display:grid}.seg button{padding:10px 8px;font-size:15px}}
+.plan li b{font-weight:700}body[data-sector=hotel] .planes .plan.plus{order:2}@media(min-width:801px){body[data-sector=hotel] .planes{grid-template-columns:1fr 1.15fr}}
+.igv{max-width:760px;margin:14px auto 0;text-align:center;font-size:14px;line-height:1.6;color:var(--muted)}.igv summary{display:inline-flex;align-items:center;min-height:44px;color:var(--v);font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer;list-style:none}.igv summary::-webkit-details-marker{display:none}.igv p{margin-top:4px}
 /* v17 · ajustes de adaptación */
 .verdict{line-height:1.3!important}
 footer a,footer .linkbtn{display:inline-flex;align-items:center;min-height:32px}
@@ -851,47 +853,55 @@ window.HM={GA4:'G-FKVM2SL15F',PIXEL:'1030857789649938',CLARITY:'',LINKEDIN:''};
 <script>if(Date.now()<Date.UTC(2028,0,1,5))document.getElementById("precio").classList.add("fund")</script>
   <div class="wrap center reveal">
     <p class="qst">¿Cuánto cuesta?</p>
-    <h2 class="pz">Desde <span class="n0">US$ 500</span><span class="f0">US$ 400</span> al mes</h2>
-    <p class="lead">Dos planes con el mismo método y el mismo acompañamiento. La diferencia es <span data-s="educacion otro">si trabajas con nuestra plataforma o con tu propio CRM.</span><span data-s="hotel">si sumas un agente conversacional que responda tus consultas.</span></p>
+    <h2>Dos planes, según lo que necesitas</h2>
+    <p class="lead"><span data-s="educacion otro">El método y el acompañamiento son los mismos. La diferencia es si trabajas con nuestra plataforma o con tu propio CRM.</span><span data-s="hotel">Asesoría es para mejorar cómo vendes. Plus suma el trabajo sobre tu agente conversacional, si contratas uno con un proveedor externo.</span></p>
     <div class="seg" role="group" aria-label="Tipo de negocio"><button type="button" data-set="otro" aria-pressed="true">Educación y otros</button><button type="button" data-set="hotel" aria-pressed="false">Hotelería y experiencia</button></div>
   </div>
   <div class="wrap">
     <div class="funda f0 reveal"><p class="ft">Empieza 2027 con <span style="white-space:nowrap">20 % menos</span></p><p>Para todos los negocios que contraten en 2027, hasta el 31 de diciembre. Conservas este precio mientras sigas con nosotros, y nos autorizas a publicar los resultados que logremos juntos.</p></div>
     <div class="planes reveal">
       <article class="plan plus">
-        <span class="rec">Recomendado</span>
+        <span class="rec" data-s="educacion otro">Recomendado</span>
         <h3>Plus</h3>
-        <p class="pq"><span data-s="educacion otro">Plataforma y acompañamiento</span><span data-s="hotel">Agente conversacional y acompañamiento</span></p>
-        <p class="pm"><s class="f0"><span class="vh">Precio normal: </span>US$ 690</s><b class="n0">US$ 690</b><b class="f0">US$ 552</b> <span class="un">al mes + IGV</span></p>
-        <p class="pt"><span class="n0">US$ 814.20 (S/ 2,848.07)</span><span class="f0">US$ 651.36 (S/ 2,278.46)</span> al mes, con IGV</p>
-        <p class="pi"><b>Implementación: US$ 300 + IGV</b>Pago único al inicio. US$ 354.00 (S/ 1,238.29) con IGV<span class="lic" data-s="hotel"><b>Licencia del agente: aparte</b>La pagas directo a su proveedor</span></p>
+        <p class="pq"><span data-s="educacion otro">Plataforma y acompañamiento</span><span data-s="hotel">Asesoría y tu agente conversacional</span></p>
+        <p class="pm"><b class="n0">US$ 690</b><b class="f0">US$ 552</b> <span class="un">al mes + IGV</span></p>
+        <p class="pi"><b>Implementación: US$ 300 + IGV, una sola vez</b><span class="lic" data-s="hotel"><b>Requisito: tener tu agente conversacional</b>Lo contratas y lo pagas directo a un proveedor externo. Hineni no lo vende.</span></p>
         <ul>
           <li data-s="educacion otro"><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-check"/></svg>La plataforma comercial de Hineni, configurada para tu negocio</li>
           <li data-s="educacion otro"><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-check"/></svg>Tus consultas de WhatsApp, Instagram y Facebook en un solo lugar</li>
           <li data-s="educacion otro"><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-check"/></svg>Un tablero que muestra de dónde llegan tus clientes y dónde se pierden</li>
-          <li data-s="hotel"><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-check"/></svg>Tu agente conversacional, configurado con tus precios, políticas y servicios</li>
-          <li data-s="hotel"><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-check"/></svg>Monitoreo del agente: leemos conversaciones y lo ajustamos</li>
-          <li data-s="hotel"><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-check"/></svg>Cada mes cruzamos campañas, conversaciones y reservas</li>
-          <li><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-check"/></svg>Las cuatro etapas del Método Azimuth</li>
-          <li><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-check"/></svg>Dos reuniones al mes para decidir contigo</li>
+          <li data-s="hotel"><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-check"/></svg><b>Todo lo que incluye Asesoría</b></li>
+          <li data-s="hotel"><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-check"/></svg>Configuramos qué sabe tu agente, cómo cotiza y cuándo pasa la conversación a tu equipo</li>
+          <li data-s="hotel"><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-check"/></svg>Lo actualizamos con tus promociones, temporadas y campañas</li>
+          <li data-s="hotel"><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-check"/></svg>Cada mes cruzamos campañas, conversaciones y reservas, y definimos los ajustes</li>
+          <li data-s="educacion otro"><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-check"/></svg>Las cuatro etapas del Método Azimuth</li>
+          <li data-s="educacion otro"><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-check"/></svg>Dos reuniones al mes para decidir contigo</li>
         </ul>
-        <p class="pp"><b>Para ti si</b> <span data-s="educacion otro">no tienes un sistema o usas varios que no se conectan.</span><span data-s="hotel">recibes consultas a toda hora y tu equipo no alcanza a responder.</span></p>
+        <p class="pp"><b>Para ti si</b> <span data-s="educacion otro">no tienes un sistema o usas varios que no se conectan.</span><span data-s="hotel">ya tienes un agente conversacional o vas a contratar uno.</span></p>
       </article>
       <article class="plan">
         <h3>Asesoría</h3>
-        <p class="pq"><span data-s="educacion otro">Acompañamiento sobre tu CRM</span><span data-s="hotel">Acompañamiento sobre tus sistemas</span></p>
-        <p class="pm"><s class="f0"><span class="vh">Precio normal: </span>US$ 500</s><b class="n0">US$ 500</b><b class="f0">US$ 400</b> <span class="un">al mes + IGV</span></p>
-        <p class="pt"><span class="n0">US$ 590.00 (S/ 2,063.82)</span><span class="f0">US$ 472.00 (S/ 1,651.06)</span> al mes, con IGV</p>
+        <p class="pq"><span data-s="educacion otro">Acompañamiento sobre tu CRM</span><span data-s="hotel">Asesoría comercial para tu negocio</span></p>
+        <p class="pm"><b class="n0">US$ 500</b><b class="f0">US$ 400</b> <span class="un">al mes + IGV</span></p>
         <p class="pi"><b>Sin costo de implementación</b></p>
         <ul>
-          <li><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-check"/></svg><span data-s="educacion otro">Trabajamos con el CRM o sistema que tu equipo ya usa</span><span data-s="hotel">Trabajamos con los sistemas que tu equipo ya usa</span></li>
-          <li><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-check"/></svg>Las cuatro etapas del Método Azimuth</li>
+          <li data-s="educacion otro"><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-check"/></svg>Trabajamos con el CRM o sistema que tu equipo ya usa</li>
+          <li data-s="educacion otro"><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-check"/></svg>Las cuatro etapas del Método Azimuth</li>
+          <li data-s="hotel"><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-check"/></svg>Medimos cómo llegan tus huéspedes y cuántos reservan directo</li>
+          <li data-s="hotel"><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-check"/></svg>Definimos contigo una meta y los indicadores para seguirla</li>
+          <li data-s="hotel"><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-check"/></svg>Escribimos cómo tu equipo atiende, cotiza y da seguimiento</li>
+          <li data-s="hotel"><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-check"/></svg>Probamos mejoras y nos quedamos con las que funcionan</li>
           <li><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><use href="#i-check"/></svg>Dos reuniones al mes para decidir contigo</li>
         </ul>
-        <p class="pp"><b>Para ti si</b> <span data-s="educacion otro">ya tienes un CRM y quieres aprovecharlo mejor.</span><span data-s="hotel">tu equipo ya atiende bien las consultas y quieres mejorar cómo vendes.</span></p>
+        <p class="pp"><b>Para ti si</b> <span data-s="educacion otro">ya tienes un CRM y quieres aprovecharlo mejor.</span><span data-s="hotel">quieres vender mejor con tu equipo y no usas un agente conversacional.</span></p>
       </article>
     </div>
-    <p class="fine">Te proponemos empezar con seis meses, renovables. Puedes retirarte cuando quieras; la implementación no se devuelve una vez hecha. La publicidad y el contenido digital se cotizan aparte<span data-s="educacion otro">, igual que el agente conversacional</span>. Los mensajes de WhatsApp que cobra Meta se pagan aparte, según tu consumo. Montos en soles al tipo de cambio venta de SUNAT del 28 de diciembre de 2026 (<span style="white-space:nowrap">S/ 3.498</span>).</p>
+    <p class="fine">Te proponemos empezar con seis meses, renovables. Puedes retirarte cuando quieras; la implementación no se devuelve una vez hecha. No incluye publicidad, contenido digital, mensajes de WhatsApp que cobra Meta ni <span data-s="educacion otro">agente conversacional</span><span data-s="hotel">la licencia de tu agente</span>.</p>
+    <details class="igv"><summary>Ver precios con IGV y en soles</summary>
+      <p><b>Plus, al mes:</b> <span class="n0">US$ 814.20 (S/ 2,848.07) con IGV.</span><span class="f0">US$ 651.36 (S/ 2,278.46) con IGV. Precio normal: US$ 690 + IGV.</span></p>
+      <p><b>Implementación de Plus, una sola vez:</b> US$ 354.00 (S/ 1,238.29) con IGV.</p>
+      <p><b>Asesoría, al mes:</b> <span class="n0">US$ 590.00 (S/ 2,063.82) con IGV.</span><span class="f0">US$ 472.00 (S/ 1,651.06) con IGV. Precio normal: US$ 500 + IGV.</span></p>
+      <p>Tipo de cambio venta de SUNAT del 28 de diciembre de 2026: S/ 3.498.</p></details>
   </div>
   <i class="hilo" aria-hidden="true"></i>
 </section>
@@ -939,7 +949,7 @@ window.HM={GA4:'G-FKVM2SL15F',PIXEL:'1030857789649938',CLARITY:'',LINKEDIN:''};
       <details class="fq"><summary>¿Qué recibo con el plan gratuito?</summary><div class="a">Un punto de partida hecho con tus respuestas: cómo está tu sistema comercial, por dónde empezar, qué indicadores (KPIs) mirar según tu sector y qué hacer en los próximos tres meses. No reemplaza al diagnóstico del primer mes de trabajo, donde revisamos tus datos reales.</div></details>
       <details class="fq"><summary>¿Qué pasa en la sesión gratuita?</summary><div class="a">Conversamos 45 minutos sobre cómo vendes hoy y te decimos con franqueza si podemos ayudarte. El diagnóstico de tu estructura comercial se hace después, en la primera etapa del método.</div></details>
       <details class="fq"><summary>¿Tengo que quedarme los seis meses?</summary><div class="a">No. Proponemos seis meses porque es el tiempo que sugerimos para ver resultados en el orden, la estructura y el impacto en tu negocio. Si decides terminar antes, puedes hacerlo. En Plus, la implementación no se devuelve una vez hecha.</div></details>
-      <details class="fq" data-s="hotel"><summary>¿La licencia del agente está incluida en Plus?</summary><div class="a">No. La pagas directo a su proveedor. En Plus nosotros configuramos el agente, lo monitoreamos y cada mes cruzamos campañas, conversaciones y reservas para decidir contigo qué mejorar.</div></details>
+      <details class="fq" data-s="hotel"><summary>¿Hineni vende el agente conversacional?</summary><div class="a">No. Lo contratas con un proveedor externo y le pagas directo su licencia. En Plus trabajamos sobre ese agente: lo configuramos, lo actualizamos y cada mes revisamos contigo qué campañas y conversaciones terminaron en reserva.</div></details>
       <details class="fq" data-s="educacion otro"><summary>Ya tengo un CRM. ¿Necesito la plataforma?</summary><div class="a">No necesariamente. En el primer mes revisamos si tu CRM muestra de dónde llega cada consulta, en qué etapa está y si compró. Si lo muestra, trabajamos sobre él con el plan Asesoría. Si no, te lo decimos y tú decides si te conviene pasar a Plus.</div></details>
       <details class="fq"><summary>¿La publicidad está incluida en el precio?</summary><div class="a">No, en ninguno de los dos planes. Definimos contigo qué canales te convienen y medimos cuáles te traen clientes. Si quieres que armemos y manejemos tus campañas y tu contenido, lo sumas con el Pack de adquisición, que se cotiza aparte. La inversión publicitaria la pagas directo a Meta, TikTok o Google.</div></details>
     </div>
