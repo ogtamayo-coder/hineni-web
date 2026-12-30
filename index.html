@@ -1202,9 +1202,13 @@ if(!window.HMstate)showBanner(true);
  var prep=function(a){a.href=url(a.dataset.agenda||'web')};
  document.querySelectorAll('[data-agenda]').forEach(prep);
  document.addEventListener('click',function(e){var a=e.target.closest('[data-agenda]');if(!a)return;prep(a);clic(a.dataset.agenda||'web')},true);
- /* enlaces de redes y artículos: hineni.dev/?agendar=1 o /#agendar llevan directo a Calendly */
+ /* "Agenda una sesión" desde los artículos (/#agendar) lleva a Calendly. Quien llega de fuera, aunque el enlace diga agendar, ve la web completa */
  var ir=function(loc){clic(loc);setTimeout(function(){location.replace(url(loc))},600)};
- if(location.hash==='#agendar'||q.has('agendar'))ir(q.has('agendar')?'enlace':'articulo');
+ if(location.hash==='#agendar'||q.has('agendar')){
+  var propia=false;try{propia=new URL(document.referrer).host===location.host}catch(e){}
+  if(propia)ir('articulo');
+  else{var u=new URL(location.href);u.searchParams.delete('agendar');u.hash='';history.replaceState(null,'',u.pathname+u.search)}
+ }
  addEventListener('hashchange',function(){if(location.hash==='#agendar')ir('enlace')});
 })();
 </script>
