@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de CAC: costo de adquisición de clientes | Hineni</title>
+<meta name="description" content="Calcula gratis cuánto te cuesta conseguir un cliente nuevo. Fórmula del costo de adquisición de clientes (CAC), ejemplo con números y qué gastos incluir.">
+<link rel="canonical" href="https://hineni.dev/calculadora-cac/">
+<meta name="theme-color" content="#0e0640">
+<meta property="og:locale" content="es_PE"><meta property="og:site_name" content="Hineni">
+<meta property="og:url" content="https://hineni.dev/calculadora-cac/"><meta property="og:title" content="Calculadora de CAC: costo de adquisición de clientes | Hineni"><meta property="og:description" content="Calcula gratis cuánto te cuesta conseguir un cliente nuevo. Fórmula del costo de adquisición de clientes (CAC), ejemplo con números y qué gastos incluir.">
+<meta property="og:image" content="https://hineni.dev/assets/img/compartir.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hineni. Estructuramos tu negocio comercialmente. Orientar, Acelerar, Sostener y Proyectar.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="/assets/img/icono-180.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/img/icono-48.png">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/articulos.css?v=13">
+<script src="/assets/hm.js"></script>
+<meta property="og:type" content="website"><meta property="article:published_time" content="2026-11-24"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Calculadora de CAC", "url": "https://hineni.dev/calculadora-cac/", "description": "Calcula gratis cuánto te cuesta conseguir un cliente nuevo. Fórmula del costo de adquisición de clientes (CAC), ejemplo con números y qué gastos incluir.", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "inLanguage": "es", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": 0, "priceCurrency": "PEN"}, "provider": {"@id": "https://hineni.dev/#hineni", "@type": "Organization", "name": "Hineni", "url": "https://hineni.dev/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://hineni.dev/"}, {"@type": "ListItem", "position": 2, "name": "Calculadora de CAC", "item": "https://hineni.dev/calculadora-cac/"}]}]}</script>
+<style>
+.calc{background:var(--soft);border:1px solid var(--line);border-radius:18px;padding:26px;margin:0 0 30px}
+.calc .f{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px}
+.calc label{display:block;font-weight:700;font-size:15.5px;line-height:1.4}.calc label small{display:block;font-weight:400;color:var(--muted);font-size:14px}
+.calc label{display:flex;flex-direction:column;justify-content:space-between;gap:8px}
+.calc input,.calc select{width:100%;min-height:48px;border:1.5px solid #c9c4de;border-radius:12px;padding:0 14px;font:600 17px 'Open Sans',sans-serif;background:#fff;color:var(--ink)}
+.calc output{display:block;margin-top:24px;background:var(--vd);color:#fff;border-radius:14px;padding:22px 24px;line-height:1.55}
+.calc output b{display:block;font:800 36px/1.15 'Montserrat',sans-serif;margin:4px 0 8px;overflow-wrap:anywhere}
+@media(max-width:600px){.calc{padding:18px}.calc .f{grid-template-columns:1fr}.calc output b{font-size:30px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="tb"><div class="wrap">
+  <a class="logo" href="/" aria-label="Hineni, inicio"><img src="/assets/logo-blanco.svg" alt="HINENI Business Growth Systems" width="150" height="34"></a>
+  <button class="tb-burger" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  <nav aria-label="Principal"><a href="/">Inicio</a><a href="/#servicios">Qué contratas</a><a href="/articulos/">Artículos</a><a class="cta" href="/#agendar" data-loc="menu">Agenda una sesión gratuita</a></nav>
+</div></header>
+<main id="main">
+<header class="post-h"><div class="narrow">
+  <nav class="crumbs" aria-label="Ruta"><a href="/">Inicio</a> › Calculadora de CAC</nav>
+  <h1>Calculadora de costo de adquisición de clientes (CAC)</h1>
+  <p class="lead">Averigua cuánto te cuesta conseguir un cliente nuevo. Escribe los datos de un mismo mes; nada de lo que escribas se guarda ni se envía.</p>
+</div></header>
+<article class="post"><div class="narrow">
+<form class="calc" id="calc" novalidate>
+  <div class="f">
+    <label for="mon">Moneda<select id="mon"><option value="S/">Soles (S/)</option><option value="US$">Dólares (US$)</option><option value="$">Pesos ($)</option></select></label>
+    <label for="cli">Clientes nuevos del mes<input id="cli" type="number" inputmode="numeric" min="0" step="1" value="20"></label>
+    <label for="pub">Publicidad<input id="pub" type="number" inputmode="decimal" min="0" value="2000"></label>
+    <label for="otr"><span>Otros gastos de vender <small>Comisiones, herramientas y sueldos de marketing y ventas</small></span><input id="otr" type="number" inputmode="decimal" min="0" value="3000"></label>
+    <label for="gan"><span>Ganancia por compra <small>Opcional. Precio menos lo que te cuesta entregarlo</small></span><input id="gan" type="number" inputmode="decimal" min="0" value="125"></label>
+  </div>
+  <output id="res" for="cli pub otr gan" aria-live="polite">Cada cliente nuevo te cuesta<b>S/ 250</b>Con una ganancia de S/ 125 por compra, recuperas ese costo en la compra número 2.</output>
+</form>
+<p>Los números que ves son un ejemplo. Cámbialos por los tuyos.</p>
+
+<h2>Fórmula del CAC</h2>
+<div class="callout"><strong>CAC = inversión en marketing y ventas ÷ clientes nuevos</strong>, los dos del mismo periodo.</div>
+<p>En el ejemplo: S/ 2,000 de publicidad más S/ 3,000 de otros gastos son S/ 5,000. Entre 20 clientes nuevos, cada uno costó S/ 250. Si contaras solo la publicidad, creerías que costó S/ 100.</p>
+
+<h2>Qué gastos incluir</h2>
+<div style="overflow-x:auto"><table class="cmp"><thead><tr><th>Sí se incluye</th><th>No se incluye</th></tr></thead><tbody><tr><td>Publicidad en redes, Google y otros medios</td><td>El costo de producir o entregar lo que vendes</td></tr><tr><td>Sueldos y comisiones de marketing y ventas</td><td>Alquiler, luz y otros gastos generales</td></tr><tr><td>Comisiones de intermediarios, como agencias o Booking</td><td>Gastos para atender a quienes ya son clientes</td></tr><tr><td>Herramientas que usas para vender</td><td>Impuestos</td></tr></tbody></table></div>
+
+<h2>Cuándo un CAC es alto</h2>
+<p>No hay un número bueno para todos. Depende de cuánto ganas con cada cliente. La pregunta útil es: ¿en cuántas compras recuperas lo que gastaste en conseguirlo? Si tus clientes compran una sola vez y necesitas dos compras para recuperarlo, pierdes dinero con cada cliente nuevo.</p>
+
+<h2>Cómo bajarlo sin gastar menos en publicidad</h2>
+<ol>
+<li><strong>Convierte más de lo que ya llega.</strong> Con las mismas consultas y más ventas, el costo por cliente baja solo.</li>
+<li><strong>Da seguimiento a quien no compró.</strong> Esa consulta ya la pagaste. Aquí tienes <a href="/articulos/seguimiento-de-clientes-por-whatsapp/">mensajes de seguimiento por WhatsApp</a>.</li>
+<li><strong>Mueve el dinero a lo que vende.</strong> Averigua primero <a href="/articulos/medir-si-tu-publicidad-genera-ventas/">qué campaña genera ventas</a>.</li>
+</ol>
+
+<h2>Errores frecuentes</h2>
+<ul>
+<li>Contar consultas en lugar de clientes. Eso es costo por consulta (CPL), no CAC.</li>
+<li>Mezclar clientes nuevos con los que ya te compraban.</li>
+<li>Dividir la inversión de un mes entre las ventas de otro.</li>
+</ul>
+<aside class="cta-box">
+  <h2>¿Tu CAC salió más alto de lo que esperabas?</h2>
+  <p>Responde 6 preguntas y te decimos qué corregir primero y qué hacer en los próximos tres meses. Es gratis.</p>
+  <a class="btn" href="/?plan=1" data-loc="calculadora_cac">Descubre por dónde empezar →</a>
+</aside>
+</div></article>
+</main>
+<script>
+(function(){
+  var q=function(i){return document.getElementById(i)},r=q('res'),env=0;
+  var num=function(i){var v=parseFloat(q(i).value);return isFinite(v)&&v>=0?v:0};
+  var fmt=function(v){var e=Math.abs(v-Math.round(v))<.005;return q('mon').value+' '+v.toLocaleString('en-US',{minimumFractionDigits:e?0:2,maximumFractionDigits:e?0:2})};
+  var pinta=function(a,b,c){r.textContent='';r.append(a);if(b){var x=document.createElement('b');x.textContent=b;r.append(x)}if(c)r.append(c)};
+  var calc=function(){
+    var c=num('cli'),t=num('pub')+num('otr'),g=num('gan');
+    if(!c)return pinta('Escribe cuántos clientes nuevos tuviste. Si no hubo ninguno, el CAC no se puede calcular.');
+    if(!t)return pinta('Escribe cuánto gastaste en publicidad o en vender.');
+    var cac=t/c,n=Math.ceil(cac/g-1e-9);
+    pinta('Cada cliente nuevo te cuesta',fmt(cac),g?(n<=1?'Con una ganancia de '+fmt(g)+' por compra, lo recuperas desde la primera compra.':'Con una ganancia de '+fmt(g)+' por compra, recuperas ese costo en la compra número '+n.toLocaleString('en-US')+'.'):'Agrega tu ganancia por compra para saber cuándo lo recuperas.');
+  };
+  q('calc').addEventListener('input',function(){calc();if(!env&&window.gtag){env=1;gtag('event','cac_calculator_use',{page:location.pathname})}});
+  q('calc').addEventListener('submit',function(e){e.preventDefault()});calc();
+})();
+</script>
+<footer><div class="wrap">
+  <a href="/"><img src="/assets/logo-blanco.svg" alt="HINENI" width="132" height="30"></a>
+  <nav aria-label="Pie"><a href="/">Inicio</a><a href="/hoteles/">Hoteles</a><a href="/educacion/">Educación</a><a href="/articulos/">Artículos</a><a href="/calculadora-cac/">Calculadora de CAC</a><a href="/#agendar" data-loc="pie">Agenda una sesión gratuita</a><a href="/#privacidad">Política de privacidad</a><a href="/#cookies">Política de cookies</a><a href="#" data-cookies>Configurar cookies</a></nav>
+  <div class="legal">© 2026 Hineni Consulting S.A.C. · RUC 20616283961 · Lima, Perú · <a href="mailto:comercial@hineni.dev">comercial@hineni.dev</a></div>
+</div></footer>
+</body>
+</html>

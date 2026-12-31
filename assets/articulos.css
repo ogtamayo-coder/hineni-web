@@ -136,4 +136,4 @@ footer .legal,footer nav a,footer nav button{font-size:14px}
 /* tabla de tres columnas */
 .cmp td:first-child:nth-last-child(3){width:24%;color:var(--ink)}
 .cmp td:nth-child(2):nth-last-child(2){width:34%}
-@media(max-width:560px){.cmp:has(th:nth-child(3)) thead{display:none}.cmp:has(th:nth-child(3)) tr{display:block;border-top:1px solid var(--line);padding:10px 0}.cmp:has(th:nth-child(3)) tr:first-child{border-top:0}.cmp:has(th:nth-child(3)) td{display:block;width:auto!important;border:0;padding:3px 16px}}
+@media(max-width:560px){.cmp:not(.num):has(th:nth-child(3)) thead{display:none}.cmp:not(.num):has(th:nth-child(3)) tr{display:block;border-top:1px solid var(--line);padding:10px 0}.cmp:not(.num):has(th:nth-child(3)) tr:first-child{border-top:0}.cmp:not(.num):has(th:nth-child(3)) td{display:block;width:auto!important;border:0;padding:3px 16px}}
